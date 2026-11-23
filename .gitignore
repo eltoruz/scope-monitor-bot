@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+n8n.html
+REPORT.md
+private_scope_monitor.py

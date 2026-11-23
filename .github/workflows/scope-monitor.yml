@@ -1,0 +1,47 @@
+name: scope-monitor
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scope-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    env:
+      SCOPE_MONITOR_STATE_DIR: ${{ github.workspace }}/state
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Run scope monitor
+        run: |
+          python3 scope_monitor.py \
+            --platform hackerone \
+            --bounty-only \
+            --telegram \
+            --no-color
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "scope-monitor-bot"
+          git config user.email "scope-monitor-bot@users.noreply.github.com"
+          git add state/
+          if git diff --cached --quiet; then
+            echo "No snapshot change"
+          else
+            git commit -m "chore: update scope snapshot"
+            git push
+          fi
