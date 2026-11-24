@@ -434,6 +434,12 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/box_private"
   },
+  "brave": {
+    "assets": [],
+    "name": "Brave Software",
+    "offers_bounties": true,
+    "url": "https://hackerone.com/brave"
+  },
   "braze_inc": {
     "assets": [
       "https://bug-bounty-dashboard.k8s.tools-001.d-use-1.braze-dev.com/",
@@ -4220,6 +4226,7 @@
       "https://www.myvisacardportal.com/enbd/en_ae/landing/",
       "https://www.visa.com.az/az_az/account/registration",
       "https://www.visa.com.ua/",
+      "lac-visa-payments-day.visa.com",
       "my.visa.fr",
       "myanmar.visa.com",
       "myvu.visauniversity.com",
