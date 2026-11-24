@@ -2940,19 +2940,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/notion"
   },
-  "oasisprotocol": {
-    "assets": [
-      "http://emerald.oasis.dev",
-      "http://grpc.oasis.dev",
-      "http://rosetta.oasis.dev/api/mainnet",
-      "http://sapphire.oasis.io",
-      "status.oasis.io",
-      "wallet.oasis.io"
-    ],
-    "name": "Oasis Protocol Foundation",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/oasisprotocol"
-  },
   "okg": {
     "assets": [
       "*.oklink.com",
