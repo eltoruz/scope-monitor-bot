@@ -4028,8 +4028,6 @@
   },
   "unico_idtech": {
     "assets": [
-      "*.uat.unico.app",
-      "accountshomolog.acesso.io",
       "api.humantoken.unico.app",
       "backend-sdk.prod.private.unico.run",
       "backend-sdk.uat.private.unico.run",
@@ -4038,11 +4036,6 @@
       "developer.unico.io",
       "https://sdk-h1.unico.io/createprocess",
       "humantoken.unico.app",
-      "idcash-uat.unico.io",
-      "identityhomolog.acesso.io",
-      "idpay-uat.unico.io",
-      "issuer.idpay-uat.unico.io",
-      "secure.unico.io",
       "unico.io"
     ],
     "name": "Unico IDtech",
