@@ -2007,6 +2007,7 @@
   },
   "khealth": {
     "assets": [
+      "*.atlantichealthvirtualcare.org",
       "*.csconnect.org",
       "*.hhc247.org",
       "*.hmh247.org",
@@ -2016,7 +2017,10 @@
       "*.novanthealthvirtualprimarycare.org",
       "*.pennmedicine.connect-visit.com",
       "*.primarycareondemand.mayoclinic.org",
-      "https://*.khealth.com"
+      "*.uvahealthpcod.org",
+      "https://*.khealth.com",
+      "patientgpt.pennmedicine.k-test.connect-visit.com",
+      "pennmedicine.k-test.connect-visit.com"
     ],
     "name": "KHealth",
     "offers_bounties": true,
