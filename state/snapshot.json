@@ -4035,8 +4035,7 @@
       "dashboard.unico.app",
       "developer.unico.io",
       "https://sdk-h1.unico.io/createprocess",
-      "humantoken.unico.app",
-      "unico.io"
+      "humantoken.unico.app"
     ],
     "name": "Unico IDtech",
     "offers_bounties": true,
