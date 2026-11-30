@@ -2055,10 +2055,7 @@
       "analytics.krisp.ai",
       "api.krisp.ai",
       "app.krisp.ai",
-      "download.krisp.ai",
-      "krisp.ai",
-      "teams.krisp.ai",
-      "upld.krisp.ai"
+      "krisp.ai"
     ],
     "name": "Krisp",
     "offers_bounties": true,
