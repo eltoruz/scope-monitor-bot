@@ -434,6 +434,12 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/box_private"
   },
+  "brave": {
+    "assets": [],
+    "name": "Brave Software",
+    "offers_bounties": true,
+    "url": "https://hackerone.com/brave"
+  },
   "braze_inc": {
     "assets": [
       "https://bug-bounty-dashboard.k8s.tools-001.d-use-1.braze-dev.com/",
@@ -3516,13 +3522,9 @@
   },
   "semrush": {
     "assets": [
-      "*.myinsights.io",
-      "*.scatec.io",
-      "*.sellzone.com",
+      "*.prowly.com",
       "*.semrush.com",
       "*.semrush.net",
-      "*.seoab.io",
-      "*.seoquake.com",
       "www.semrush.com"
     ],
     "name": "Semrush",
