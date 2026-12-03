@@ -2035,22 +2035,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/indrive"
   },
-  "insightly": {
-    "assets": [
-      "accounts.insightly.com",
-      "crm.na1.insightly.com",
-      "http://api.insightly.com/v3.1/",
-      "http://api.na1.insightly.com/v3.1/",
-      "login.insightly.com",
-      "marketing.na1.insightly.com",
-      "mobileapi.insightly.com",
-      "mobileapi.na1.insightly.com",
-      "outlook.insightly.com"
-    ],
-    "name": "Insightly",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/insightly"
-  },
   "inspectorio": {
     "assets": [
       "api.stg.inspectorio.com",
