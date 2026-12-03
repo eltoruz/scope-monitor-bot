@@ -166,17 +166,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/airtable"
   },
-  "algolia": {
-    "assets": [
-      "*.algolia.net",
-      "*.algolianet.com",
-      "dashboard.algolia.com",
-      "www.algolia.com"
-    ],
-    "name": "Algolia",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/algolia"
-  },
   "alsco": {
     "assets": [
       "sandbox-royal.securegateway.com",
