@@ -3031,14 +3031,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/nodejs"
   },
-  "northerntechhq": {
-    "assets": [
-      "staging.hosted.mender.io"
-    ],
-    "name": "Northern.tech",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/northerntechhq"
-  },
   "notion": {
     "assets": [
       "calendar.notion.so",
