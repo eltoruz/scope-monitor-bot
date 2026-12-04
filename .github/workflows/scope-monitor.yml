@@ -30,6 +30,7 @@ jobs:
           python-version: "3.x"
 
       - name: Run HackerOne scope monitor
+        if: always()
         run: |
           python3 scope_monitor.py \
             --platform hackerone \
@@ -42,6 +43,24 @@ jobs:
         run: |
           python3 scope_monitor.py \
             --platform bugcrowd \
+            --bounty-only \
+            --telegram \
+            --no-color
+
+      - name: Run YesWeHack scope monitor
+        if: always()
+        run: |
+          python3 scope_monitor.py \
+            --platform yeswehack \
+            --bounty-only \
+            --telegram \
+            --no-color
+
+      - name: Run Intigriti scope monitor
+        if: always()
+        run: |
+          python3 scope_monitor.py \
+            --platform intigriti \
             --bounty-only \
             --telegram \
             --no-color
