@@ -163,7 +163,8 @@ ditulis ulang supaya run berikutnya mencoba lagi.
 ## Deploy gratis: GitHub Actions
 
 Workflow `.github/workflows/scope-monitor.yml` menjalankan `scope_monitor.py`
-tiap 30 menit, menyimpan snapshot di `state/`, dan mengirim notifikasi Telegram.
+tiap 30 menit untuk **HackerOne dan Bugcrowd**, menyimpan snapshot di `state/`,
+dan mengirim notifikasi Telegram ke bot yang sama.
 
 1. Push repo ke GitHub (repo public = menit Actions gratis; snapshot berisi data publik).
 2. Buat bot Telegram via @BotFather, kirim pesan ke bot, lalu ambil chat ID:
