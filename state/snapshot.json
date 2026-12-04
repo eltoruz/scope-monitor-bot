@@ -3801,6 +3801,33 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/sorare"
   },
+  "spacexsi": {
+    "assets": [
+      "*.grok.com",
+      "*.twimg.com",
+      "*.twitter.com",
+      "*.vine.co",
+      "*.x.ai",
+      "*.x.com",
+      "accounts.x.ai",
+      "chat.x.com",
+      "console.x.ai",
+      "console.x.com",
+      "cursor.com",
+      "cursor.sh",
+      "grok.com",
+      "grokipedia.com",
+      "money.x.com",
+      "pscp.tv",
+      "spacexsi.com",
+      "t.co",
+      "x.ai",
+      "x.com"
+    ],
+    "name": "X / xAI",
+    "offers_bounties": true,
+    "url": "https://hackerone.com/spacexsi"
+  },
   "spotify": {
     "assets": [
       "*.atspotify.com",
@@ -4532,33 +4559,6 @@
     "name": "WordPress",
     "offers_bounties": true,
     "url": "https://hackerone.com/wordpress"
-  },
-  "x": {
-    "assets": [
-      "*.grok.com",
-      "*.twimg.com",
-      "*.twitter.com",
-      "*.vine.co",
-      "*.x.ai",
-      "*.x.com",
-      "accounts.x.ai",
-      "chat.x.com",
-      "console.x.ai",
-      "console.x.com",
-      "cursor.com",
-      "cursor.sh",
-      "grok.com",
-      "grokipedia.com",
-      "money.x.com",
-      "pscp.tv",
-      "spacexsi.com",
-      "t.co",
-      "x.ai",
-      "x.com"
-    ],
-    "name": "X / xAI",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/x"
   },
   "xiaomi": {
     "assets": [
