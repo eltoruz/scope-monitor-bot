@@ -1,0 +1,947 @@
+{
+  "atg-public-bug-bounty-program": {
+    "assets": [
+      "*.atg.se",
+      "api.atg.se",
+      "https://apps.apple.com/se/app/atg-live/id1608156355",
+      "https://apps.apple.com/se/app/atg/id1434660322",
+      "https://play.google.com/store/apps/details?id=se.atg.live&hl=en&gl=SE",
+      "iam.atg.se",
+      "www.atg.se"
+    ],
+    "name": "ATG Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/atg-public-bug-bounty-program"
+  },
+  "bookbeat": {
+    "assets": [
+      "edge.bookbeat.com",
+      "https://api.bookbeat.com",
+      "https://apps.apple.com/se/app/bookbeat-audiobooks-e-books/id1056652614?l=en-GB",
+      "https://play.google.com/store/apps/details?id=com.bookbeat.android&hl=en&pli=1",
+      "https://search-api.bookbeat.com",
+      "https://www.bookbeat.com"
+    ],
+    "name": "BookBeat",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/bookbeat"
+  },
+  "boursobank-bug-bounty-program": {
+    "assets": [
+      "api.boursobank.com",
+      "clients.boursobank.com",
+      "https://apps.apple.com/fr/app/boursobank/id425368900",
+      "https://play.google.com/store/apps/details?id=com.boursorama.android.clients",
+      "tradingboard.boursobank.com",
+      "www.boursobank.com"
+    ],
+    "name": "BoursoBank Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/boursobank-bug-bounty-program"
+  },
+  "bug-bounty-program-blablacar": {
+    "assets": [
+      "https://auth.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua)",
+      "https://edge.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua))",
+      "https://itunes.apple.com/fr/app/blablacar-trusted-carpooling/id341329033?l=en&mt=8",
+      "https://m.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua)",
+      "https://play.google.com/store/apps/details?id=com.comuto&hl=en",
+      "https://www.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua)"
+    ],
+    "name": "Bug Bounty Program - BlaBlaCar",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/bug-bounty-program-blablacar"
+  },
+  "cyberghost-bug-bounty-program": {
+    "assets": [
+      "*.cyberghost.com",
+      "*.cyberghostvpn.com",
+      "Applications/Extensions under https://www.cyberghostvpn.com/download",
+      "CyberGhost VPN servers",
+      "cyberghost.app",
+      "cyberghost.com",
+      "https://api.cyberghostvpn.com",
+      "https://apps.apple.com/us/app/id583009522",
+      "https://play.google.com/store/apps/details?id=de.mobileconcepts.cyberghost",
+      "https://www.cyberghostvpn.com/en_US/apps/linux-vpn",
+      "https://www.cyberghostvpn.com/en_US/apps/macos-vpn",
+      "https://www.cyberghostvpn.com/en_US/apps/windows-vpn"
+    ],
+    "name": "CyberGhost - Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/cyberghost-bug-bounty-program"
+  },
+  "dana-bug-bounty-program": {
+    "assets": [
+      "https://apps.apple.com/id/app/dana/id1437123008",
+      "https://play.google.com/store/apps/details?id=id.dana&hl=en",
+      "m.dana.id",
+      "mgs-gw.m.dana.id"
+    ],
+    "name": "DANA Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/dana-bug-bounty-program"
+  },
+  "datadome-bot-bounty": {
+    "assets": [
+      "*.captcha-delivery.com",
+      "api-js.datadome.co",
+      "https://bounty-fastly.datashield.co",
+      "https://bounty-nginx.datashield.co",
+      "https://bounty-nodejs.datashield.co",
+      "js.datadome.co"
+    ],
+    "name": "DataDome Bot Bounty",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/datadome-bot-bounty"
+  },
+  "datadome-bug-bounty": {
+    "assets": [
+      "https://*.captcha-delivery.com",
+      "https://api-app.datadome.co/",
+      "https://api-js.datadome.co",
+      "https://api.datadome.co",
+      "https://app.datadome.co",
+      "https://auth.datadome.co",
+      "https://customer-api.datadome.co",
+      "https://datadome.co"
+    ],
+    "name": "DataDome Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/datadome-bug-bounty"
+  },
+  "decathlon": {
+    "assets": [
+      "https://(navigate|engage|checkout|internal|cached-api|api).shoppingapp.decathlon.com/*",
+      "https://apps.apple.com/fr/app/decathlon-shopping/id1168607403",
+      "https://play.google.com/store/apps/details?id=com.decathlon.app",
+      "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)/"
+    ],
+    "name": "DECATHLON",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/decathlon"
+  },
+  "doctolib-public-bug-bounty-program": {
+    "assets": [
+      "*.doctolib.(fr|de|it|com|net)",
+      "*.siilo.com",
+      "Special scenarios (see description)",
+      "http://play.google.com/store/apps/details?id=fr.doctolib.www",
+      "https://apps.apple.com/fr/app/doctolib/id925339063",
+      "https://apps.apple.com/ie/app/doctolib-siilo/id1083002150",
+      "https://play.google.com/store/apps/details?id=com.siilo.android&hl=en",
+      "pro.doctolib.(fr|de|it) (see \"Free features for healthcare professionals\"))",
+      "www.doctolib.(fr|de|it)"
+    ],
+    "name": "Doctolib",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/doctolib-public-bug-bounty-program"
+  },
+  "dossier-medical-partage-program": {
+    "assets": [
+      "api.dmp.gouv.fr",
+      "auth.dmp.gouv.fr",
+      "https://sip2.dmp.gouv.fr",
+      "https://www.dmp.fr",
+      "https://www.dmp.gouv.fr",
+      "lps.dmp.gouv.fr",
+      "lps2.dmp.gouv.fr",
+      "web-mh.dmp.gouv.fr",
+      "wps-cps.cv.dmp.gouv.fr",
+      "wps-cps.dmp.gouv.fr"
+    ],
+    "name": "Dossier Medical Partag\u00e9 Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/dossier-medical-partage-program"
+  },
+  "expressvpn-bug-bounty-program": {
+    "assets": [
+      "*.expressvpn.com",
+      "*.polymoon.it",
+      "*.xvservice.net",
+      "*.xvtest.net",
+      "1pw-scim.prd.iat.it.xvservice.net",
+      "Any Applications under https://www.expressvpn.com/latest",
+      "ExpressVPN APIs",
+      "ExpressVPN Router",
+      "ExpressVPN VPN servers",
+      "TrustedServer 100,000 Bonus Award (See Program Policy for Info)",
+      "app.expressmailguard.com",
+      "corp.polymoon.it",
+      "expressvpn.jobs",
+      "gatekeeper.prd.iat.it.xvservice.net",
+      "gh-mail.expressvpn.com",
+      "https://api.blts.kape.com",
+      "https://api.dbs.kape.com",
+      "https://api.dts.kape.com",
+      "https://api.enc.kape.com",
+      "https://api.expressvpn.com",
+      "https://api.jwks.kape.com",
+      "https://api.pcrs.kape.com",
+      "https://cp.expressapisv2.net",
+      "https://github.com/expressvpn/lightway",
+      "https://github.com/expressvpn/wolfssl-rs",
+      "https://xv-cp.apis-staging.xvtest.net/",
+      "iat.it.xvservice.net",
+      "it.xvservice.net",
+      "networkguard.com",
+      "prd.iat.it.xvservice.net",
+      "vector.prd.iat.it.xvservice.net"
+    ],
+    "name": "ExpressVPN - Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/expressvpn-bug-bounty-program"
+  },
+  "ezviz-bug-bounty-program": {
+    "assets": [
+      "*.eziot.com",
+      "*.ezviz.com",
+      "*.ezviz7.com",
+      "*.ezvizlife.com",
+      "*.ezvizru.com",
+      "*.hicloudcam.com",
+      "*.hikops.com",
+      "*.ys7.com",
+      "Hardware found on https://www.ezviz.com/category/security-wifi-cameras",
+      "Hardware found on https://www.ezviz.com/category/smart-home",
+      "api.ezvizlife.com",
+      "open.ys7.com",
+      "www.ezviz.com"
+    ],
+    "name": "Ezviz - Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/ezviz-bug-bounty-program"
+  },
+  "grw-trading-fze-bug-bounty-program": {
+    "assets": [
+      "*.dropxl.com",
+      "*.grwtrading.com"
+    ],
+    "name": "GRW Trading FZE - Open Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/grw-trading-fze-bug-bounty-program"
+  },
+  "harman-international-public-bug-bounty": {
+    "assets": [
+      "Device: JBL Authentics 200",
+      "Device: JBL Authentics 300",
+      "Device: JBL Authentics 500",
+      "Device: JBL Bar 1000MK2",
+      "Device: JBL Bar 1300MK2",
+      "Device: JBL Bar 300MK2",
+      "Device: JBL Bar 500MK2",
+      "Device: JBL Bar 700MK2",
+      "Device: JBL Bar 800MK2",
+      "Device: JBL Boombox 3 Wi-Fi",
+      "Device: JBL Charge 5",
+      "Device: JBL Charge 5 Wi-Fi",
+      "Device: JBL Flip 7",
+      "Device: JBL Live Beam 3",
+      "Device: JBL PartyBox Encore 2",
+      "Device: JBL Tour One M3",
+      "https://apis.onecloud.harman.com",
+      "https://apps.apple.com/fr/app/jbl-one/id1610239857",
+      "https://bluetooth-events.onecloud.harman.com",
+      "https://edgeapis.onecloud.harman.com",
+      "https://events.onecloud.harman.com",
+      "https://ota.onecloud.harman.com",
+      "https://play.google.com/store/apps/details?id=com.jbl.oneapp&hl=fr&gl=US",
+      "https://quantum-events.onecloud.harman.com",
+      "https://tms.onecloud.harman.com"
+    ],
+    "name": "Harman International Lifestyle Products & Services",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/harman-international-public-bug-bounty"
+  },
+  "harman-international-web-applications": {
+    "assets": [
+      "https://be.harmanaudio.com",
+      "https://be.jbl.com",
+      "https://ch.harmanaudio.com",
+      "https://ch.jbl.com",
+      "https://de.harmanaudio.com",
+      "https://de.jbl.com",
+      "https://dk.harmanaudio.com",
+      "https://dk.jbl.com",
+      "https://es.harmankardon.com",
+      "https://fi.harmanaudio.com",
+      "https://fi.harmankardon.com",
+      "https://fi.jbl.com",
+      "https://fr.jbl.com",
+      "https://hu.harmanaudio.com",
+      "https://in.harmankardon.com",
+      "https://in.jbl.com",
+      "https://jp.harmanaudio.com",
+      "https://jp.jbl.com",
+      "https://no.harmanaudio.com",
+      "https://no.harmankardon.com",
+      "https://no.jbl.com",
+      "https://pl.jbl.com",
+      "https://ro.harmanaudio.com",
+      "https://se.harmanaudio.com",
+      "https://uk.harmanaudio.com",
+      "https://uk.jbl.com",
+      "https://us.marklevinson.com",
+      "https://uy.jbl.com",
+      "https://www.akg.com",
+      "https://www.harmanaudio.at",
+      "https://www.harmanaudio.com",
+      "https://www.harmanaudio.com.au",
+      "https://www.harmanaudio.com.br",
+      "https://www.harmanaudio.com.mx",
+      "https://www.harmanaudio.fr",
+      "https://www.harmanaudio.in",
+      "https://www.harmanaudio.nl",
+      "https://www.harmankardon.at",
+      "https://www.harmankardon.be",
+      "https://www.harmankardon.ch",
+      "https://www.harmankardon.co.nz",
+      "https://www.harmankardon.co.uk",
+      "https://www.harmankardon.com",
+      "https://www.harmankardon.com.au",
+      "https://www.harmankardon.com.br",
+      "https://www.harmankardon.com.mx",
+      "https://www.harmankardon.de",
+      "https://www.harmankardon.dk",
+      "https://www.harmankardon.fr",
+      "https://www.harmankardon.nl",
+      "https://www.harmankardon.se",
+      "https://www.jbl.at",
+      "https://www.jbl.cl",
+      "https://www.jbl.co.nz",
+      "https://www.jbl.com",
+      "https://www.jbl.com.ar",
+      "https://www.jbl.com.au",
+      "https://www.jbl.com.br",
+      "https://www.jbl.com.co",
+      "https://www.jbl.com.gt",
+      "https://www.jbl.com.mx",
+      "https://www.jbl.com.pe",
+      "https://www.jbl.es",
+      "https://www.jbl.nl",
+      "https://www.jbl.pr",
+      "https://www.jbl.se",
+      "https://www.lexicon.com"
+    ],
+    "name": "HARMAN International - Web Applications",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/harman-international-web-applications"
+  },
+  "imou-public-bug-bounty-program": {
+    "assets": [
+      "https://app-*.easy4ipcloud.com",
+      "https://app.easy4ipcloud.com",
+      "https://glow.imoulife.com",
+      "https://hg.easy4ipcloud.com",
+      "https://partnerapi.imoulife.com",
+      "https://www.imou.com"
+    ],
+    "name": "IMOU Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/imou-public-bug-bounty-program"
+  },
+  "infomaniak-bug-bounty-program": {
+    "assets": [
+      "*.infomaniak.com",
+      "*.kchat.infomaniak.com",
+      "*.kdrive.infomaniak.com",
+      "*.vod2.infomaniak.com",
+      "5k8vrbdyje.infomaniak.site",
+      "api.infomaniak.com",
+      "api.pub1.infomaniak.cloud",
+      "api.pub2.infomaniak.cloud",
+      "calendar.infomaniak.com",
+      "chk.infomaniak.com",
+      "contacts.infomaniak.com",
+      "etickets.infomaniak.com",
+      "euria.infomaniak.com",
+      "fv3lfbdyjh.infomaniak.site",
+      "hosting-ik.com",
+      "https://apps.apple.com/app/infomaniak-kdrive/id1482778676",
+      "https://apps.apple.com/fr/app/infomaniak-authenticator/id1478424817",
+      "https://apps.apple.com/fr/app/infomaniak-euria/id6754152858",
+      "https://apps.apple.com/fr/app/infomaniak-kchat/id6443845553",
+      "https://apps.apple.com/fr/app/infomaniak-mail/id1622596573",
+      "https://apps.apple.com/fr/app/infomaniak-swisstransfer/id6737686335",
+      "https://github.com/Infomaniak/android-infomaniak-meet",
+      "https://github.com/Infomaniak/desktop-kChat",
+      "https://github.com/Infomaniak/desktop-kDrive",
+      "https://github.com/Infomaniak/desktop-kMeet",
+      "https://github.com/Infomaniak/ios-infomaniak-meet",
+      "https://play.google.com/store/apps/details?id=com.infomaniak.auth",
+      "https://play.google.com/store/apps/details?id=com.infomaniak.chat",
+      "https://play.google.com/store/apps/details?id=com.infomaniak.drive",
+      "https://play.google.com/store/apps/details?id=com.infomaniak.euria",
+      "https://play.google.com/store/apps/details?id=com.infomaniak.mail",
+      "https://play.google.com/store/apps/details?id=com.infomaniak.swisstransfer",
+      "https://play.google.com/store/apps/details?id=com.infomaniak.sync",
+      "infomaniak.events",
+      "ix2smbdyjt.infomaniak.site",
+      "kdrive.infomaniak.com/app/*/preview/*",
+      "kdrive.infomaniak.com/app/office*/*",
+      "kmeet.infomaniak.com",
+      "kpaste.infomaniak.com",
+      "ksuite.infomaniak.com",
+      "ksuite.infomaniak.com/*/kdrive/*/preview/*",
+      "l75pvbdyjo.infomaniak.site",
+      "login.infomaniak.com",
+      "mail.infomaniak.com",
+      "manager.infomaniak.com/*proxy*",
+      "manager.infomaniak.com/v3/*",
+      "player-radio.infomaniak.com",
+      "s3.gva1.infomaniak.cloud",
+      "s3.gva2.infomaniak.cloud",
+      "shop.infomaniak.com",
+      "storage*.infomaniak.com",
+      "swiss-backup*.infomaniak.com",
+      "swisstransfer.infomaniak.com",
+      "sync.infomaniak.com",
+      "vod.infomaniak.com",
+      "welcome.infomaniak.com",
+      "www.infomaniak.com",
+      "www.swisstransfer.com"
+    ],
+    "name": "Infomaniak Bug Bounty program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/infomaniak-bug-bounty-program"
+  },
+  "kiteworks-public-bug-bounty-program-1": {
+    "assets": [
+      "API Playground",
+      "Crown Jewel Heist",
+      "Email Protection Gateway (EPG)",
+      "Kiteworks Android App",
+      "Kiteworks Core",
+      "Kiteworks Desktop Client 2.0",
+      "Kiteworks for Desktop",
+      "Kiteworks for Office Desktop",
+      "Kiteworks for Outlook Desktop",
+      "Kiteworks iOS App",
+      "Managed File Transfer (MFT)",
+      "Secure Data Forms (SDF, aka Advanced Forms)"
+    ],
+    "name": "Kiteworks Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/kiteworks-public-bug-bounty-program-1"
+  },
+  "louis-vuitton-malletier-public-bug-bounty-program": {
+    "assets": [
+      "*.api.louisvuitton.com",
+      "https://[it | fr | us | sg | \u2026].louisvuitton.com",
+      "https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN&source=appshare&subsource=C102099703",
+      "https://apps.apple.com/fr/app/louis-vuitton-city-guide/id1014618396",
+      "https://apps.apple.com/fr/app/louis-vuitton/id709101942",
+      "https://play.google.com/store/apps/details?id=com.vuitton.android&hl=fr&gl=US"
+    ],
+    "name": "Louis Vuitton Malletier - Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program"
+  },
+  "maya-public-bug-bounty-program": {
+    "assets": [
+      "https://api.paymaya.com/",
+      "https://appgallery.huawei.com/app/C101186357",
+      "https://apps.apple.com/am/app/maya-your-all-in-one-money-app/id991673877",
+      "https://connect.paymaya.com/",
+      "https://op.paymaya.com/",
+      "https://paymayabiller-prod.paymaya.com/",
+      "https://payoutapi.maya.ph/",
+      "https://pg.paymaya.com",
+      "https://play.google.com/store/apps/details?id=com.paymaya"
+    ],
+    "name": "Maya - Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/maya-public-bug-bounty-program"
+  },
+  "mediamarktsaturn-bug-bounty-program": {
+    "assets": [
+      "https://apps.apple.com/at/app/mediamarkt-%C3%B6sterreich/id583300669",
+      "https://apps.apple.com/be/app/mediamarkt-belgi%C3%AB/id958993034",
+      "https://apps.apple.com/ch/app/media-markt-schweiz/id1169043480",
+      "https://apps.apple.com/de/app/mediamarkt-deutschland/id386304604",
+      "https://apps.apple.com/de/app/saturn-deutschland/id557562682",
+      "https://apps.apple.com/es/app/mediamarkt-comprar-online/id1438532508",
+      "https://apps.apple.com/it/app/mediaworld-app/id1076895831",
+      "https://apps.apple.com/nl/app/mediamarkt-nederland/id573907448",
+      "https://apps.apple.com/pl/app/mediamarkt-polska/id6470200706",
+      "https://apps.apple.com/tr/app/mediamarkt-t%C3%BCrkiye/id908956795",
+      "https://play.google.com/store/apps/details?id=at.com.media.markt",
+      "https://play.google.com/store/apps/details?id=be.com.media.markt",
+      "https://play.google.com/store/apps/details?id=ch.mediamarkt",
+      "https://play.google.com/store/apps/details?id=com.media.markt",
+      "https://play.google.com/store/apps/details?id=com.media.saturn",
+      "https://play.google.com/store/apps/details?id=es.mediamarkt.app",
+      "https://play.google.com/store/apps/details?id=it.mediamarket.mediaworld",
+      "https://play.google.com/store/apps/details?id=nl.com.media.markt",
+      "https://play.google.com/store/apps/details?id=pl.mediamarkt",
+      "https://play.google.com/store/apps/details?id=tr.com.media.markt",
+      "https://www.mediamarkt.at",
+      "https://www.mediamarkt.be",
+      "https://www.mediamarkt.ch",
+      "https://www.mediamarkt.com.tr",
+      "https://www.mediamarkt.de",
+      "https://www.mediamarkt.es",
+      "https://www.mediamarkt.hu",
+      "https://www.mediamarkt.nl",
+      "https://www.mediamarkt.pl",
+      "https://www.mediaworld.it",
+      "https://www.saturn.de"
+    ],
+    "name": "MediaMarktSaturn Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program"
+  },
+  "mon-espace-sante-mes": {
+    "assets": [
+      "admincms.developer.monespacesante.fr",
+      "admincms.monespacesante.fr",
+      "adminstore.developer.monespacesante.fr",
+      "adminstore.monespacesante.fr",
+      "am.developer.monespacesante.fr",
+      "am.editeur.preprod.monespacesante.fr",
+      "am.monespacesante.fr",
+      "am.preprod.monespacesante.fr",
+      "api.developer.monespacesante.fr",
+      "api.editeur.preprod.monespacesante.fr",
+      "api.monespacesante.fr",
+      "api.preprod.monespacesante.fr",
+      "apps.apple.com/fr/app/mon-espace-sant%C3%A9/id1589255019 (iOS)",
+      "auth.monespacesante.fr",
+      "auth.preprod.monespacesante.fr",
+      "cms.monespacesante.fr",
+      "editeur.am.monespacesante.fr",
+      "editeur.api.monespacesante.fr",
+      "editeurs.developer.monespacesante.fr",
+      "editeurs.monespacesante.fr",
+      "fhir.developer.monespacesante.fr",
+      "fhir.monespacesante.fr",
+      "knowage.developer.monespacesante.fr",
+      "knowage.monespacesante.fr",
+      "play.google.com/store/apps/details?id=fr.assurancemaladie.monespacesante&showAllReviews=true (Android)",
+      "preprod.am.monespacesante.fr",
+      "preprod.api.monespacesante.fr",
+      "preprod.auth.monespacesante.fr",
+      "preprod.editeur.am.monespacesante.fr",
+      "preprod.editeur.api.monespacesante.fr",
+      "preprod.monespacesante.fr",
+      "preprod1.monespacesante.fr",
+      "preprod2.monespacesante.fr",
+      "securite.monespacesante.fr",
+      "support.monespacesante.fr",
+      "wps-cps.dmp.monespacesante.fr",
+      "www.am.monespacesante.fr",
+      "www.editeur.am.monespacesante.fr",
+      "www.editeur.api.monespacesante.fr",
+      "www.monespacesante.fr",
+      "www.preprod.monespacesante.fr",
+      "www.preprod1.monespacesante.fr",
+      "www.preprod2.monespacesante.fr"
+    ],
+    "name": "Mon Espace Sant\u00e9 (MES)",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/mon-espace-sante-mes"
+  },
+  "moneybox-bug-bounty": {
+    "assets": [
+      "https://admin-roundups.moneyboxapp.org",
+      "https://admin.moneyboxapp.org",
+      "https://api.moneyboxapp.com",
+      "https://apps.apple.com/gb/app/moneybox-save-and-invest/id1049797239",
+      "https://play.google.com/store/apps/details?id=com.moneyboxapp",
+      "https://sycamore.moneyboxapp.org"
+    ],
+    "name": "Moneybox Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/moneybox-bug-bounty"
+  },
+  "onedoc-sa-bug-bounty-program": {
+    "assets": [
+      "https://api.onedoc.ch",
+      "https://pro.onedoc.ch",
+      "https://telehealth.onedoc.ch",
+      "https://www.onedoc.ch"
+    ],
+    "name": "OneDoc",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/onedoc-sa-bug-bounty-program"
+  },
+  "ooredoo-qpsc-bug-bounty-program": {
+    "assets": [
+      "https://apps.apple.com/qa/app/ooredoo-qatar/id619828745",
+      "https://mobile.ooredoo.qa",
+      "https://play.google.com/store/apps/details?id=qa.ooredoo.android&hl=en&gl=US",
+      "https://selfcare.ooredoo.qa",
+      "https://www.ooredoo.qa"
+    ],
+    "name": "Ooredoo QPSC - Customer Portal Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/ooredoo-qpsc-bug-bounty-program"
+  },
+  "otto-de-bug-bounty": {
+    "assets": [
+      "https://apps.apple.com/de/app/otto-shopping-m%C3%B6bel/id404844644",
+      "https://mmp.otto.de",
+      "https://orbidder.otto.de",
+      "https://play.google.com/store/apps/details?id=de.cellular.ottohybrid&hl=de",
+      "https://retail-api.otto.de",
+      "https://supplier-connect.otto.de",
+      "https://www.lascana.de/",
+      "https://www.otto.de",
+      "https://www.otto.de/jobs",
+      "https://www.teleoptiprd.otto.de"
+    ],
+    "name": "OTTO.DE Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/otto-de-bug-bounty"
+  },
+  "outscale": {
+    "assets": [
+      "Any resource created or accessed with the Outscale Cloud on eu-west-2 region -  created by the Hunter",
+      "https://cockpit-eu-west-2.outscale.com/",
+      "https://directlink.eu-west-2.outscale.com",
+      "https://eim.eu-west-2.outscale.com",
+      "https://fcu.eu-west-2.outscale.com",
+      "https://lbu.eu-west-2.outscale.com",
+      "https://oos.eu-west-2.outscale.com"
+    ],
+    "name": "3DS OUTSCALE",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/outscale"
+  },
+  "ovh": {
+    "assets": [
+      "*.soyoustart.com",
+      "api.ovh.com",
+      "www.ovh.com"
+    ],
+    "name": "OVHcloud",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/ovh"
+  },
+  "paddle-com-public-bug-bounty-program": {
+    "assets": [
+      "https://api.paddle.com",
+      "https://customer-portal.paddle.com",
+      "https://developer.paddle.com",
+      "https://login.paddle.com",
+      "https://paddle.net",
+      "https://sandbox-api.paddle.com",
+      "https://sandbox-buy.paddle.com",
+      "https://sandbox-checkout-service.paddle.com",
+      "https://sandbox-login.paddle.com",
+      "https://sandbox-vendors.paddle.com",
+      "https://vendors.paddle.com",
+      "https://www.paddle.com"
+    ],
+    "name": "Paddle.com Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/paddle-com-public-bug-bounty-program"
+  },
+  "pine-labs-bug-bounty-program": {
+    "assets": [
+      "analytics.pinelabs.com",
+      "dashboard.pluralonline.com",
+      "https://api.pluralonline.com",
+      "https://api.pluralpay.in",
+      "https://billingserver.pinelabs.com",
+      "https://board.pinelabs.com",
+      "https://credit.pinelabs.com",
+      "https://emistores.pinelabs.com",
+      "https://lounge.pinelabs.com/loungeui/login",
+      "https://myplutus.pinelabs.my",
+      "https://nbs.pinelabs.com",
+      "https://pinepg.in",
+      "https://pinepgconsole.in:9099",
+      "https://play.google.com/store/apps/details?id=com.pinelabs.emicatalogue.pinelabs&hl=uz",
+      "https://pluralcheckout.pinepg.in",
+      "https://trm.pinelabs.ae",
+      "https://www.letspaylater.ph",
+      "https://www.pinelabs.ae",
+      "https://www.pinelabs.com",
+      "https://www.pinelabs.my",
+      "https://www.pinelabs.us",
+      "trm.pinepaymentsolutions.com"
+    ],
+    "name": "Pine Labs Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/pine-labs-bug-bounty-program"
+  },
+  "private-internet-access-bug-bounty-program": {
+    "assets": [
+      "*.piaservers.com",
+      "*.piaservers.net",
+      "*.privateinternetaccess.com",
+      "Applications/Extensions under https://www.privateinternetaccess.com/download",
+      "PIA VPN servers",
+      "api.privateinternetaccess.com",
+      "https://apps.apple.com/us/app/private-internet-access-anonymous/id955626407",
+      "https://play.google.com/store/apps/details?id=com.privateinternetaccess.android&hl=en",
+      "https://privateinternetaccess.com/api/client/v5",
+      "https://www.privateinternetaccess.com/download/linux-vpn",
+      "https://www.privateinternetaccess.com/download/mac-vpn",
+      "https://www.privateinternetaccess.com/download/windows-vpn"
+    ],
+    "name": "Private Internet Access - Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/private-internet-access-bug-bounty-program"
+  },
+  "programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd": {
+    "assets": [
+      "*.cyber.gouv.qc.ca",
+      "https://auth-ywh.it.authentification.si.gouv.qc.ca/"
+    ],
+    "name": "Programme de prime aux bogues du Gouvernement du Qu\u00e9bec",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd"
+  },
+  "sante-publique-france-bugbounty-public-program": {
+    "assets": [
+      "mangerbouger.fr",
+      "professionnels.vaccination-info-service.fr",
+      "sso.mangerbouger.fr",
+      "vaccination-info-service.fr",
+      "www.1000-premiers-jours.fr",
+      "www.onsexprime.fr",
+      "www.tabac-info-service.fr",
+      "www.vivre-avec-la-chaleur.fr"
+    ],
+    "name": "Sant\u00e9 Publique France Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program"
+  },
+  "sogexia": {
+    "assets": [
+      "https://my.sogexia.com",
+      "https://play.google.com/store/apps/details?id=io.gonative.android.xjndrq&hl=fr",
+      "itmss://apps.apple.com/us/app/id1510360750?ign-mscache=1"
+    ],
+    "name": "Sogexia",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/sogexia"
+  },
+  "swapcard": {
+    "assets": [
+      "api.swapcard.com",
+      "app.swapcard.com",
+      "chat-api.swapcard.com/graphql",
+      "developer.swapcard.com/event-admin/graphql",
+      "https://apps.apple.com/fr/app/swapcard/id879488719",
+      "https://play.google.com/store/apps/details?id=com.swapcard.apps.android&hl=fr",
+      "img.swapcard.com",
+      "login.swapcard.com",
+      "studio-api.swapcard.com",
+      "studio.swapcard.com",
+      "t.swapcard.com",
+      "team.swapcard.com"
+    ],
+    "name": "Swapcard",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/swapcard"
+  },
+  "swiss-post": {
+    "assets": [
+      "(*.post.ch:80|*.post.ch:443) AND 194.41.128.0/17",
+      "https://account.post.ch",
+      "https://apps.apple.com/ch/app/die-post/id378676700",
+      "https://billingonline.post.ch/OnlinePayment/Web/v1/BOI",
+      "https://play.google.com/store/apps/details?id=com.nth.swisspost&hl=de_CH&gl=US",
+      "https://service.post.ch/ekp-web/",
+      "https://service.post.ch/ele-klp/ele/",
+      "https://service.post.ch/zopa/app/",
+      "https://shop.post.ch/shop"
+    ],
+    "name": "Swiss Post",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/swiss-post"
+  },
+  "swiss-post-evoting": {
+    "assets": [
+      "Protocol of the Swiss Post Voting System",
+      "Protocol of the Swiss Post Voting System 2.0 (Whitepaper)",
+      "Scenarios with Special Bounties",
+      "Source Code",
+      "System Specification"
+    ],
+    "name": "Swiss Post - E-Voting",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/swiss-post-evoting"
+  },
+  "teamviewer-bounty-program": {
+    "assets": [
+      "https://account.teamviewer.com",
+      "https://apps.apple.com/de/app/teamviewer-quicksupport/id661649585",
+      "https://apps.apple.com/de/app/teamviewer-remote-control/id692035811",
+      "https://login.teamviewer.com",
+      "https://play.google.com/store/apps/details?id=com.teamviewer.host.market&hl=en&gl=US",
+      "https://play.google.com/store/apps/details?id=com.teamviewer.quicksupport.market&hl=en&gl=US",
+      "https://play.google.com/store/apps/details?id=com.teamviewer.teamviewer.market.mobile&hl=en&gl=US",
+      "https://web.teamviewer.com",
+      "https://www.teamviewer.com/en/products/teamviewer/"
+    ],
+    "name": "TeamViewer - Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/teamviewer-bounty-program"
+  },
+  "telenor-sweden-public-bug-bounty-program": {
+    "assets": [
+      "*.api.vimla.se",
+      "*.bredbandsbolaget.se",
+      "*.europolitan.se",
+      "*.foretagsportalen.telenor.se",
+      "*.inpli.se",
+      "*.mitt.vimla.se",
+      "*.mittforetag.telenor.se",
+      "*.ownit.se",
+      "*.profile.telenor.se",
+      "*.signin.telenor.se",
+      "*.telenor.se",
+      "*.telenorinpli.se",
+      "*.vimla.io",
+      "*.vimla.se",
+      "*.vimla.work",
+      "https://apps.apple.com/se/app/vimla/id1233271881  https://play.google.com/store/apps/details?id=com.vimlaapp&hl=en",
+      "https://play.google.com/store/apps/details?id=com.vimlaapp&hl=en",
+      "ownit.se",
+      "telenor.se",
+      "vimla.se"
+    ],
+    "name": "Telenor Sweden Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program"
+  },
+  "tencent-bug-bounty-program": {
+    "assets": [
+      "Core Assets In-Scope Products (for the full list please visit https://en.security.tencent.com/index.php/policy)",
+      "Non Core Assets In-Scope Products (for the full list please visit https://en.security.tencent.com/index.php/policy)"
+    ],
+    "name": "Tencent Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/tencent-bug-bounty-program"
+  },
+  "thuringer-aufbaubank-bug-bounty-program": {
+    "assets": [
+      "https://login.aufbaubank.de",
+      "https://thueringer-foerderportal.eu"
+    ],
+    "name": "Th\u00fcringer Aufbaubank Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/thuringer-aufbaubank-bug-bounty-program"
+  },
+  "toom-baumarkt-gmbh-bug-bounty-program": {
+    "assets": [
+      "https://api.toom.de",
+      "https://toom.de"
+    ],
+    "name": "toom Baumarkt GmbH - Webshop",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program"
+  },
+  "vfs-global-bug-bounty-program": {
+    "assets": [
+      "*. vfsevisa.id",
+      "*.directverify.in",
+      "*.docswallet.com",
+      "*.onevasco.com",
+      "*.vfsai.com",
+      "*.vfsevisa.com",
+      "*.vfsglobal.(com|co.uk|ca)",
+      "*.vfsglobal.by",
+      "agents.tasheer.com",
+      "biometservices.com",
+      "evisa.gov.mz",
+      "https://cicforms.mioot.com/",
+      "https://equatorialguinea-evisa.com",
+      "https://indonesiavoa.vfsevisa.id/",
+      "https://mohesr.vfsglobal.com/forms/CVUAE/admin/",
+      "https://online.srilankaevisa.lk/lka/en/login",
+      "https://uketa.vfsglobal.com/forms/UKETA/",
+      "https://vc.tasheer.com/",
+      "https://vfs.mioot.com/",
+      "https://vfseu.mioot.com/",
+      "https://vfsforms.mioot.com/",
+      "https://www.vfsglobalcustomerexperience.com/CustomerFeedback/GeneralFeedback/Index",
+      "https://www.visaforkorea-sl.com/",
+      "phlonline.vfsevisa.cn",
+      "phlportal.vfsevisa.cn",
+      "www.vfsvisaonline.com"
+    ],
+    "name": "VFS Global Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/vfs-global-bug-bounty-program"
+  },
+  "vidaxl-services-open-bug-bounty-program": {
+    "assets": [
+      "*.vidaxl.io",
+      "*.vidaxl.net",
+      "*.vidaxl.org",
+      "www.vidaxl.(at|be|bg|ch|co.uk.com|com.au|com.ua|com|cz|de|dk|ee|es|fi|fr|gr|ie|is|it|hr|hu|lt|lv|no|nl|pl|pt|ro|se|si|sk|uk|ae|ca|jp)"
+    ],
+    "name": "vidaXL Services - Open Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/vidaxl-services-open-bug-bounty-program"
+  },
+  "vincisa-public-program": {
+    "assets": [
+      "actionnaires.vinci.com",
+      "boost.vinci.com",
+      "castor.vinci.com",
+      "emag.vinci.com",
+      "essentials.vinci.com",
+      "essentiel.vinci.com",
+      "jobs.vinci.com",
+      "leonard.vinci.com",
+      "solutions-environnement.vinci.com",
+      "stats.vinci.com",
+      "survey.vinci.com",
+      "v\u0153ux.vinci.com",
+      "www.chaire-arpenter.fr",
+      "www.fondation-vinci.com",
+      "www.habileoh.com",
+      "www.lab-recherche-environnement.org",
+      "www.trajeoh.com",
+      "www.vinci-vie.fr",
+      "www.vinci.com"
+    ],
+    "name": "VINCI SA - Public program",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/vincisa-public-program"
+  },
+  "yes-we-hack": {
+    "assets": [
+      "https://api.yeswehack.com",
+      "https://apps.yeswehack.com",
+      "https://www.yeswehack.com",
+      "https://yeswehack.com"
+    ],
+    "name": "YesWeHack",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/yes-we-hack"
+  },
+  "zecible-public-bug-bounty-program": {
+    "assets": [
+      "cam.notebleue.pro",
+      "git.notebleue.pro",
+      "odoo.zecible.pro",
+      "registre.notebleue.pro",
+      "svn.notebleue.pro",
+      "todo.notebleue.pro",
+      "webtoolbox.notebleue.pro",
+      "ywh.admin.zecible.fr",
+      "ywh.api.zecible.fr",
+      "ywh.comptage.zecible.fr",
+      "ywh.crons.zecible.fr",
+      "ywh.dev.zecible.fr",
+      "ywh.fichiers.zecible.fr",
+      "ywh.mydata.zecible.fr",
+      "ywh.routage.zecible.fr",
+      "ywh.static.zcb.fr",
+      "ywh.static.zecible.fr",
+      "ywh.update.zecible.fr",
+      "ywh.verify.zecible.fr",
+      "ywh.zcb.fr"
+    ],
+    "name": "ZECIBLE PUBLIC BUG BOUNTY PROGRAM",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/zecible-public-bug-bounty-program"
+  }
+}
