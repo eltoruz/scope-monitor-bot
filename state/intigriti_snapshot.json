@@ -910,19 +910,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail"
   },
-  "monzobank/monzopublicbugbountyprogram": {
-    "assets": [
-      "*.monzo.com",
-      "*.prod-ffs.io",
-      "1052238659",
-      "co.uk.getmondo",
-      "monzo.com",
-      "www.monzo.com"
-    ],
-    "name": "Monzo Public Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail"
-  },
   "mv/mobilevikings": {
     "assets": [
       "*.acc-pub.mobilevikings.be",
