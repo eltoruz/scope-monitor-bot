@@ -636,7 +636,9 @@
     "url": "https://hackerone.com/coinspot"
   },
   "common_codes": {
-    "assets": [],
+    "assets": [
+      "eudi-hub.gov.de"
+    ],
     "name": "d-you App & German EUDI Wallet Ecosystem",
     "offers_bounties": true,
     "url": "https://hackerone.com/common_codes"
@@ -4145,6 +4147,7 @@
   },
   "urbancompany": {
     "assets": [
+      "partner.urbancompany.com",
       "www.urbanclap.com",
       "www.urbancompany.com"
     ],
