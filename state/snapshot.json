@@ -318,6 +318,17 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/banco_plata"
   },
+  "basecamp": {
+    "assets": [
+      "*.hey.com",
+      "app.basecamp.com",
+      "launchpad.37signals.com",
+      "world.hey.com"
+    ],
+    "name": "Basecamp",
+    "offers_bounties": true,
+    "url": "https://hackerone.com/basecamp"
+  },
   "bcny": {
     "assets": [
       "bcny.com",
