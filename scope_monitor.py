@@ -262,7 +262,7 @@ def load_known(path: Path) -> set[str] | None:
 
 def save_known(path: Path, known: set[str]) -> None:
     STATE_DIR.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(sorted(known), indent=2))
+    path.write_text(json.dumps(sorted(known), indent=2) + "\n")
 
 
 def diff(old: dict, new: dict) -> tuple[list[str], dict[str, list[str]]]:
