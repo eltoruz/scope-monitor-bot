@@ -240,6 +240,31 @@ def save_snapshot(path: Path, snap: dict) -> None:
     path.write_text(json.dumps(snap, indent=2, sort_keys=True))
 
 
+def known_path_for(snapshot_path: Path) -> Path:
+    name = snapshot_path.name
+    if name == "snapshot.json":
+        return snapshot_path.with_name("known.json")
+    return snapshot_path.with_name(name.replace("_snapshot.json", "_known.json"))
+
+
+def load_known(path: Path) -> set[str] | None:
+    if path.exists():
+        try:
+            data = json.loads(path.read_text())
+        except (json.JSONDecodeError, OSError):
+            return None
+        if isinstance(data, list):
+            return {str(x) for x in data}
+        if isinstance(data, dict):
+            return set(data)
+    return None
+
+
+def save_known(path: Path, known: set[str]) -> None:
+    STATE_DIR.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(sorted(known), indent=2))
+
+
 def diff(old: dict, new: dict) -> tuple[list[str], dict[str, list[str]]]:
     """Kembalikan (program_baru, {handle_lama: [aset_baru...]})."""
     new_programs = [h for h in new if h not in old]
@@ -344,6 +369,7 @@ def main() -> int:
 
     source = DATA_SOURCES[args.platform]
     snapshot_path = STATE_DIR / source["snapshot"]
+    known_path = known_path_for(snapshot_path)
 
     if args.no_color or not sys.stdout.isatty():
         globals().update(RESET="", BOLD="", GREEN="", CYAN="", YELLOW="", DIM="", RED="")
@@ -356,19 +382,28 @@ def main() -> int:
 
     new_snap = build_snapshot(data, args.platform, args.bounty_only)
     old_snap = load_snapshot(snapshot_path)
+    known = load_known(known_path)
+    if known is None:
+        # Migrasi: program yang sudah ada dianggap pernah terlihat supaya
+        # tidak dilaporkan sebagai "baru" saat file known belum ada.
+        known = set(old_snap or {}) | set(new_snap)
 
     if old_snap is None:
         save_snapshot(snapshot_path, new_snap)
+        save_known(known_path, known)
         print(f"{YELLOW}Baseline dibuat: {len(new_snap)} program tersimpan.{RESET}")
         print(f"{DIM}Jalankan lagi nanti untuk melihat program/aset baru.{RESET}")
         return 0
 
     if args.snapshot_only:
         save_snapshot(snapshot_path, new_snap)
+        save_known(known_path, known)
         print(f"{DIM}Snapshot diperbarui ({len(new_snap)} program).{RESET}")
         return 0
 
-    new_programs, new_assets = diff(old_snap, new_snap)
+    new_programs_all, new_assets = diff(old_snap, new_snap)
+    new_programs = [h for h in new_programs_all if h not in known]
+    known.update(new_snap)
 
     show_progs = not args.new_assets
     show_assets = not args.new_programs
@@ -397,11 +432,13 @@ def main() -> int:
         if not notify():
             return 1
         save_snapshot(snapshot_path, new_snap)
+        save_known(known_path, known)
         return 0
 
     if total == 0:
         print(f"{DIM}Tidak ada perubahan sejak snapshot terakhir.{RESET}")
         save_snapshot(snapshot_path, new_snap)
+        save_known(known_path, known)
         return 0
 
     if show_progs and new_programs:
@@ -428,6 +465,7 @@ def main() -> int:
     if not notify():
         return 1
     save_snapshot(snapshot_path, new_snap)
+    save_known(known_path, known)
     return 0
 
 

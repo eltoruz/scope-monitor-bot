@@ -75,6 +75,14 @@ campur `--bounty-only` dan tanpa `--bounty-only` kalau ingin diff bersih.
 - Aset diambil dari `targets.in_scope[].target`.
 - Hanya program `public = true` dan `disabled = false`.
 
+## Data flapping & known handles
+
+Snapshot menyimpan file `*_known.json` berisi semua handle program yang pernah
+terlihat. Kalau sebuah program hilang sementara dari sumber data lalu muncul
+lagi, program itu **tidak** dilaporkan sebagai program baru. Ini terutama
+penting untuk Intigriti, yang datanya kadang flapping (program muncul/hilang
+antar update mirror).
+
 
 ## Private program HackerOne
 
