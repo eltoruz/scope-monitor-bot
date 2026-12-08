@@ -1329,6 +1329,18 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/easyagile"
   },
+  "eazybi": {
+    "assets": [
+      "https://docs.eazybi.com/",
+      "https://marketplace.atlassian.com/apps/1211051/eazybi-reports-and-charts-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1211051/eazybi-reports-and-charts-for-jira?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1219504/eazybi-reports-and-charts-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1219504/eazybi-reports-and-charts-for-confluence?hosting=datacenter"
+    ],
+    "name": "eazyBI",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/eazybi"
+  },
   "elementor": {
     "assets": [
       "http://activitylog.io/",
