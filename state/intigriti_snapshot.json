@@ -908,31 +908,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail"
   },
-  "mv/mobilevikings": {
-    "assets": [
-      "*.acc-pub.mobilevikings.be",
-      "*.acc.mobilevikings.be",
-      "*.dev-pub.mobilevikings.be",
-      "*.dev.mobilevikings.be",
-      "*.mas.mobilevikings.be",
-      "*.mobilevikings.be",
-      "*.prd-pub.mobilevikings.be",
-      "*.prd.mobilevikings.be",
-      "api.unleashed.be",
-      "forms.mobilevikings.be",
-      "jimmobile.be",
-      "mgm.mobilevikings.be",
-      "mobilevikings.be",
-      "uwa.mobilevikings.be",
-      "vikingco.be",
-      "vikingdeals.be",
-      "vikinglab.be",
-      "vpn.mobilevikings.be"
-    ],
-    "name": "Mobile Vikings",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/mv/mobilevikings/detail"
-  },
   "nexo/nexo": {
     "assets": [
       "https://nexo.com/",
