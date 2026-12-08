@@ -3057,6 +3057,19 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/omarchy"
   },
+  "omise": {
+    "assets": [
+      "api.omise.co",
+      "dashboard.omise.co",
+      "offsite.omise.co",
+      "vault.omise.co",
+      "www.omise.co",
+      "www.opn.ooo"
+    ],
+    "name": "Omise",
+    "offers_bounties": true,
+    "url": "https://hackerone.com/omise"
+  },
   "oppo_bbp": {
     "assets": [
       "http://open.oppomobile.com",
