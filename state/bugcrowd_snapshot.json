@@ -969,25 +969,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/chipotle-mbb-og"
   },
-  "cisconetworking": {
-    "assets": [
-      "*.ikarem.io",
-      "*.meraki.com",
-      "*.network-auth.com",
-      "Cisco Campus Gateways",
-      "Cisco Catalyst 9200L Series Switches (Cloud-Managed)",
-      "Cisco Meraki Dashboard Mobile Application (iOS and Android)",
-      "Cisco Meraki MG Fixed Wireless Access Devices",
-      "Cisco Meraki MR Access Points",
-      "Cisco Meraki MS Switches",
-      "Cisco Meraki MV Smart Cameras",
-      "Cisco Meraki MX & Z Series Security Appliances (Including vMX)",
-      "Cisco Meraki Systems Manager"
-    ],
-    "name": "Cisco Networking",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/cisconetworking"
-  },
   "city-of-vienna-mbb-og": {
     "assets": [
       "AS16314",
@@ -2184,6 +2165,30 @@
     "name": "Lime",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/lime"
+  },
+  "linktree-mbb-og": {
+    "assets": [
+      "*.linktree-extensions.com",
+      "https://*.plannthat.com",
+      "https://album.link",
+      "https://apps.apple.com/au/app/plann-preview-for-instagram/id1106201141",
+      "https://artist.link",
+      "https://linktr.ee",
+      "https://linktree.app.link/LinktreeWebsite?utm_medium=Linktree_Footer",
+      "https://linktree.com",
+      "https://mylink.page",
+      "https://odesli.co",
+      "https://odesli.com",
+      "https://play.google.com/store/search?q=plann&c=apps",
+      "https://playlist.link",
+      "https://pods.link",
+      "https://song.link",
+      "https://songlink.io",
+      "https://tr.ee"
+    ],
+    "name": "Linktree",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/linktree-mbb-og"
   },
   "litew8": {
     "assets": [
