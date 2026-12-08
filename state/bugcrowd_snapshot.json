@@ -969,25 +969,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/chipotle-mbb-og"
   },
-  "cisconetworking": {
-    "assets": [
-      "*.ikarem.io",
-      "*.meraki.com",
-      "*.network-auth.com",
-      "Cisco Campus Gateways",
-      "Cisco Catalyst 9200L Series Switches (Cloud-Managed)",
-      "Cisco Meraki Dashboard Mobile Application (iOS and Android)",
-      "Cisco Meraki MG Fixed Wireless Access Devices",
-      "Cisco Meraki MR Access Points",
-      "Cisco Meraki MS Switches",
-      "Cisco Meraki MV Smart Cameras",
-      "Cisco Meraki MX & Z Series Security Appliances (Including vMX)",
-      "Cisco Meraki Systems Manager"
-    ],
-    "name": "Cisco Networking",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/cisconetworking"
-  },
   "city-of-vienna-mbb-og": {
     "assets": [
       "AS16314",
