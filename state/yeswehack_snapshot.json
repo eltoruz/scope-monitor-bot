@@ -818,15 +818,6 @@
     "offers_bounties": true,
     "url": "https://yeswehack.com/programs/tencent-bug-bounty-program"
   },
-  "thuringer-aufbaubank-bug-bounty-program": {
-    "assets": [
-      "https://login.aufbaubank.de",
-      "https://thueringer-foerderportal.eu"
-    ],
-    "name": "Th\u00fcringer Aufbaubank Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://yeswehack.com/programs/thuringer-aufbaubank-bug-bounty-program"
-  },
   "toom-baumarkt-gmbh-bug-bounty-program": {
     "assets": [
       "https://api.toom.de",
