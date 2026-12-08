@@ -2185,30 +2185,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/lime"
   },
-  "linktree-mbb-og": {
-    "assets": [
-      "*.linktree-extensions.com",
-      "https://*.plannthat.com",
-      "https://album.link",
-      "https://apps.apple.com/au/app/plann-preview-for-instagram/id1106201141",
-      "https://artist.link",
-      "https://linktr.ee",
-      "https://linktree.app.link/LinktreeWebsite?utm_medium=Linktree_Footer",
-      "https://linktree.com",
-      "https://mylink.page",
-      "https://odesli.co",
-      "https://odesli.com",
-      "https://play.google.com/store/search?q=plann&c=apps",
-      "https://playlist.link",
-      "https://pods.link",
-      "https://song.link",
-      "https://songlink.io",
-      "https://tr.ee"
-    ],
-    "name": "Linktree",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/linktree-mbb-og"
-  },
   "litew8": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1230303/project-templates-for-jira?hosting=cloud&tab=overview",
@@ -2356,6 +2332,18 @@
     "name": "Majid Al Futtaim Properties",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/mallofemirates"
+  },
+  "marketplaceexpert": {
+    "assets": [
+      "https://marketplace.atlassian.com/apps/1211022/?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1211022/?hosting=datacenter&tab=overview",
+      "https://marketplace.atlassian.com/apps/1211022/links-hierarchy-jira-agile?hosting=server&tab=overview",
+      "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=datacenter&tab=overview",
+      "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=server&tab=overview"
+    ],
+    "name": "Marketplace Expert SL",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/marketplaceexpert"
   },
   "marvelutionbv": {
     "assets": [
