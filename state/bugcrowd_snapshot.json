@@ -1672,7 +1672,7 @@
       "Hytale Game Client",
       "Hytale Game Server",
       "Hytale Launcher",
-      "http://arcanitegames.ca/",
+      "http://hytale.dev",
       "https://accounts.hytale.com/login",
       "https://hytale.com/",
       "https://hytale.dev/",
@@ -2356,18 +2356,6 @@
     "name": "Majid Al Futtaim Properties",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/mallofemirates"
-  },
-  "marketplaceexpert": {
-    "assets": [
-      "https://marketplace.atlassian.com/apps/1211022/?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1211022/?hosting=datacenter&tab=overview",
-      "https://marketplace.atlassian.com/apps/1211022/links-hierarchy-jira-agile?hosting=server&tab=overview",
-      "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=datacenter&tab=overview",
-      "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=server&tab=overview"
-    ],
-    "name": "Marketplace Expert SL",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/marketplaceexpert"
   },
   "marvelutionbv": {
     "assets": [
