@@ -1,4 +1,38 @@
 {
+  "Uphold/upholdcom": {
+    "assets": [
+      "*.optimuscards.com",
+      "*.topperpay.com",
+      "*.uphold.com",
+      "Uphold: Buy BTC, ETH and 300+",
+      "Uphold: Buy BTC, ETH and 360+",
+      "api-sandbox.uphold.com",
+      "api-sandbox.uphold.com/graphql",
+      "api.portal.enterprise.uphold.com",
+      "api.sandbox.topperpay.com",
+      "app.sandbox.topperpay.com",
+      "docs.optimuscards.com",
+      "docs.topperpay.com",
+      "docs.uphold.com",
+      "github.com/uphold/*",
+      "graphql.sandbox.topperpay.com/graphql",
+      "https://api.enterprise.sandbox.uphold.com/core",
+      "https://api.enterprise.sandbox.uphold.com/kyc-connector",
+      "https://api.enterprise.sandbox.uphold.com/market-pulse",
+      "https://api.enterprise.sandbox.uphold.com/topper",
+      "https://api.enterprise.sandbox.uphold.com/trading",
+      "https://api.enterprise.sandbox.uphold.com/widgets",
+      "portal.enterprise.uphold.com",
+      "uatcms.optimuscards.com",
+      "wallet-sandbox.uphold.com",
+      "www.optimuscards.com",
+      "www.topperpay.com",
+      "www.uphold.com"
+    ],
+    "name": "Uphold",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail"
+  },
   "aikido/aikido": {
     "assets": [
       "app.aikido.dev"
@@ -853,6 +887,64 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/intigriti/intigriti/detail"
   },
+  "kinepolis/website": {
+    "assets": [
+      "*.kinepolis.be",
+      "*.kinepolis.ch",
+      "*.kinepolis.com",
+      "*.kinepolis.fr",
+      "*.kinepolis.lu",
+      "*.kinepolis.nl",
+      "*.klubcinema.fr",
+      "*.landmarkcinemas.com",
+      "*.megatix.be",
+      "*.mjrtheatres.com",
+      "522089287",
+      "booking.mjrtheatres.com",
+      "business.kinepolis.be",
+      "business.kinepolis.lu",
+      "business.kinepolis.nl",
+      "com.inthepocket.kinepolis",
+      "egaming.kinepolis.es",
+      "extras-acc.landmarkcinemas.com",
+      "extras.landmarkcinemas.com",
+      "https://movieclub-int.kinepolis.com",
+      "https://movienow-int.kinepolis.be/admin",
+      "https://shop-acc.kinepolis.be/",
+      "identityserver-acc.landmarkcinemas.com",
+      "identityserver.landmarkcinemas.com",
+      "kinepolis-studio.be",
+      "kinepolis.megatix.be",
+      "kinepolis/id368204284",
+      "luxfilmfestfilms.megatix.be",
+      "luxfilmfestproducts.megatix.be",
+      "luxfilmfesttickets.megatix.be",
+      "movieapi.kinepolis.megatix.be",
+      "nz.co.vista.android.movie.mjrtheatres",
+      "stage.landmarkcinemas.com",
+      "tickets.kinepolis.be",
+      "tickets.kinepolis.ch",
+      "tickets.kinepolis.es",
+      "tickets.kinepolis.fr",
+      "tickets.kinepolis.lu",
+      "tickets.kinepolis.nl",
+      "userprofile-acc.landmarkcinemas.com",
+      "userprofile-ui.landmarkcinemas.com",
+      "www.kinepolis.be",
+      "www.kinepolis.biz",
+      "www.kinepolis.ch",
+      "www.kinepolis.com",
+      "www.kinepolis.es",
+      "www.kinepolis.fr",
+      "www.kinepolis.lu",
+      "www.kinepolis.nl",
+      "www.landmarkcinemas.com",
+      "www.mjrtheatres.com"
+    ],
+    "name": "Kinepolis Group",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/kinepolis/website/detail"
+  },
   "kuleuven/huisvesting": {
     "assets": [
       "https://www.kuleuven.be/sapredir/huisvesting"
@@ -949,6 +1041,24 @@
     "name": "Nexuzhealth",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
+  },
+  "nvidia/nvidiapublicbugbounty": {
+    "assets": [
+      "All Other NVIDIA Container Toolkit Assets",
+      "CUDA Driver APIs",
+      "CUDA Libraries",
+      "CUDA Runtime APIs",
+      "NVCC",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "Nsight Systems",
+      "libNVVM API",
+      "new CDI-based architecture",
+      "nvJitLink APIs"
+    ],
+    "name": "NVIDIA Public Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail"
   },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
@@ -1219,5 +1329,30 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
+  },
+  "wpengine/wpenginebugbounty": {
+    "assets": [
+      "*. advancedcustomfields.com",
+      "*. bettersearchreplace.com",
+      "*.deliciousbrains.com",
+      "*.localwp.com",
+      "*.nitropack.io",
+      "*.studiopress.com",
+      "*.wpengine.io",
+      "*.wpesvc.net",
+      "WP Engine-developed WordPress Plugins and Themes",
+      "https://app.getflywheel.com",
+      "https://getflywheel.com",
+      "https://makeshift.film",
+      "https://my.wpengine.com",
+      "https://payments.wpengine.com",
+      "https://studiopress.blog",
+      "https://torquemag.io",
+      "https://velocitize.com",
+      "https://wpengine.com"
+    ],
+    "name": "WP Engine Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
