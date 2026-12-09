@@ -2618,7 +2618,9 @@
     "assets": [
       "*.myfitnesspal.com",
       "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718",
-      "https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android"
+      "https://blog.myfitnesspal.com",
+      "https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android",
+      "https://news.myfitnesspal.com"
     ],
     "name": "MyFitnessPal Managed Bug Bounty",
     "offers_bounties": true,
