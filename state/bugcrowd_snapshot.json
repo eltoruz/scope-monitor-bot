@@ -3295,6 +3295,26 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/pexels"
   },
+  "pinterest": {
+    "assets": [
+      "*.pinterest.com Web Apps",
+      "https://addons.mozilla.org/en-US/firefox/addon/pinterest/",
+      "https://api.pinterest.com",
+      "https://apps.apple.com/us/app/pinterest/id429047995",
+      "https://apps.apple.com/us/app/save-to-pinterest/id6473649042",
+      "https://apps.apple.com/us/app/shuffles-by-pinterest/id1573869498",
+      "https://chrome.google.com/webstore/detail/pinterest-save-button/gpdjojdkbbmdfjfahjcgigfpmkopogic?hl=en",
+      "https://github.com/pinterest/",
+      "https://microsoftedge.microsoft.com/addons/detail/pinterest-save-button/bkgoflemacdadndiohhdnphcmdhacabg",
+      "https://play.google.com/store/apps/details?id=com.pinterest&hl=en_US&gl=US",
+      "https://play.google.com/store/apps/details?id=com.pinterest.shuffles",
+      "https://play.google.com/store/apps/details?id=com.pinterest.twa&hl=en_US&gl=US",
+      "https://www.shffls.com"
+    ],
+    "name": "Pinterest",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/pinterest"
+  },
   "pixabay": {
     "assets": [
       "https://pixabay.com/"
