@@ -1,38 +1,4 @@
 {
-  "Uphold/upholdcom": {
-    "assets": [
-      "*.optimuscards.com",
-      "*.topperpay.com",
-      "*.uphold.com",
-      "Uphold: Buy BTC, ETH and 300+",
-      "Uphold: Buy BTC, ETH and 360+",
-      "api-sandbox.uphold.com",
-      "api-sandbox.uphold.com/graphql",
-      "api.portal.enterprise.uphold.com",
-      "api.sandbox.topperpay.com",
-      "app.sandbox.topperpay.com",
-      "docs.optimuscards.com",
-      "docs.topperpay.com",
-      "docs.uphold.com",
-      "github.com/uphold/*",
-      "graphql.sandbox.topperpay.com/graphql",
-      "https://api.enterprise.sandbox.uphold.com/core",
-      "https://api.enterprise.sandbox.uphold.com/kyc-connector",
-      "https://api.enterprise.sandbox.uphold.com/market-pulse",
-      "https://api.enterprise.sandbox.uphold.com/topper",
-      "https://api.enterprise.sandbox.uphold.com/trading",
-      "https://api.enterprise.sandbox.uphold.com/widgets",
-      "portal.enterprise.uphold.com",
-      "uatcms.optimuscards.com",
-      "wallet-sandbox.uphold.com",
-      "www.optimuscards.com",
-      "www.topperpay.com",
-      "www.uphold.com"
-    ],
-    "name": "Uphold",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail"
-  },
   "aikido/aikido": {
     "assets": [
       "app.aikido.dev"
@@ -1234,6 +1200,8 @@
     "assets": [
       "Social Deal IOS APP",
       "app.nl.socialdeal",
+      "http://affiliate.socialdeal.nl/",
+      "http://partner.socialdeal.de/",
       "http://socialdeal.nl/inspirations/bluemonday/",
       "http://www.whynot.com/",
       "https://partner.socialdeal.nl/",
@@ -1329,30 +1297,5 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
-  },
-  "wpengine/wpenginebugbounty": {
-    "assets": [
-      "*. advancedcustomfields.com",
-      "*. bettersearchreplace.com",
-      "*.deliciousbrains.com",
-      "*.localwp.com",
-      "*.nitropack.io",
-      "*.studiopress.com",
-      "*.wpengine.io",
-      "*.wpesvc.net",
-      "WP Engine-developed WordPress Plugins and Themes",
-      "https://app.getflywheel.com",
-      "https://getflywheel.com",
-      "https://makeshift.film",
-      "https://my.wpengine.com",
-      "https://payments.wpengine.com",
-      "https://studiopress.blog",
-      "https://torquemag.io",
-      "https://velocitize.com",
-      "https://wpengine.com"
-    ],
-    "name": "WP Engine Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
