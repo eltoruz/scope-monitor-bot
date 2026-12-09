@@ -709,16 +709,6 @@
     "offers_bounties": true,
     "url": "https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program"
   },
-  "sogexia": {
-    "assets": [
-      "https://my.sogexia.com",
-      "https://play.google.com/store/apps/details?id=io.gonative.android.xjndrq&hl=fr",
-      "itmss://apps.apple.com/us/app/id1510360750?ign-mscache=1"
-    ],
-    "name": "Sogexia",
-    "offers_bounties": true,
-    "url": "https://yeswehack.com/programs/sogexia"
-  },
   "swapcard": {
     "assets": [
       "api.swapcard.com",
