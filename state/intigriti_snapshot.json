@@ -7,16 +7,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
-  "allegro/allegrobugbounty": {
-    "assets": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "name": "Allegro",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
-  },
   "altera/altera": {
     "assets": [
       "FPGA Solution Development Tools and Utilities",
@@ -879,6 +869,17 @@
     "name": "Online enrollment for students Bug Bounty Program",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail"
+  },
+  "lansweeper/fing": {
+    "assets": [
+      "Fing desktop",
+      "app.fing.com",
+      "service.fing.com",
+      "www.fing.com*"
+    ],
+    "name": "Fing Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail"
   },
   "lightspark/lightsparkpublicbugbounty": {
     "assets": [
