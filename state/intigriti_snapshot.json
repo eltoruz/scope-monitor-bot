@@ -547,28 +547,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/cmcom/cmcom/detail"
   },
-  "datacamp/datacamp": {
-    "assets": [
-      "*.datacamp.com",
-      "app.datacamp.com/certification",
-      "app.datacamp.com/groups",
-      "app.datacamp.com/learn",
-      "assessment-api.datacamp.com",
-      "assessment-v2.datacamp.com",
-      "assessment.datacamp.com",
-      "campus.datacamp.com",
-      "com.datacamp",
-      "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
-      "practice.datacamp.com",
-      "profiles-api.datacamp.com",
-      "projects.datacamp.com",
-      "www.datacamp.com",
-      "www.datacamp.com/datalab"
-    ],
-    "name": "DataCamp",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/datacamp/datacamp/detail"
-  },
   "delenprivatebank/privatebankdelen": {
     "assets": [
       "api.digital.delen.be",
@@ -1180,25 +1158,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
   },
-  "sbb/sbbglobal": {
-    "assets": [
-      "*.sbb.ch",
-      "*.swisspass.ch",
-      "*elvetino.ch",
-      "*sbbcargo.com",
-      "*transsicura.ch",
-      "All other SBB owned IT assets",
-      "All other Web and mobile APPs owned by SBB",
-      "Mobile Apps",
-      "www.elvetino.ch",
-      "www.sbb.ch",
-      "www.sbbcargo.com",
-      "www.transsicura.ch"
-    ],
-    "name": "SBB - Swiss Federal Railways",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/sbb/sbbglobal/detail"
-  },
   "simscale/simscale": {
     "assets": [
       "SimScale API",
@@ -1321,19 +1280,6 @@
     "name": "TrueLayer",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail"
-  },
-  "uz leuven/ehealthhub&meta-hubvznkul": {
-    "assets": [
-      "hub.vznkul.be/*",
-      "hub.vznkul.be/services/interhub/InterHubService",
-      "hub.vznkul.be/services/intrahub/IntraHubService",
-      "hubacc.vznkul.be/*",
-      "hubacc.vznkul.be/services/acceptance/interhub/InterHubService",
-      "hubacc.vznkul.be/services/acceptance/intrahub/IntraHubService"
-    ],
-    "name": "eHealth Hub VZN KUL",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail"
   },
   "uz leuven/nexuzhealthwebpacs": {
     "assets": [
