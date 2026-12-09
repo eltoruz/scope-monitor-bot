@@ -4093,7 +4093,9 @@
   },
   "twilio": {
     "assets": [
+      "*.sip.*.twilio.com",
       "1console.twilio.com",
+      "app.segment.com",
       "app.sendgrid.com",
       "blog.twilio.com",
       "client.dev",
@@ -4107,6 +4109,7 @@
       "sendgrid.com",
       "signup.sendgrid.com",
       "smtp.sendgrid.net",
+      "static*.twilio.com",
       "tsock.us1.twilio.com",
       "twilio.com"
     ],
@@ -4654,7 +4657,10 @@
       "*.boredapeyachtclub.com",
       "*.otherside.xyz",
       "*.yuga.com",
-      "*.yugalabs.io"
+      "*.yugalabs.io",
+      "assets.mudwater.bayc.com",
+      "mudwater.bayc.com",
+      "mudwater.game"
     ],
     "name": "Yuga Labs",
     "offers_bounties": true,
