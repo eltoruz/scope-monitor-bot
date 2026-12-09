@@ -1238,15 +1238,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail"
   },
-  "sqills/sqillscorporatewebsite": {
-    "assets": [
-      "*.sqills.com",
-      "*.sqills.team"
-    ],
-    "name": "Sqills",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail"
-  },
   "tomorrowland/tomorrowland": {
     "assets": [
       "*.stag.tomorrowland.com",
