@@ -4450,6 +4450,9 @@
       "Upwork - iOS Application",
       "Upwork Dash Messenger Desktop Version (www.upwork.com/downloads)",
       "api.upwork.com/graphql",
+      "https://mcp.upwork.com/mcp",
+      "https://mcp.upwork.com/register",
+      "https://upwork.com/api/v3/oauth2/token",
       "https://www.upwork.com",
       "www.upwork.com/api"
     ],
