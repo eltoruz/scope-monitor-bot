@@ -547,6 +547,28 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/cmcom/cmcom/detail"
   },
+  "datacamp/datacamp": {
+    "assets": [
+      "*.datacamp.com",
+      "app.datacamp.com/certification",
+      "app.datacamp.com/groups",
+      "app.datacamp.com/learn",
+      "assessment-api.datacamp.com",
+      "assessment-v2.datacamp.com",
+      "assessment.datacamp.com",
+      "campus.datacamp.com",
+      "com.datacamp",
+      "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
+      "practice.datacamp.com",
+      "profiles-api.datacamp.com",
+      "projects.datacamp.com",
+      "www.datacamp.com",
+      "www.datacamp.com/datalab"
+    ],
+    "name": "DataCamp",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/datacamp/datacamp/detail"
+  },
   "delenprivatebank/privatebankdelen": {
     "assets": [
       "api.digital.delen.be",
@@ -822,6 +844,38 @@
     "name": "Fluvius",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail"
+  },
+  "heretechnologies/heretechnologies": {
+    "assets": [
+      "*.data.api.platform.here.com",
+      "*.here.com",
+      "*.hereapi.com",
+      "*.metrics.platform.here.com",
+      "*.platform.here.com",
+      "*.router.hereapi.com",
+      "*.scbe.api.here.com",
+      "*.subp-router.hereapi.com",
+      "All other related services owned by HERE",
+      "HERE WeGo Android",
+      "HERE WeGo iOS",
+      "Leaked Service Credentials",
+      "Leaked/Compromised Employee Credentials",
+      "account.api.here.com",
+      "account.here.com",
+      "api.naksha.here.com",
+      "interactive.data.api.platform.here.com",
+      "listing.here.com",
+      "mapcreator.here.com",
+      "mobilitygraph.hereapi.com",
+      "registry.service.api.platform.here.com",
+      "search.hereapi.com",
+      "transit.hereapi.com",
+      "vector.hereapi.com",
+      "xyz.api.here.com"
+    ],
+    "name": "Here Technologies",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
   },
   "innogames/innogames": {
     "assets": [
@@ -1183,6 +1237,63 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail"
   },
+  "posti/postibugbounty": {
+    "assets": [
+      "410789057",
+      "admin.postikuori.posti.fi",
+      "api.posti.fi",
+      "api.postikuori.posti.fi",
+      "auth-service.posti.fi",
+      "cdn.posti.fi",
+      "cms.postikuori.posti.fi",
+      "connect.posti.fi",
+      "console.posti.com",
+      "developer.posti.com",
+      "elma.elma.fi",
+      "etavarasto.posti.fi",
+      "fi.itella.posti.android",
+      "gateway.posti.fi",
+      "https://kontakti.posti.fi",
+      "https://my.account.posti.fi",
+      "https://my.smartposti.ee/",
+      "https://my.smartposti.lt",
+      "https://my.smartposti.lv",
+      "https://oma.posti.fi/",
+      "https://printerdriver.posti.com/",
+      "https://pro.posti.fi",
+      "https://quicksight.aws.amazon.com",
+      "https://shop.posti.fi",
+      "https://tuleasiakkaaksi.posti.fi",
+      "https://www.posti.fi",
+      "https://www.smartposti.ee",
+      "https://www.smartposti.lt",
+      "https://www.smartposti.lv",
+      "https://www.webproteus.com/lpro-web/login",
+      "https://yrityksennoutopiste.posti.fi",
+      "iam.postikuori.posti.fi",
+      "iamapp.postikuori.posti.fi",
+      "id.posti.fi",
+      "jakelu.posti.fi",
+      "logout.id.posti.fi",
+      "mfa.posti.fi",
+      "netposti.fi",
+      "nextshipping.posti.fi",
+      "orgadmin-ext.prd.account.posticloud.fi",
+      "partnerselfservice.posti.fi",
+      "picc.posti.fi",
+      "posti.com",
+      "postikuori.posti.fi",
+      "rebl-ai-webchat-postikuori.azurewebsites.net",
+      "tnt.posti.com",
+      "todentaminen.posti.fi",
+      "www.posti.se",
+      "yhteystietoni.posti.fi",
+      "yritysmuutto.posti.fi"
+    ],
+    "name": "Posti Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail"
+  },
   "ripencc/ripencc": {
     "assets": [
       "*.ripe.net",
@@ -1287,6 +1398,15 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail"
   },
+  "sqills/sqillscorporatewebsite": {
+    "assets": [
+      "*.sqills.com",
+      "*.sqills.team"
+    ],
+    "name": "Sqills",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail"
+  },
   "tomorrowland/tomorrowland": {
     "assets": [
       "*.stag.tomorrowland.com",
@@ -1329,6 +1449,47 @@
     "name": "Torfs",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/torfs/torfs/detail"
+  },
+  "truelayer/truelayer": {
+    "assets": [
+      "*.truelayer.cloud",
+      "*.truelayer.com",
+      "*.truelayer.io",
+      "C# SDK",
+      "Java SDK",
+      "PHP SDK",
+      "React Native SDK",
+      "Rust SDK",
+      "TrueLayer for Magento (Magento plugin)",
+      "Web SDK",
+      "api.mtls.truelayer[-sandbox].com",
+      "api.truelayer[-sandbox].com",
+      "app.truelayer[-sandbox].com",
+      "auth.mtls.truelayer[-sandbox].com",
+      "auth.truelayer[-sandbox].com",
+      "console-backend.truelayer[-sandbox].com",
+      "console.truelayer[-sandbox].com",
+      "iOS SDK",
+      "login-api.truelayer[-sandbox].com",
+      "login.truelayer[-sandbox].com",
+      "mcp.truelayer.com",
+      "onboarding-api.truelayer.com",
+      "pay-api.truelayer[-sandbox].com",
+      "pay.truelayer[-sandbox].com",
+      "paydirect.truelayer[-sandbox].com",
+      "payment.truelayer[-sandbox].com",
+      "payments-experience-api.truelayer[-sandbox].com",
+      "sftp.reports.truelayer.com",
+      "shop-pay-app-api.truelayer.com",
+      "shopify-admin.truelayer.com",
+      "truelayer-signing",
+      "user-authentication-api.truelayer[-sandbox].com",
+      "users-api.truelayer.com",
+      "webhooks.truelayer[-sandbox].com"
+    ],
+    "name": "TrueLayer",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail"
   },
   "uz leuven/ehealthhub&meta-hubvznkul": {
     "assets": [
