@@ -1067,6 +1067,17 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
   },
+  "pdq/pdqcomprivate": {
+    "assets": [
+      "https://app.pdq.com/",
+      "https://auth2.pdq.com/",
+      "https://library.pdq.com/",
+      "https://portal.pdq.com/"
+    ],
+    "name": "PDQ bug bounty program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail"
+  },
   "personio/personio": {
     "assets": [
       "*.app.personio-dev.com",
@@ -1142,6 +1153,63 @@
     "name": "Port of Antwerp-Bruges",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail"
+  },
+  "posti/postibugbounty": {
+    "assets": [
+      "410789057",
+      "admin.postikuori.posti.fi",
+      "api.posti.fi",
+      "api.postikuori.posti.fi",
+      "auth-service.posti.fi",
+      "cdn.posti.fi",
+      "cms.postikuori.posti.fi",
+      "connect.posti.fi",
+      "console.posti.com",
+      "developer.posti.com",
+      "elma.elma.fi",
+      "etavarasto.posti.fi",
+      "fi.itella.posti.android",
+      "gateway.posti.fi",
+      "https://kontakti.posti.fi",
+      "https://my.account.posti.fi",
+      "https://my.smartposti.ee/",
+      "https://my.smartposti.lt",
+      "https://my.smartposti.lv",
+      "https://oma.posti.fi/",
+      "https://printerdriver.posti.com/",
+      "https://pro.posti.fi",
+      "https://quicksight.aws.amazon.com",
+      "https://shop.posti.fi",
+      "https://tuleasiakkaaksi.posti.fi",
+      "https://www.posti.fi",
+      "https://www.smartposti.ee",
+      "https://www.smartposti.lt",
+      "https://www.smartposti.lv",
+      "https://www.webproteus.com/lpro-web/login",
+      "https://yrityksennoutopiste.posti.fi",
+      "iam.postikuori.posti.fi",
+      "iamapp.postikuori.posti.fi",
+      "id.posti.fi",
+      "jakelu.posti.fi",
+      "logout.id.posti.fi",
+      "mfa.posti.fi",
+      "netposti.fi",
+      "nextshipping.posti.fi",
+      "orgadmin-ext.prd.account.posticloud.fi",
+      "partnerselfservice.posti.fi",
+      "picc.posti.fi",
+      "posti.com",
+      "postikuori.posti.fi",
+      "rebl-ai-webchat-postikuori.azurewebsites.net",
+      "tnt.posti.com",
+      "todentaminen.posti.fi",
+      "www.posti.se",
+      "yhteystietoni.posti.fi",
+      "yritysmuutto.posti.fi"
+    ],
+    "name": "Posti Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail"
   },
   "ripencc/ripencc": {
     "assets": [
@@ -1246,15 +1314,6 @@
     "name": "Social Deal",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail"
-  },
-  "sqills/sqillscorporatewebsite": {
-    "assets": [
-      "*.sqills.com",
-      "*.sqills.team"
-    ],
-    "name": "Sqills",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail"
   },
   "tomorrowland/tomorrowland": {
     "assets": [
@@ -1363,6 +1422,47 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail"
   },
+  "uz leuven/uzleuven": {
+    "assets": [
+      "*.contactallerg(y|ie).uzleuven.be",
+      "*.kwsdose.be",
+      "*.mir.uzleuven.be",
+      "*.playuzleuven.be",
+      "*.uzleuven.*",
+      "*dev.uzleuven.be",
+      "*idp*.uzleuven.be",
+      "*stag*.uzleuven.be",
+      "193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111",
+      "autodiscover.uzleuven.be",
+      "cardsonline.azdiest.be",
+      "cardsonlinetst.azdiest.be",
+      "ecrf.uzleuven.be",
+      "extranet-asa.uzleuven.be",
+      "extranet.uzleuven.be",
+      "files.uzleuven.be",
+      "kumulus.uzleuven.be",
+      "liquidfiles.uzleuven.be",
+      "liquidfilestest.uzleuven.be",
+      "mijnacc.uzleuven.be",
+      "mirc.uzleuven.be",
+      "mx1.uzleuven.be",
+      "mx2.uzleuven.be",
+      "pcrstudioruzb.uzleuven.be",
+      "prddnighting01.uzleuven.be",
+      "prddsplunkhf.uzleuven.be",
+      "random.uzleuven.be/random/",
+      "sts.uzleuven.be",
+      "teststs.uzleuven.be",
+      "w1.uzleuven.be",
+      "w1.uzleuven.be/random",
+      "wp5-truststroke.uzleuven.be",
+      "www.uzleuven.be",
+      "ziekenhuisschool.be"
+    ],
+    "name": "UZ Leuven",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail"
+  },
   "vrtnv/vrtnv": {
     "assets": [
       "API's",
@@ -1379,5 +1479,30 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
+  },
+  "wpengine/wpenginebugbounty": {
+    "assets": [
+      "*. advancedcustomfields.com",
+      "*. bettersearchreplace.com",
+      "*.deliciousbrains.com",
+      "*.localwp.com",
+      "*.nitropack.io",
+      "*.studiopress.com",
+      "*.wpengine.io",
+      "*.wpesvc.net",
+      "WP Engine-developed WordPress Plugins and Themes",
+      "https://app.getflywheel.com",
+      "https://getflywheel.com",
+      "https://makeshift.film",
+      "https://my.wpengine.com",
+      "https://payments.wpengine.com",
+      "https://studiopress.blog",
+      "https://torquemag.io",
+      "https://velocitize.com",
+      "https://wpengine.com"
+    ],
+    "name": "WP Engine Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
