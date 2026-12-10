@@ -1276,15 +1276,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/simscale/simscale/detail"
   },
-  "skodaauto/skodaautoprivatebugbountyprogram": {
-    "assets": [
-      "cz.skodaauto.myskoda",
-      "https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810"
-    ],
-    "name": "Skoda Auto Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail"
-  },
   "socialdeal/socialdeal": {
     "assets": [
       "Social Deal IOS APP",
