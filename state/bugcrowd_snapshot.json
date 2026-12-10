@@ -1043,17 +1043,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/classdojo"
   },
-  "clickhouse": {
-    "assets": [
-      "ClickHouse Cloud environment hosted by ClickHouse",
-      "https://clickhou.se/bugcrowd",
-      "https://cloud.langfuse.com/",
-      "https://github.com/ClickHouse/ClickHouse"
-    ],
-    "name": "ClickHouse",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/clickhouse"
-  },
   "cloudinary": {
     "assets": [
       "https://api.cloudinary.com",
