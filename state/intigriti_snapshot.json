@@ -1249,6 +1249,19 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/torfs/torfs/detail"
   },
+  "uz leuven/ehealthhub&meta-hubvznkul": {
+    "assets": [
+      "hub.vznkul.be/*",
+      "hub.vznkul.be/services/interhub/InterHubService",
+      "hub.vznkul.be/services/intrahub/IntraHubService",
+      "hubacc.vznkul.be/*",
+      "hubacc.vznkul.be/services/acceptance/interhub/InterHubService",
+      "hubacc.vznkul.be/services/acceptance/intrahub/IntraHubService"
+    ],
+    "name": "eHealth Hub VZN KUL",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail"
+  },
   "uz leuven/nexuzhealthwebpacs": {
     "assets": [
       "idp-contact.nexuzhealth.be",
