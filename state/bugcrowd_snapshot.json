@@ -1564,6 +1564,16 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/flourish"
   },
+  "freedomofpress": {
+    "assets": [
+      "https://github.com/freedomofpress/securedrop",
+      "https://github.com/freedomofpress/securedrop-client",
+      "https://github.com/freedomofpress/securedrop-workstation"
+    ],
+    "name": "SecureDrop",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/freedomofpress"
+  },
   "gearset-mbb": {
     "assets": [
       "https://hipaa.staging.gearset.com/",
