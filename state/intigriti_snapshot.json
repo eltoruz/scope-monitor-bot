@@ -51,6 +51,18 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
   },
+  "altera/altera": {
+    "assets": [
+      "FPGA Solution Development Tools and Utilities",
+      "Firmware",
+      "Hardware",
+      "Non Altera Products",
+      "Software"
+    ],
+    "name": "Altera",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/altera/altera/detail"
+  },
   "arm/arm": {
     "assets": [
       "Firmware: Mali Command Stream Frontend (CSF) Firmware",
@@ -545,6 +557,28 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/cmcom/cmcom/detail"
   },
+  "datacamp/datacamp": {
+    "assets": [
+      "*.datacamp.com",
+      "app.datacamp.com/certification",
+      "app.datacamp.com/groups",
+      "app.datacamp.com/learn",
+      "assessment-api.datacamp.com",
+      "assessment-v2.datacamp.com",
+      "assessment.datacamp.com",
+      "campus.datacamp.com",
+      "com.datacamp",
+      "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
+      "practice.datacamp.com",
+      "profiles-api.datacamp.com",
+      "projects.datacamp.com",
+      "www.datacamp.com",
+      "www.datacamp.com/datalab"
+    ],
+    "name": "DataCamp",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/datacamp/datacamp/detail"
+  },
   "delenprivatebank/privatebankdelen": {
     "assets": [
       "api.digital.delen.be",
@@ -885,6 +919,64 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/intigriti/intigriti/detail"
   },
+  "kinepolis/website": {
+    "assets": [
+      "*.kinepolis.be",
+      "*.kinepolis.ch",
+      "*.kinepolis.com",
+      "*.kinepolis.fr",
+      "*.kinepolis.lu",
+      "*.kinepolis.nl",
+      "*.klubcinema.fr",
+      "*.landmarkcinemas.com",
+      "*.megatix.be",
+      "*.mjrtheatres.com",
+      "522089287",
+      "booking.mjrtheatres.com",
+      "business.kinepolis.be",
+      "business.kinepolis.lu",
+      "business.kinepolis.nl",
+      "com.inthepocket.kinepolis",
+      "egaming.kinepolis.es",
+      "extras-acc.landmarkcinemas.com",
+      "extras.landmarkcinemas.com",
+      "https://movieclub-int.kinepolis.com",
+      "https://movienow-int.kinepolis.be/admin",
+      "https://shop-acc.kinepolis.be/",
+      "identityserver-acc.landmarkcinemas.com",
+      "identityserver.landmarkcinemas.com",
+      "kinepolis-studio.be",
+      "kinepolis.megatix.be",
+      "kinepolis/id368204284",
+      "luxfilmfestfilms.megatix.be",
+      "luxfilmfestproducts.megatix.be",
+      "luxfilmfesttickets.megatix.be",
+      "movieapi.kinepolis.megatix.be",
+      "nz.co.vista.android.movie.mjrtheatres",
+      "stage.landmarkcinemas.com",
+      "tickets.kinepolis.be",
+      "tickets.kinepolis.ch",
+      "tickets.kinepolis.es",
+      "tickets.kinepolis.fr",
+      "tickets.kinepolis.lu",
+      "tickets.kinepolis.nl",
+      "userprofile-acc.landmarkcinemas.com",
+      "userprofile-ui.landmarkcinemas.com",
+      "www.kinepolis.be",
+      "www.kinepolis.biz",
+      "www.kinepolis.ch",
+      "www.kinepolis.com",
+      "www.kinepolis.es",
+      "www.kinepolis.fr",
+      "www.kinepolis.lu",
+      "www.kinepolis.nl",
+      "www.landmarkcinemas.com",
+      "www.mjrtheatres.com"
+    ],
+    "name": "Kinepolis Group",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/kinepolis/website/detail"
+  },
   "kuleuven/huisvesting": {
     "assets": [
       "https://www.kuleuven.be/sapredir/huisvesting"
@@ -1007,6 +1099,28 @@
     "name": "Nexuzhealth",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
+  },
+  "ninjakiwigames/ninjakiwigames": {
+    "assets": [
+      "*.ninjakiwi.me",
+      "*.nkstatic.com",
+      "*.souparea.com",
+      "alerts.ninjakiwi.com",
+      "analytics.ninjakiwi.com",
+      "api.ninjakiwi.com",
+      "battles.tv",
+      "boomer2.ninjakiwi.com",
+      "ct.ninjakiwi.com",
+      "data.ninjakiwi.com",
+      "guts.ninjakiwi.com",
+      "mynk-dash.ninjakiwi.com",
+      "mynk.ninjakiwi.com",
+      "ninja.kiwi",
+      "ninjakiwi.com"
+    ],
+    "name": "Ninja Kiwi Games Bug Bounty program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail"
   },
   "nvidia/nvidiapublicbugbounty": {
     "assets": [
@@ -1397,5 +1511,30 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
+  },
+  "wpengine/wpenginebugbounty": {
+    "assets": [
+      "*. advancedcustomfields.com",
+      "*. bettersearchreplace.com",
+      "*.deliciousbrains.com",
+      "*.localwp.com",
+      "*.nitropack.io",
+      "*.studiopress.com",
+      "*.wpengine.io",
+      "*.wpesvc.net",
+      "WP Engine-developed WordPress Plugins and Themes",
+      "https://app.getflywheel.com",
+      "https://getflywheel.com",
+      "https://makeshift.film",
+      "https://my.wpengine.com",
+      "https://payments.wpengine.com",
+      "https://studiopress.blog",
+      "https://torquemag.io",
+      "https://velocitize.com",
+      "https://wpengine.com"
+    ],
+    "name": "WP Engine Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
