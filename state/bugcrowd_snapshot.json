@@ -4127,6 +4127,24 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/tempusex-public-mbb-og"
   },
+  "tesla": {
+    "assets": [
+      "*.solarcity.com",
+      "*.tesla.cn",
+      "*.tesla.com",
+      "*.tesla.services",
+      "*.teslainsuranceservices.com",
+      "*.teslamotors.com",
+      "Any host verified to be owned by Tesla Motors Inc. (domains/IP space/etc.)",
+      "Tesla Energy hardware you own",
+      "Tesla vehicle hardware that you own",
+      "https://apps.apple.com/us/app/tesla/id582007913",
+      "https://play.google.com/store/apps/details?id=com.teslamotors.tesla&hl=en_US&gl=US"
+    ],
+    "name": "Tesla",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/tesla"
+  },
   "thefork-mbb-og": {
     "assets": [
       "https://*.tools.thefork.tech",
