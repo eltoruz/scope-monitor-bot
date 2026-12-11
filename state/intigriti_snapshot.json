@@ -1042,6 +1042,28 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
   },
+  "ninjakiwigames/ninjakiwigames": {
+    "assets": [
+      "*.ninjakiwi.me",
+      "*.nkstatic.com",
+      "*.souparea.com",
+      "alerts.ninjakiwi.com",
+      "analytics.ninjakiwi.com",
+      "api.ninjakiwi.com",
+      "battles.tv",
+      "boomer2.ninjakiwi.com",
+      "ct.ninjakiwi.com",
+      "data.ninjakiwi.com",
+      "guts.ninjakiwi.com",
+      "mynk-dash.ninjakiwi.com",
+      "mynk.ninjakiwi.com",
+      "ninja.kiwi",
+      "ninjakiwi.com"
+    ],
+    "name": "Ninja Kiwi Games Bug Bounty program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail"
+  },
   "nvidia/nvidiapublicbugbounty": {
     "assets": [
       "All Other NVIDIA Container Toolkit Assets",
@@ -1431,30 +1453,5 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
-  },
-  "wpengine/wpenginebugbounty": {
-    "assets": [
-      "*. advancedcustomfields.com",
-      "*. bettersearchreplace.com",
-      "*.deliciousbrains.com",
-      "*.localwp.com",
-      "*.nitropack.io",
-      "*.studiopress.com",
-      "*.wpengine.io",
-      "*.wpesvc.net",
-      "WP Engine-developed WordPress Plugins and Themes",
-      "https://app.getflywheel.com",
-      "https://getflywheel.com",
-      "https://makeshift.film",
-      "https://my.wpengine.com",
-      "https://payments.wpengine.com",
-      "https://studiopress.blog",
-      "https://torquemag.io",
-      "https://velocitize.com",
-      "https://wpengine.com"
-    ],
-    "name": "WP Engine Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
