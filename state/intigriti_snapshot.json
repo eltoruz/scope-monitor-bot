@@ -1114,17 +1114,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
   },
-  "pdq/pdqcomprivate": {
-    "assets": [
-      "https://app.pdq.com/",
-      "https://auth2.pdq.com/",
-      "https://library.pdq.com/",
-      "https://portal.pdq.com/"
-    ],
-    "name": "PDQ bug bounty program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail"
-  },
   "personio/personio": {
     "assets": [
       "*.app.personio-dev.com",
