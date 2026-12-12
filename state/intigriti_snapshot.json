@@ -823,38 +823,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail"
   },
-  "heretechnologies/heretechnologies": {
-    "assets": [
-      "*.data.api.platform.here.com",
-      "*.here.com",
-      "*.hereapi.com",
-      "*.metrics.platform.here.com",
-      "*.platform.here.com",
-      "*.router.hereapi.com",
-      "*.scbe.api.here.com",
-      "*.subp-router.hereapi.com",
-      "All other related services owned by HERE",
-      "HERE WeGo Android",
-      "HERE WeGo iOS",
-      "Leaked Service Credentials",
-      "Leaked/Compromised Employee Credentials",
-      "account.api.here.com",
-      "account.here.com",
-      "api.naksha.here.com",
-      "interactive.data.api.platform.here.com",
-      "listing.here.com",
-      "mapcreator.here.com",
-      "mobilitygraph.hereapi.com",
-      "registry.service.api.platform.here.com",
-      "search.hereapi.com",
-      "transit.hereapi.com",
-      "vector.hereapi.com",
-      "xyz.api.here.com"
-    ],
-    "name": "Here Technologies",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
-  },
   "innogames/innogames": {
     "assets": [
       "Backend/Non-Game",
