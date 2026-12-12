@@ -3002,8 +3002,7 @@
       "http://*.newegg.com",
       "https://secure.newegg.com",
       "pmtcards.newegg.com",
-      "secure.newegg.ca",
-      "www.sellingpilot.com"
+      "secure.newegg.ca"
     ],
     "name": "Newegg",
     "offers_bounties": true,
