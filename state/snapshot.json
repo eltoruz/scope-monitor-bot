@@ -991,6 +991,7 @@
   "deribit": {
     "assets": [
       "*.deribit.com",
+      "drb-projects.com",
       "insights.deribit.com",
       "pb.deribit.com",
       "test.deribit.com"
