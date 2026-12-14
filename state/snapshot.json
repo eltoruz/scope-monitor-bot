@@ -1609,24 +1609,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/gitlab"
   },
-  "gocardless_bbp": {
-    "assets": [
-      "api-sandbox.gocardless.com",
-      "connect-sandbox.gocardless.com",
-      "docs.gocardless.com",
-      "gc4x-api-sandbox.gocardless.com",
-      "manage-sandbox.gocardless.com",
-      "oauth-sandbox.gocardless.com",
-      "ob.gocardless.com",
-      "pay-sandbox.gocardless.com",
-      "payer-details-sandbox.gocardless.com",
-      "www.gocardless.com",
-      "xero-sandbox.gocardless.com"
-    ],
-    "name": "GoCardless Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/gocardless_bbp"
-  },
   "goldmansachs": {
     "assets": [
       "*.ayco.com",

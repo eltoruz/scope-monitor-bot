@@ -799,6 +799,38 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail"
   },
+  "heretechnologies/heretechnologies": {
+    "assets": [
+      "*.data.api.platform.here.com",
+      "*.here.com",
+      "*.hereapi.com",
+      "*.metrics.platform.here.com",
+      "*.platform.here.com",
+      "*.router.hereapi.com",
+      "*.scbe.api.here.com",
+      "*.subp-router.hereapi.com",
+      "All other related services owned by HERE",
+      "HERE WeGo Android",
+      "HERE WeGo iOS",
+      "Leaked Service Credentials",
+      "Leaked/Compromised Employee Credentials",
+      "account.api.here.com",
+      "account.here.com",
+      "api.naksha.here.com",
+      "interactive.data.api.platform.here.com",
+      "listing.here.com",
+      "mapcreator.here.com",
+      "mobilitygraph.hereapi.com",
+      "registry.service.api.platform.here.com",
+      "search.hereapi.com",
+      "transit.hereapi.com",
+      "vector.hereapi.com",
+      "xyz.api.here.com"
+    ],
+    "name": "Here Technologies",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
+  },
   "innogames/innogames": {
     "assets": [
       "Backend/Non-Game",
@@ -862,6 +894,64 @@
     "name": "intigriti",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/intigriti/intigriti/detail"
+  },
+  "kinepolis/website": {
+    "assets": [
+      "*.kinepolis.be",
+      "*.kinepolis.ch",
+      "*.kinepolis.com",
+      "*.kinepolis.fr",
+      "*.kinepolis.lu",
+      "*.kinepolis.nl",
+      "*.klubcinema.fr",
+      "*.landmarkcinemas.com",
+      "*.megatix.be",
+      "*.mjrtheatres.com",
+      "522089287",
+      "booking.mjrtheatres.com",
+      "business.kinepolis.be",
+      "business.kinepolis.lu",
+      "business.kinepolis.nl",
+      "com.inthepocket.kinepolis",
+      "egaming.kinepolis.es",
+      "extras-acc.landmarkcinemas.com",
+      "extras.landmarkcinemas.com",
+      "https://movieclub-int.kinepolis.com",
+      "https://movienow-int.kinepolis.be/admin",
+      "https://shop-acc.kinepolis.be/",
+      "identityserver-acc.landmarkcinemas.com",
+      "identityserver.landmarkcinemas.com",
+      "kinepolis-studio.be",
+      "kinepolis.megatix.be",
+      "kinepolis/id368204284",
+      "luxfilmfestfilms.megatix.be",
+      "luxfilmfestproducts.megatix.be",
+      "luxfilmfesttickets.megatix.be",
+      "movieapi.kinepolis.megatix.be",
+      "nz.co.vista.android.movie.mjrtheatres",
+      "stage.landmarkcinemas.com",
+      "tickets.kinepolis.be",
+      "tickets.kinepolis.ch",
+      "tickets.kinepolis.es",
+      "tickets.kinepolis.fr",
+      "tickets.kinepolis.lu",
+      "tickets.kinepolis.nl",
+      "userprofile-acc.landmarkcinemas.com",
+      "userprofile-ui.landmarkcinemas.com",
+      "www.kinepolis.be",
+      "www.kinepolis.biz",
+      "www.kinepolis.ch",
+      "www.kinepolis.com",
+      "www.kinepolis.es",
+      "www.kinepolis.fr",
+      "www.kinepolis.lu",
+      "www.kinepolis.nl",
+      "www.landmarkcinemas.com",
+      "www.mjrtheatres.com"
+    ],
+    "name": "Kinepolis Group",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/kinepolis/website/detail"
   },
   "kuleuven/huisvesting": {
     "assets": [
@@ -1149,6 +1239,19 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
   },
+  "saltosystems/saltohomesolutions": {
+    "assets": [
+      "Danalock Android",
+      "Danalock IOS",
+      "https://api.danalock.com/swagger/index.html",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "staging.api.danalock.com"
+    ],
+    "name": "Salto Home Solutions",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail"
+  },
   "sbb/sbbglobal": {
     "assets": [
       "*.sbb.ch",
@@ -1250,6 +1353,47 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/torfs/torfs/detail"
   },
+  "truelayer/truelayer": {
+    "assets": [
+      "*.truelayer.cloud",
+      "*.truelayer.com",
+      "*.truelayer.io",
+      "C# SDK",
+      "Java SDK",
+      "PHP SDK",
+      "React Native SDK",
+      "Rust SDK",
+      "TrueLayer for Magento (Magento plugin)",
+      "Web SDK",
+      "api.mtls.truelayer[-sandbox].com",
+      "api.truelayer[-sandbox].com",
+      "app.truelayer[-sandbox].com",
+      "auth.mtls.truelayer[-sandbox].com",
+      "auth.truelayer[-sandbox].com",
+      "console-backend.truelayer[-sandbox].com",
+      "console.truelayer[-sandbox].com",
+      "iOS SDK",
+      "login-api.truelayer[-sandbox].com",
+      "login.truelayer[-sandbox].com",
+      "mcp.truelayer.com",
+      "onboarding-api.truelayer.com",
+      "pay-api.truelayer[-sandbox].com",
+      "pay.truelayer[-sandbox].com",
+      "paydirect.truelayer[-sandbox].com",
+      "payment.truelayer[-sandbox].com",
+      "payments-experience-api.truelayer[-sandbox].com",
+      "sftp.reports.truelayer.com",
+      "shop-pay-app-api.truelayer.com",
+      "shopify-admin.truelayer.com",
+      "truelayer-signing",
+      "user-authentication-api.truelayer[-sandbox].com",
+      "users-api.truelayer.com",
+      "webhooks.truelayer[-sandbox].com"
+    ],
+    "name": "TrueLayer",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail"
+  },
   "uz leuven/ehealthhub&meta-hubvznkul": {
     "assets": [
       "hub.vznkul.be/*",
@@ -1330,5 +1474,30 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
+  },
+  "wpengine/wpenginebugbounty": {
+    "assets": [
+      "*. advancedcustomfields.com",
+      "*. bettersearchreplace.com",
+      "*.deliciousbrains.com",
+      "*.localwp.com",
+      "*.nitropack.io",
+      "*.studiopress.com",
+      "*.wpengine.io",
+      "*.wpesvc.net",
+      "WP Engine-developed WordPress Plugins and Themes",
+      "https://app.getflywheel.com",
+      "https://getflywheel.com",
+      "https://makeshift.film",
+      "https://my.wpengine.com",
+      "https://payments.wpengine.com",
+      "https://studiopress.blog",
+      "https://torquemag.io",
+      "https://velocitize.com",
+      "https://wpengine.com"
+    ],
+    "name": "WP Engine Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
