@@ -1185,15 +1185,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/elastic"
   },
-  "enjin": {
-    "assets": [
-      "nft.io",
-      "platform.enjin.io"
-    ],
-    "name": "Enjin",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/enjin"
-  },
   "epicgames": {
     "assets": [
       "*.3lateral.com",
