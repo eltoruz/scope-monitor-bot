@@ -583,47 +583,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail"
   },
-  "digitalocean/cloudways": {
-    "assets": [
-      "*.cloudways.com",
-      "api.cloudways.com",
-      "css-tricks.com",
-      "developers.cloudways.com",
-      "platform.cloudways.com",
-      "unified.cloudways.com",
-      "www.cloudways.com"
-    ],
-    "name": "Cloudways by DigitalOcean",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/digitalocean/cloudways/detail"
-  },
-  "digitalocean/digitalocean": {
-    "assets": [
-      "*.digitalocean.com",
-      "169.254.169.254",
-      "amd.digitalocean.com",
-      "api.digitalocean.com",
-      "cloud.digitalocean.com",
-      "digitaloceanmirrors.com",
-      "digitaloceanpartners.com",
-      "digitaloceanstatus.com",
-      "digitaloceantest.com",
-      "do.co",
-      "hackathon-tracker.digitalocean.com",
-      "hacktoberfest.com",
-      "https://github.com/digitalocean/do-agent",
-      "https://github.com/digitalocean/doctl",
-      "https://github.com/digitalocean/droplet-agent",
-      "https://github.com/digitalocean/terraform-provider-digitalocean",
-      "inference.do-ai.run",
-      "marketplace.digitalocean.com",
-      "paperspace.com",
-      "www.digitalocean.com"
-    ],
-    "name": "DigitalOcean",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/digitalocean/digitalocean/detail"
-  },
   "dpgm/algemeendagblad": {
     "assets": [
       "*.ad.nl",
@@ -686,7 +645,6 @@
       "*.parool.nl",
       "myaccount.parool.nl",
       "shop.parool.nl",
-      "webwinkel.parool.nl",
       "www.parool.nl",
       "www.parool.nl/abonnementen"
     ],
@@ -699,7 +657,6 @@
       "*.humo.be",
       "humo.be/registreren",
       "myaccount.humo.be",
-      "shop.humo.be",
       "www.humo.be",
       "www.humo.be/abonnementen"
     ],
@@ -720,8 +677,6 @@
     "assets": [
       "*.trouw.nl",
       "myaccount.trouw.nl",
-      "shop.trouw.nl",
-      "webwinkel.trouw.nl",
       "www.trouw.nl",
       "www.trouw.nl/abonnementen"
     ],
@@ -928,64 +883,6 @@
     "name": "intigriti",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/intigriti/intigriti/detail"
-  },
-  "kinepolis/website": {
-    "assets": [
-      "*.kinepolis.be",
-      "*.kinepolis.ch",
-      "*.kinepolis.com",
-      "*.kinepolis.fr",
-      "*.kinepolis.lu",
-      "*.kinepolis.nl",
-      "*.klubcinema.fr",
-      "*.landmarkcinemas.com",
-      "*.megatix.be",
-      "*.mjrtheatres.com",
-      "522089287",
-      "booking.mjrtheatres.com",
-      "business.kinepolis.be",
-      "business.kinepolis.lu",
-      "business.kinepolis.nl",
-      "com.inthepocket.kinepolis",
-      "egaming.kinepolis.es",
-      "extras-acc.landmarkcinemas.com",
-      "extras.landmarkcinemas.com",
-      "https://movieclub-int.kinepolis.com",
-      "https://movienow-int.kinepolis.be/admin",
-      "https://shop-acc.kinepolis.be/",
-      "identityserver-acc.landmarkcinemas.com",
-      "identityserver.landmarkcinemas.com",
-      "kinepolis-studio.be",
-      "kinepolis.megatix.be",
-      "kinepolis/id368204284",
-      "luxfilmfestfilms.megatix.be",
-      "luxfilmfestproducts.megatix.be",
-      "luxfilmfesttickets.megatix.be",
-      "movieapi.kinepolis.megatix.be",
-      "nz.co.vista.android.movie.mjrtheatres",
-      "stage.landmarkcinemas.com",
-      "tickets.kinepolis.be",
-      "tickets.kinepolis.ch",
-      "tickets.kinepolis.es",
-      "tickets.kinepolis.fr",
-      "tickets.kinepolis.lu",
-      "tickets.kinepolis.nl",
-      "userprofile-acc.landmarkcinemas.com",
-      "userprofile-ui.landmarkcinemas.com",
-      "www.kinepolis.be",
-      "www.kinepolis.biz",
-      "www.kinepolis.ch",
-      "www.kinepolis.com",
-      "www.kinepolis.es",
-      "www.kinepolis.fr",
-      "www.kinepolis.lu",
-      "www.kinepolis.nl",
-      "www.landmarkcinemas.com",
-      "www.mjrtheatres.com"
-    ],
-    "name": "Kinepolis Group",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/kinepolis/website/detail"
   },
   "kuleuven/huisvesting": {
     "assets": [
