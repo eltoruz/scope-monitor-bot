@@ -638,7 +638,10 @@
     "url": "https://hackerone.com/coinbase"
   },
   "coinmate": {
-    "assets": [],
+    "assets": [
+      "coinmate.io",
+      "https://coinmate.io/api"
+    ],
     "name": "CoinMate.io",
     "offers_bounties": true,
     "url": "https://hackerone.com/coinmate"
