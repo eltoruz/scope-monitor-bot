@@ -2313,15 +2313,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/marriott"
   },
-  "matomo": {
-    "assets": [
-      "https://github.com/matomo-org/docker",
-      "matomo.cloud"
-    ],
-    "name": "Matomo",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/matomo"
-  },
   "meesho_bbp": {
     "assets": [
       "admin.meeshosupply.com",
