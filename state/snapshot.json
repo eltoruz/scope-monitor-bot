@@ -891,12 +891,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/coupang"
   },
-  "coupang_tw": {
-    "assets": [],
-    "name": "Coupang Taiwan",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/coupang_tw"
-  },
   "creditkarma": {
     "assets": [
       "accounts.creditkarma.com",
