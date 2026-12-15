@@ -875,6 +875,28 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/canva"
   },
+  "capableforconfluence-market": {
+    "assets": [
+      "https://marketplace.atlassian.com/apps/1192022879?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1216514/google-analytics-for-confluence-page-view-tracker-reports",
+      "https://marketplace.atlassian.com/apps/1224156/miro-whiteboard-for-confluence-draw-miro-boards?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1224602/smartsheet-for-confluence-tables-gantt-sheets-roadmap?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1224606/microsoft-power-bi-embed-for-confluence-reporting?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1225465/pdf-for-confluence-import-embed-documents?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1234376?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1234761?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235438?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235439?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235440?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235441?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235690?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1238214?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/2029014394?hosting=cloud&tab=overview"
+    ],
+    "name": "Capable for Confluence Managed Bug Bounty Engagement",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/capableforconfluence-market"
+  },
   "cappsule-sarl": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1216988/timesheet-tracking-for-jira?hosting=cloud&tab=overview",
