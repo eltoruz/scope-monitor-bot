@@ -1560,19 +1560,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/forescout_technologies"
   },
-  "freshworks": {
-    "assets": [
-      "yourdomain.freshcaller.com",
-      "yourdomain.freshchat.com",
-      "yourdomain.freshdesk.com",
-      "yourdomain.freshrelease.com",
-      "yourdomain.freshservice.com",
-      "yourdomain.myfreshworks.com"
-    ],
-    "name": "Freshworks ",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/freshworks"
-  },
   "fronthq": {
     "assets": [
       "api2.frontapp.com",
