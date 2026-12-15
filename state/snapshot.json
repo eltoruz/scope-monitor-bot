@@ -1630,7 +1630,8 @@
   },
   "goodrx": {
     "assets": [
-      "www.goodrx.com"
+      "www.goodrx.com",
+      "www.scriptdrop.co"
     ],
     "name": "GoodRx",
     "offers_bounties": true,
