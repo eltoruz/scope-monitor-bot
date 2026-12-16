@@ -4149,25 +4149,7 @@
     "url": "https://bugcrowd.com/engagements/tesla"
   },
   "thefork-mbb-og": {
-    "assets": [
-      "https://*.tools.thefork.tech",
-      "https://api-ws.thefork.com",
-      "https://api.thefork.com",
-      "https://api.thefork.io",
-      "https://apps.apple.com/app/thefork-manager-neo/id1295795281",
-      "https://apps.apple.com/app/thefork-restaurants-bookings/id424850908",
-      "https://blog.thefork.com/",
-      "https://m.thefork.com",
-      "https://manager.thefork.com",
-      "https://payment.lafourchette.com",
-      "https://play.google.com/store/apps/details?id=com.lafourchette.lafourchette",
-      "https://play.google.com/store/apps/details?id=com.lafourchette.tfm3",
-      "https://secure.thefork.com",
-      "https://widget.thefork.com",
-      "https://www.restaurant-information.com",
-      "https://www.thefork.com",
-      "https://www.theforkmanager.com"
-    ],
+    "assets": [],
     "name": "TheFork Managed Bug Bounty Engagement",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/thefork-mbb-og"
