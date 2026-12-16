@@ -1521,30 +1521,5 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
-  },
-  "wpengine/wpenginebugbounty": {
-    "assets": [
-      "*. advancedcustomfields.com",
-      "*. bettersearchreplace.com",
-      "*.deliciousbrains.com",
-      "*.localwp.com",
-      "*.nitropack.io",
-      "*.studiopress.com",
-      "*.wpengine.io",
-      "*.wpesvc.net",
-      "WP Engine-developed WordPress Plugins and Themes",
-      "https://app.getflywheel.com",
-      "https://getflywheel.com",
-      "https://makeshift.film",
-      "https://my.wpengine.com",
-      "https://payments.wpengine.com",
-      "https://studiopress.blog",
-      "https://torquemag.io",
-      "https://velocitize.com",
-      "https://wpengine.com"
-    ],
-    "name": "WP Engine Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
