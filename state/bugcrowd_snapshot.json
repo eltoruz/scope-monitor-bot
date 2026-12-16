@@ -42,14 +42,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/acorns"
   },
-  "aelbox": {
-    "assets": [
-      "https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud&tab=overview"
-    ],
-    "name": "Aelbox Marketplace Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/aelbox"
-  },
   "afterpay": {
     "assets": [],
     "name": "Afterpay Bug Bounty Program",
@@ -4603,9 +4595,7 @@
     "url": "https://bugcrowd.com/engagements/vinted-uab-mbb"
   },
   "volkswagen-og": {
-    "assets": [
-      "*.volkswagen.de"
-    ],
+    "assets": [],
     "name": "Volkswagen",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/volkswagen-og"
