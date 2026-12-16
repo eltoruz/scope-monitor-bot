@@ -778,6 +778,20 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail"
   },
+  "hostinger/hostingersprintprogrampov": {
+    "assets": [
+      "ai-builder.hostinger.com",
+      "builder.hostinger.com",
+      "ecommerce.hostinger.com",
+      "hpanel.hostinger.com",
+      "mail.hostinger.com",
+      "payments.hostinger.com",
+      "reach.hostinger.com"
+    ],
+    "name": "Hostinger Sprint Program (POV)",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail"
+  },
   "innogames/innogames": {
     "assets": [
       "Backend/Non-Game",
