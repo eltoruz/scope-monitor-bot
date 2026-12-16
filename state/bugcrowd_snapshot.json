@@ -1973,6 +1973,17 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/kaleido"
   },
+  "kantega": {
+    "assets": [
+      "https://marketplace.atlassian.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&tab=overview",
+      "https://marketplace.atlassian.com/apps/1212126/k-sso-saml-sso-oauth-kerberos-user-management-for-confluence?hosting=datacenter&tab=overview",
+      "https://marketplace.atlassian.com/apps/1213019/k-sso-saml-sso-oauth-kerberos-user-management-for-bitbucket?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1215262/k-sso-saml-sso-oauth-kerberos-user-management-for-bamboo?hosting=datacenter&tab=overview"
+    ],
+    "name": "Kantega SSO",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/kantega"
+  },
   "keepersecurity": {
     "assets": [
       "https://apps.apple.com/app/id1216446440",
