@@ -1400,47 +1400,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/torfs/torfs/detail"
   },
-  "truelayer/truelayer": {
-    "assets": [
-      "*.truelayer.cloud",
-      "*.truelayer.com",
-      "*.truelayer.io",
-      "C# SDK",
-      "Java SDK",
-      "PHP SDK",
-      "React Native SDK",
-      "Rust SDK",
-      "TrueLayer for Magento (Magento plugin)",
-      "Web SDK",
-      "api.mtls.truelayer[-sandbox].com",
-      "api.truelayer[-sandbox].com",
-      "app.truelayer[-sandbox].com",
-      "auth.mtls.truelayer[-sandbox].com",
-      "auth.truelayer[-sandbox].com",
-      "console-backend.truelayer[-sandbox].com",
-      "console.truelayer[-sandbox].com",
-      "iOS SDK",
-      "login-api.truelayer[-sandbox].com",
-      "login.truelayer[-sandbox].com",
-      "mcp.truelayer.com",
-      "onboarding-api.truelayer.com",
-      "pay-api.truelayer[-sandbox].com",
-      "pay.truelayer[-sandbox].com",
-      "paydirect.truelayer[-sandbox].com",
-      "payment.truelayer[-sandbox].com",
-      "payments-experience-api.truelayer[-sandbox].com",
-      "sftp.reports.truelayer.com",
-      "shop-pay-app-api.truelayer.com",
-      "shopify-admin.truelayer.com",
-      "truelayer-signing",
-      "user-authentication-api.truelayer[-sandbox].com",
-      "users-api.truelayer.com",
-      "webhooks.truelayer[-sandbox].com"
-    ],
-    "name": "TrueLayer",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail"
-  },
   "uz leuven/ehealthhub&meta-hubvznkul": {
     "assets": [
       "hub.vznkul.be/*",
@@ -1480,30 +1439,5 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
-  },
-  "wpengine/wpenginebugbounty": {
-    "assets": [
-      "*. advancedcustomfields.com",
-      "*. bettersearchreplace.com",
-      "*.deliciousbrains.com",
-      "*.localwp.com",
-      "*.nitropack.io",
-      "*.studiopress.com",
-      "*.wpengine.io",
-      "*.wpesvc.net",
-      "WP Engine-developed WordPress Plugins and Themes",
-      "https://app.getflywheel.com",
-      "https://getflywheel.com",
-      "https://makeshift.film",
-      "https://my.wpengine.com",
-      "https://payments.wpengine.com",
-      "https://studiopress.blog",
-      "https://torquemag.io",
-      "https://velocitize.com",
-      "https://wpengine.com"
-    ],
-    "name": "WP Engine Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
