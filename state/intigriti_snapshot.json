@@ -51,18 +51,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
   },
-  "altera/altera": {
-    "assets": [
-      "FPGA Solution Development Tools and Utilities",
-      "Firmware",
-      "Hardware",
-      "Non Altera Products",
-      "Software"
-    ],
-    "name": "Altera",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/altera/altera/detail"
-  },
   "arm/arm": {
     "assets": [
       "Firmware: Mali Command Stream Frontend (CSF) Firmware",
