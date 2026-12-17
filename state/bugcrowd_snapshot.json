@@ -1646,20 +1646,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/hostgator-latam-bb"
   },
-  "hutgroup-public": {
-    "assets": [
-      "https://www.arrowfilms.com",
-      "https://www.cultbeauty.co.uk/",
-      "https://www.lookfantastic.com/",
-      "https://www.mankind.co.uk/",
-      "https://www.matalan.co.uk",
-      "https://www.myprotein.com/",
-      "https://www.myvitamins.com/"
-    ],
-    "name": "The Hut Group: Public Managed Bug Bounty Engagement",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/hutgroup-public"
-  },
   "hypixel-studios-mbb-og": {
     "assets": [
       "3rd Party Integrations (Hytale-side issues only)",
