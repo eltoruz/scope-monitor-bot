@@ -1518,14 +1518,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/fireblocks-mbb-og"
   },
-  "fireblocks-mbb-og2": {
-    "assets": [
-      "https://github.com/fireblocks/mpc-lib"
-    ],
-    "name": "Fireblocks MPC Managed Bug Bounty Engagement",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/fireblocks-mbb-og2"
-  },
   "fis": {
     "assets": [
       "Any FIS asset is in scope",
