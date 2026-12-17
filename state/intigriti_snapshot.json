@@ -1284,19 +1284,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
   },
-  "saltosystems/saltohomesolutions": {
-    "assets": [
-      "Danalock Android",
-      "Danalock IOS",
-      "https://api.danalock.com/swagger/index.html",
-      "https://danalock.com/",
-      "https://staging.airbnb.danalock.com/login",
-      "staging.api.danalock.com"
-    ],
-    "name": "Salto Home Solutions",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail"
-  },
   "sbb/sbbglobal": {
     "assets": [
       "*.sbb.ch",
@@ -1437,30 +1424,5 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
-  },
-  "wpengine/wpenginebugbounty": {
-    "assets": [
-      "*. advancedcustomfields.com",
-      "*. bettersearchreplace.com",
-      "*.deliciousbrains.com",
-      "*.localwp.com",
-      "*.nitropack.io",
-      "*.studiopress.com",
-      "*.wpengine.io",
-      "*.wpesvc.net",
-      "WP Engine-developed WordPress Plugins and Themes",
-      "https://app.getflywheel.com",
-      "https://getflywheel.com",
-      "https://makeshift.film",
-      "https://my.wpengine.com",
-      "https://payments.wpengine.com",
-      "https://studiopress.blog",
-      "https://torquemag.io",
-      "https://velocitize.com",
-      "https://wpengine.com"
-    ],
-    "name": "WP Engine Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
