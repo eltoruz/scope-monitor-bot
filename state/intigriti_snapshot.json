@@ -973,17 +973,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail"
   },
-  "lansweeper/fing": {
-    "assets": [
-      "Fing desktop",
-      "app.fing.com",
-      "service.fing.com",
-      "www.fing.com*"
-    ],
-    "name": "Fing Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail"
-  },
   "lightspark/lightsparkpublicbugbounty": {
     "assets": [
       "https://9b10d44d-1499-4a2f-86bc-fda178acdfdc.striga.com/",
