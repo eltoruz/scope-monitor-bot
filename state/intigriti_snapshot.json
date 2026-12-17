@@ -997,28 +997,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
   },
-  "ninjakiwigames/ninjakiwigames": {
-    "assets": [
-      "*.ninjakiwi.me",
-      "*.nkstatic.com",
-      "*.souparea.com",
-      "alerts.ninjakiwi.com",
-      "analytics.ninjakiwi.com",
-      "api.ninjakiwi.com",
-      "battles.tv",
-      "boomer2.ninjakiwi.com",
-      "ct.ninjakiwi.com",
-      "data.ninjakiwi.com",
-      "guts.ninjakiwi.com",
-      "mynk-dash.ninjakiwi.com",
-      "mynk.ninjakiwi.com",
-      "ninja.kiwi",
-      "ninjakiwi.com"
-    ],
-    "name": "Ninja Kiwi Games Bug Bounty program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail"
-  },
   "nvidia/nvidiapublicbugbounty": {
     "assets": [
       "All Other NVIDIA Container Toolkit Assets",
@@ -1339,6 +1317,16 @@
     "name": "eHealth Hub VZN KUL",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail"
+  },
+  "uz leuven/nexuzhealthwebpacs": {
+    "assets": [
+      "idp-contact.nexuzhealth.be",
+      "idp-url.nexuzhealth.be",
+      "media.nexuzhealth.be/patient/"
+    ],
+    "name": "Nexuzhealth Web PACS",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail"
   },
   "vrtnv/vrtnv": {
     "assets": [
