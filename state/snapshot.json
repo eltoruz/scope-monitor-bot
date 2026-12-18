@@ -2072,12 +2072,9 @@
       "*.mgbcareconnect.org",
       "*.northwellprimarycarenow.com",
       "*.novanthealthvirtualprimarycare.org",
-      "*.pennmedicine.connect-visit.com",
       "*.primarycareondemand.mayoclinic.org",
       "*.uvahealthpcod.org",
-      "https://*.khealth.com",
-      "patientgpt.pennmedicine.k-test.connect-visit.com",
-      "pennmedicine.k-test.connect-visit.com"
+      "https://*.khealth.com"
     ],
     "name": "KHealth",
     "offers_bounties": true,
