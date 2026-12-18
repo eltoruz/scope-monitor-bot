@@ -96,6 +96,29 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/agilislt"
   },
+  "aiven-mbb-og": {
+    "assets": [
+      "Aiven for Apache Kafka",
+      "Aiven for Grafana",
+      "Aiven for MySQL",
+      "Aiven for OpenSearch",
+      "Aiven for PostgreSQL",
+      "Aiven for Valkey",
+      "Third-party dependency versions",
+      "http://falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com/",
+      "https://aiven.io/",
+      "https://aiven.io/clickhouse",
+      "https://aiven.io/docs/products/metrics/concepts/metrics-overview",
+      "https://api.aiven.io/login",
+      "https://console.aiven.io/login",
+      "https://github.com/Aiven",
+      "https://github.com/Aiven-Open",
+      "https://regatta.aiven.io/"
+    ],
+    "name": "Aiven Managed Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/aiven-mbb-og"
+  },
   "akeles": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1211116/countdown-timer?tab=overview&hosting=cloud",
@@ -737,23 +760,6 @@
     "name": "BrizoIT",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/brizoit"
-  },
-  "brokenbuild": {
-    "assets": [
-      "https://marketplace.atlassian.com/apps/1212120/agile-reports-and-gadgets?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1214373/subcomponents-for-jira-cloud?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1215768/agile-velocity-chart-gadget?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1235338/cycle-time-gadgets-time-in-status-trend-reports-for-jira?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1236240/burnup-burndown-chart-gadget-forecast-on-jira-dashboard?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/2501894527/throughput-charts-for-scrum-kanban-agile-gadgets-reports?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/2785074762/cumulative-flow-diagrams-cfd-for-jira-agile-charts-gadgets?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/2836020067/created-vs-resolved-charts-for-jira-agile-gadgets-reports?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/3709319691/monte-carlo-simulations-for-scrum-kanban-agile-gadgets?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/924938813/agile-wip-charts-for-scrum-kanban-safe-gadgets-reports?hosting=cloud&tab=overview"
-    ],
-    "name": "Broken Build Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/brokenbuild"
   },
   "browserstack-market": {
     "assets": [
