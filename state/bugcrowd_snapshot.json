@@ -96,29 +96,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/agilislt"
   },
-  "aiven-mbb-og": {
-    "assets": [
-      "Aiven for Apache Kafka",
-      "Aiven for Grafana",
-      "Aiven for MySQL",
-      "Aiven for OpenSearch",
-      "Aiven for PostgreSQL",
-      "Aiven for Valkey",
-      "Third-party dependency versions",
-      "http://falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com/",
-      "https://aiven.io/",
-      "https://aiven.io/clickhouse",
-      "https://aiven.io/docs/products/metrics/concepts/metrics-overview",
-      "https://api.aiven.io/login",
-      "https://console.aiven.io/login",
-      "https://github.com/Aiven",
-      "https://github.com/Aiven-Open",
-      "https://regatta.aiven.io/"
-    ],
-    "name": "Aiven Managed Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/aiven-mbb-og"
-  },
   "akeles": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1211116/countdown-timer?tab=overview&hosting=cloud",
@@ -2508,6 +2485,7 @@
       "https://apps.apple.com/au/app/monash-bsafe/id1462241951",
       "https://apps.apple.com/ky/app/m-space/id6761056432",
       "https://apps.apple.com/us/app/monash-study/id1462126829",
+      "https://apps.connect.monash.edu/apex/",
       "https://atr.org.au",
       "https://bcca.registry.org.au/",
       "https://bdr.registry.org.au/",
