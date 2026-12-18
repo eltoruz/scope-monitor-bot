@@ -2410,6 +2410,7 @@
   "mattermost-mbb-public": {
     "assets": [
       "https://apps.apple.com/us/app/mattermost/id1257222717",
+      "https://github.com/mattermost/mattermost",
       "https://github.com/mattermost/mattermost-plugin-ai",
       "https://github.com/mattermost/mattermost-plugin-boards",
       "https://github.com/mattermost/mattermost-plugin-calls",
