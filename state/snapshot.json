@@ -2064,16 +2064,7 @@
   },
   "khealth": {
     "assets": [
-      "*.atlantichealthvirtualcare.org",
-      "*.csconnect.org",
-      "*.hhc247.org",
-      "*.hmh247.org",
       "*.khealth-test.com",
-      "*.mgbcareconnect.org",
-      "*.northwellprimarycarenow.com",
-      "*.novanthealthvirtualprimarycare.org",
-      "*.primarycareondemand.mayoclinic.org",
-      "*.uvahealthpcod.org",
       "https://*.khealth.com"
     ],
     "name": "KHealth",

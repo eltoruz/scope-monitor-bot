@@ -1141,6 +1141,19 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
   },
+  "saltosystems/saltohomesolutions": {
+    "assets": [
+      "Danalock Android",
+      "Danalock IOS",
+      "https://api.danalock.com/swagger/index.html",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "staging.api.danalock.com"
+    ],
+    "name": "Salto Home Solutions",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail"
+  },
   "sbb/sbbglobal": {
     "assets": [
       "*.sbb.ch",
