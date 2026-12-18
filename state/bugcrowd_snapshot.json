@@ -1168,16 +1168,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/consensus-mbb-og"
   },
-  "craftcoders": {
-    "assets": [
-      "https://marketplace.atlassian.com/apps/1223249/mailto-wiki-email-for-confluence?hosting=datacenter&tab=overview",
-      "https://marketplace.atlassian.com/apps/1223249/mailto-wiki-send-emails-to-confluence?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1223249/mailto-wiki-send-emails-to-confluence?tab=overview&hosting=server"
-    ],
-    "name": "Craft Coders Marketplace Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/craftcoders"
-  },
   "creativas": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1216979/smart-courses-for-confluence-lms?hosting=cloud&tab=overview",
