@@ -2071,16 +2071,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/kohls"
   },
-  "kucoin": {
-    "assets": [
-      "https://apps.apple.com/us/app/kucoin-buy-bitcoin-crypto/id1378956601?mt=8",
-      "https://kucoin.com",
-      "https://play.google.com/store/apps/details?id=com.kubi.kucoin"
-    ],
-    "name": "KuCoin Managed Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/kucoin"
-  },
   "lastpass": {
     "assets": [
       "Workstation MFA (WMFA)",
