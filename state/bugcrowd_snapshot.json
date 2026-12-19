@@ -1535,6 +1535,17 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/fis"
   },
+  "fivetran-mbb-og": {
+    "assets": [
+      "https://*.dbt.com",
+      "https://*.dbtlabs.com",
+      "https://*.getdbt.com",
+      "https://fivetran.com/login"
+    ],
+    "name": "Fivetran",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/fivetran-mbb-og"
+  },
   "flourish": {
     "assets": [
       "flourish-user-preview.com",
