@@ -2806,16 +2806,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/octopus-deploy"
   },
-  "octopus-og": {
-    "assets": [
-      "*.octopus.com",
-      "https://github.com/OctopusDeploy",
-      "https://octopus.com"
-    ],
-    "name": "Octopus",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/octopus-og"
-  },
   "okta": {
     "assets": [
       "Desktop MFA for Windows",
