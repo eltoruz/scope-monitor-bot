@@ -56,6 +56,21 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/afterpay"
   },
+  "agile-pulse": {
+    "assets": [
+      "https://marketplace.atlassian.com/apps/1143291390/sprintpoker-planning-poker-async-estimation?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1233038/agility-poker-planning?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/187209184/sprintretro-free-retrospective-metrics-suite?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/2903137599/sprintretro-pro-retrospective-metrics-suite?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/3402280988/laya-board?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/3684126567/laya-workflowos-ai-automation-for-jira?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/3780102417/sprintpoker-free-planning-poker-async-estimation?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/4076194710/laya-export-studio-for-jira-and-confluence?hosting=cloud&tab=overview"
+    ],
+    "name": "AgilePulse Marketplace Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/agile-pulse"
+  },
   "agiledoyens-market": {
     "assets": [
       "https://marketplace.atlassian.com/apps/628301060/tik-for-jira?hosting=cloud&tab=overview"
