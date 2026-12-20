@@ -778,6 +778,17 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/brokenbuild"
   },
+  "browserstack-market": {
+    "assets": [
+      "https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira?hosting=cloud&tab=overview"
+    ],
+    "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/browserstack-market"
+  },
   "bugcrowd": {
     "assets": [
       "*.bugcrowd.com/auth/*",
@@ -1635,6 +1646,20 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/hostgator-latam-bb"
   },
+  "hutgroup-public": {
+    "assets": [
+      "https://www.arrowfilms.com",
+      "https://www.cultbeauty.co.uk/",
+      "https://www.lookfantastic.com/",
+      "https://www.mankind.co.uk/",
+      "https://www.matalan.co.uk",
+      "https://www.myprotein.com/",
+      "https://www.myvitamins.com/"
+    ],
+    "name": "The Hut Group: Public Managed Bug Bounty Engagement",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/hutgroup-public"
+  },
   "hypixel-studios-mbb-og": {
     "assets": [
       "3rd Party Integrations (Hytale-side issues only)",
@@ -1847,17 +1872,6 @@
     "name": "J-Tricks - Marketplace Bug Bounty Program",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/j-tricks"
-  },
-  "jora": {
-    "assets": [
-      "*.jora.com",
-      "*.jora.xyz",
-      "https://apps.apple.com/au/app/jora-jobs-job-search-work/id917565665",
-      "https://play.google.com/store/apps/details?id=com.jora.android&hl=en_US"
-    ],
-    "name": "Jora",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/jora"
   },
   "justeattakeaway": {
     "assets": [
