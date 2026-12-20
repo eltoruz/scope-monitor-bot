@@ -1873,6 +1873,17 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/j-tricks"
   },
+  "jora": {
+    "assets": [
+      "*.jora.com",
+      "*.jora.xyz",
+      "https://apps.apple.com/au/app/jora-jobs-job-search-work/id917565665",
+      "https://play.google.com/store/apps/details?id=com.jora.android&hl=en_US"
+    ],
+    "name": "Jora",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/jora"
+  },
   "justeattakeaway": {
     "assets": [
       "https://10bis.co.il",
