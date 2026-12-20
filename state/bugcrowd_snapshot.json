@@ -778,17 +778,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/brokenbuild"
   },
-  "browserstack-market": {
-    "assets": [
-      "https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira?hosting=cloud&tab=overview"
-    ],
-    "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/browserstack-market"
-  },
   "bugcrowd": {
     "assets": [
       "*.bugcrowd.com/auth/*",
@@ -874,6 +863,28 @@
     "name": "Canva",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/canva"
+  },
+  "capableforconfluence-market": {
+    "assets": [
+      "https://marketplace.atlassian.com/apps/1192022879?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1216514/google-analytics-for-confluence-page-view-tracker-reports",
+      "https://marketplace.atlassian.com/apps/1224156/miro-whiteboard-for-confluence-draw-miro-boards?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1224602/smartsheet-for-confluence-tables-gantt-sheets-roadmap?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1224606/microsoft-power-bi-embed-for-confluence-reporting?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1225465/pdf-for-confluence-import-embed-documents?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1234376?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1234761?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235438?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235439?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235440?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235441?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1235690?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1238214?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/2029014394?hosting=cloud&tab=overview"
+    ],
+    "name": "Capable for Confluence Managed Bug Bounty Engagement",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/capableforconfluence-market"
   },
   "cappsule-sarl": {
     "assets": [
@@ -1623,20 +1634,6 @@
     "name": "HostGator LATAM Bug Bounty",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/hostgator-latam-bb"
-  },
-  "hutgroup-public": {
-    "assets": [
-      "https://www.arrowfilms.com",
-      "https://www.cultbeauty.co.uk/",
-      "https://www.lookfantastic.com/",
-      "https://www.mankind.co.uk/",
-      "https://www.matalan.co.uk",
-      "https://www.myprotein.com/",
-      "https://www.myvitamins.com/"
-    ],
-    "name": "The Hut Group: Public Managed Bug Bounty Engagement",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/hutgroup-public"
   },
   "hypixel-studios-mbb-og": {
     "assets": [
