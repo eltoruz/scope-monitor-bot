@@ -2244,22 +2244,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/lululemon"
   },
-  "maffashion": {
-    "assets": [
-      "https://lapi.yellowblocks.me",
-      "https://www.allsaints.me/",
-      "https://www.cb2.ae/en",
-      "https://www.crateandbarrel.me",
-      "https://www.lululemon.me",
-      "https://www.pacsun.me/",
-      "https://www.shiseido.me/",
-      "lego.me",
-      "psychobunny.me"
-    ],
-    "name": "Majid Al Futtaim Lifestyle",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/maffashion"
-  },
   "magic-apps": {
     "assets": [
       "https://app.magicestimations.com",
