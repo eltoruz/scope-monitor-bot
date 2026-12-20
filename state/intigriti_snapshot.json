@@ -1102,6 +1102,7 @@
     "assets": [
       "SimScale API",
       "SimScale Forum",
+      "SimScale MCP and OAuth",
       "SimScale Platform",
       "SimScale Website"
     ],
