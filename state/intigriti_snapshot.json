@@ -1,38 +1,4 @@
 {
-  "Uphold/upholdcom": {
-    "assets": [
-      "*.optimuscards.com",
-      "*.topperpay.com",
-      "*.uphold.com",
-      "Uphold: Buy BTC, ETH and 300+",
-      "Uphold: Buy BTC, ETH and 360+",
-      "api-sandbox.uphold.com",
-      "api-sandbox.uphold.com/graphql",
-      "api.portal.enterprise.uphold.com",
-      "api.sandbox.topperpay.com",
-      "app.sandbox.topperpay.com",
-      "docs.optimuscards.com",
-      "docs.topperpay.com",
-      "docs.uphold.com",
-      "github.com/uphold/*",
-      "graphql.sandbox.topperpay.com/graphql",
-      "https://api.enterprise.sandbox.uphold.com/core",
-      "https://api.enterprise.sandbox.uphold.com/kyc-connector",
-      "https://api.enterprise.sandbox.uphold.com/market-pulse",
-      "https://api.enterprise.sandbox.uphold.com/topper",
-      "https://api.enterprise.sandbox.uphold.com/trading",
-      "https://api.enterprise.sandbox.uphold.com/widgets",
-      "portal.enterprise.uphold.com",
-      "uatcms.optimuscards.com",
-      "wallet-sandbox.uphold.com",
-      "www.optimuscards.com",
-      "www.topperpay.com",
-      "www.uphold.com"
-    ],
-    "name": "Uphold",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail"
-  },
   "aikido/aikido": {
     "assets": [
       "app.aikido.dev"
@@ -1026,6 +992,17 @@
     "name": "1Password Bug Bounty Program",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
+  },
+  "pdq/pdqcomprivate": {
+    "assets": [
+      "https://app.pdq.com/",
+      "https://auth2.pdq.com/",
+      "https://library.pdq.com/",
+      "https://portal.pdq.com/"
+    ],
+    "name": "PDQ bug bounty program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail"
   },
   "personio/personio": {
     "assets": [
