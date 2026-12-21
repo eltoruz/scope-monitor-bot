@@ -1,38 +1,4 @@
 {
-  "Uphold/upholdcom": {
-    "assets": [
-      "*.optimuscards.com",
-      "*.topperpay.com",
-      "*.uphold.com",
-      "Uphold: Buy BTC, ETH and 300+",
-      "Uphold: Buy BTC, ETH and 360+",
-      "api-sandbox.uphold.com",
-      "api-sandbox.uphold.com/graphql",
-      "api.portal.enterprise.uphold.com",
-      "api.sandbox.topperpay.com",
-      "app.sandbox.topperpay.com",
-      "docs.optimuscards.com",
-      "docs.topperpay.com",
-      "docs.uphold.com",
-      "github.com/uphold/*",
-      "graphql.sandbox.topperpay.com/graphql",
-      "https://api.enterprise.sandbox.uphold.com/core",
-      "https://api.enterprise.sandbox.uphold.com/kyc-connector",
-      "https://api.enterprise.sandbox.uphold.com/market-pulse",
-      "https://api.enterprise.sandbox.uphold.com/topper",
-      "https://api.enterprise.sandbox.uphold.com/trading",
-      "https://api.enterprise.sandbox.uphold.com/widgets",
-      "portal.enterprise.uphold.com",
-      "uatcms.optimuscards.com",
-      "wallet-sandbox.uphold.com",
-      "www.optimuscards.com",
-      "www.topperpay.com",
-      "www.uphold.com"
-    ],
-    "name": "Uphold",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail"
-  },
   "aikido/aikido": {
     "assets": [
       "app.aikido.dev"
@@ -427,6 +393,54 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aswatson/watsons/detail"
   },
+  "axelspringerse/nmt": {
+    "assets": [
+      "*.as-nmt.de",
+      "*.asadcdn.com",
+      "*.auth.bild.de",
+      "*.autobild.de",
+      "*.bild.de",
+      "*.bild.design",
+      "*.bild.tv",
+      "*.bz-berlin.de",
+      "*.computerbild.de",
+      "*.ein-herz-fuer-kinder.de",
+      "*.fitbook.de",
+      "*.germany.politico.eu",
+      "*.hey.bild.de",
+      "*.myhomebook.de",
+      "*.petbook-magazine.com/",
+      "*.petbook.de",
+      "*.sportbild.de",
+      "*.spring-media.de",
+      "*.springtools.de",
+      "*.stylebook.de",
+      "*.techbook.de",
+      "*.travelbook.de",
+      "*.welt.de",
+      "*.wissen-sie-mehr.de",
+      "18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39",
+      "adtechnology.axelspringer.com",
+      "bild.de",
+      "cancellation.prod.ps.welt.de",
+      "dealer.prod.ps.axelspringer.de/purchases/*",
+      "digital.welt.de",
+      "editorial.one",
+      "epaper.welt.de",
+      "go.welt.de",
+      "m.bild.de",
+      "meinkonto.bild.de",
+      "newsos.com",
+      "politico.eu",
+      "signin.auth.welt.de",
+      "technik.autobild.de",
+      "technik.beta.autobild.de",
+      "welt.de"
+    ],
+    "name": "Axel Springer National Media & Tech",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail"
+  },
   "bmw/bmwgroup": {
     "assets": [
       "Other BMW Domains",
@@ -759,6 +773,20 @@
     "name": "Here Technologies",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
+  },
+  "hostinger/hostingersprintprogrampov": {
+    "assets": [
+      "ai-builder.hostinger.com",
+      "builder.hostinger.com",
+      "ecommerce.hostinger.com",
+      "hpanel.hostinger.com",
+      "mail.hostinger.com",
+      "payments.hostinger.com",
+      "reach.hostinger.com"
+    ],
+    "name": "Hostinger Sprint Program (POV)",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail"
   },
   "innogames/innogames": {
     "assets": [
