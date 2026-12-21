@@ -7,6 +7,16 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
+  "allegro/allegrobugbounty": {
+    "assets": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "name": "Allegro",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
+  },
   "arm/arm": {
     "assets": [
       "Firmware: Mali Command Stream Frontend (CSF) Firmware",
@@ -732,19 +742,37 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail"
   },
-  "hostinger/hostingersprintprogrampov": {
+  "heretechnologies/heretechnologies": {
     "assets": [
-      "ai-builder.hostinger.com",
-      "builder.hostinger.com",
-      "ecommerce.hostinger.com",
-      "hpanel.hostinger.com",
-      "mail.hostinger.com",
-      "payments.hostinger.com",
-      "reach.hostinger.com"
+      "*.data.api.platform.here.com",
+      "*.here.com",
+      "*.hereapi.com",
+      "*.metrics.platform.here.com",
+      "*.platform.here.com",
+      "*.router.hereapi.com",
+      "*.scbe.api.here.com",
+      "*.subp-router.hereapi.com",
+      "All other related services owned by HERE",
+      "HERE WeGo Android",
+      "HERE WeGo iOS",
+      "Leaked Service Credentials",
+      "Leaked/Compromised Employee Credentials",
+      "account.api.here.com",
+      "account.here.com",
+      "api.naksha.here.com",
+      "interactive.data.api.platform.here.com",
+      "listing.here.com",
+      "mapcreator.here.com",
+      "mobilitygraph.hereapi.com",
+      "registry.service.api.platform.here.com",
+      "search.hereapi.com",
+      "transit.hereapi.com",
+      "vector.hereapi.com",
+      "xyz.api.here.com"
     ],
-    "name": "Hostinger Sprint Program (POV)",
+    "name": "Here Technologies",
     "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail"
+    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
   },
   "innogames/innogames": {
     "assets": [
@@ -932,6 +960,47 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
   },
+  "ninjakiwigames/ninjakiwigames": {
+    "assets": [
+      "*.ninjakiwi.me",
+      "*.nkstatic.com",
+      "*.souparea.com",
+      "alerts.ninjakiwi.com",
+      "analytics.ninjakiwi.com",
+      "api.ninjakiwi.com",
+      "battles.tv",
+      "boomer2.ninjakiwi.com",
+      "ct.ninjakiwi.com",
+      "data.ninjakiwi.com",
+      "guts.ninjakiwi.com",
+      "mynk-dash.ninjakiwi.com",
+      "mynk.ninjakiwi.com",
+      "ninja.kiwi",
+      "ninjakiwi.com"
+    ],
+    "name": "Ninja Kiwi Games Bug Bounty program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail"
+  },
+  "nvidia/nvidiapublicbugbounty": {
+    "assets": [
+      "All Other NVIDIA Container Toolkit Assets",
+      "CUDA Driver APIs",
+      "CUDA Libraries",
+      "CUDA Runtime APIs",
+      "Host GPU visibility or state from containers granted GPU access",
+      "NVCC",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "Nsight Systems",
+      "libNVVM API",
+      "new CDI-based architecture",
+      "nvJitLink APIs"
+    ],
+    "name": "NVIDIA Public Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail"
+  },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
       "<your-own-1password-account> \u2192 Latest Browser Extension",
@@ -1109,6 +1178,19 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
   },
+  "saltosystems/saltohomesolutions": {
+    "assets": [
+      "Danalock Android",
+      "Danalock IOS",
+      "https://api.danalock.com/swagger/index.html",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "staging.api.danalock.com"
+    ],
+    "name": "Salto Home Solutions",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail"
+  },
   "sbb/sbbglobal": {
     "assets": [
       "*.sbb.ch",
@@ -1158,15 +1240,6 @@
     "name": "Social Deal",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail"
-  },
-  "sqills/sqillscorporatewebsite": {
-    "assets": [
-      "*.sqills.com",
-      "*.sqills.team"
-    ],
-    "name": "Sqills",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail"
   },
   "tomorrowland/tomorrowland": {
     "assets": [
@@ -1250,5 +1323,30 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
+  },
+  "wpengine/wpenginebugbounty": {
+    "assets": [
+      "*. advancedcustomfields.com",
+      "*. bettersearchreplace.com",
+      "*.deliciousbrains.com",
+      "*.localwp.com",
+      "*.nitropack.io",
+      "*.studiopress.com",
+      "*.wpengine.io",
+      "*.wpesvc.net",
+      "WP Engine-developed WordPress Plugins and Themes",
+      "https://app.getflywheel.com",
+      "https://getflywheel.com",
+      "https://makeshift.film",
+      "https://my.wpengine.com",
+      "https://payments.wpengine.com",
+      "https://studiopress.blog",
+      "https://torquemag.io",
+      "https://velocitize.com",
+      "https://wpengine.com"
+    ],
+    "name": "WP Engine Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
