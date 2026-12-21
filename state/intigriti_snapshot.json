@@ -855,17 +855,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail"
   },
-  "lansweeper/fing": {
-    "assets": [
-      "Fing desktop",
-      "app.fing.com",
-      "service.fing.com",
-      "www.fing.com*"
-    ],
-    "name": "Fing Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail"
-  },
   "lightspark/lightsparkpublicbugbounty": {
     "assets": [
       "https://9b10d44d-1499-4a2f-86bc-fda178acdfdc.striga.com/",
@@ -959,28 +948,6 @@
     "name": "Nexuzhealth",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
-  },
-  "ninjakiwigames/ninjakiwigames": {
-    "assets": [
-      "*.ninjakiwi.me",
-      "*.nkstatic.com",
-      "*.souparea.com",
-      "alerts.ninjakiwi.com",
-      "analytics.ninjakiwi.com",
-      "api.ninjakiwi.com",
-      "battles.tv",
-      "boomer2.ninjakiwi.com",
-      "ct.ninjakiwi.com",
-      "data.ninjakiwi.com",
-      "guts.ninjakiwi.com",
-      "mynk-dash.ninjakiwi.com",
-      "mynk.ninjakiwi.com",
-      "ninja.kiwi",
-      "ninjakiwi.com"
-    ],
-    "name": "Ninja Kiwi Games Bug Bounty program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail"
   },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
