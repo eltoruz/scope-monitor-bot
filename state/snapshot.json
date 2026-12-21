@@ -2079,17 +2079,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/kiwicom"
   },
-  "klarna": {
-    "assets": [
-      "*.klarna.com",
-      "*.klarna.net",
-      "*.klarnacdn.net",
-      "*.pricerunner.com"
-    ],
-    "name": "Klarna",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/klarna"
-  },
   "koho": {
     "assets": [
       "app.koho.ca",
