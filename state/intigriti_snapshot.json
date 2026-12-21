@@ -7,16 +7,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
-  "allegro/allegrobugbounty": {
-    "assets": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "name": "Allegro",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
-  },
   "arm/arm": {
     "assets": [
       "Firmware: Mali Command Stream Frontend (CSF) Firmware",
@@ -774,6 +764,20 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
   },
+  "hostinger/hostingersprintprogrampov": {
+    "assets": [
+      "ai-builder.hostinger.com",
+      "builder.hostinger.com",
+      "ecommerce.hostinger.com",
+      "hpanel.hostinger.com",
+      "mail.hostinger.com",
+      "payments.hostinger.com",
+      "reach.hostinger.com"
+    ],
+    "name": "Hostinger Sprint Program (POV)",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail"
+  },
   "innogames/innogames": {
     "assets": [
       "Backend/Non-Game",
@@ -837,6 +841,64 @@
     "name": "intigriti",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/intigriti/intigriti/detail"
+  },
+  "kinepolis/website": {
+    "assets": [
+      "*.kinepolis.be",
+      "*.kinepolis.ch",
+      "*.kinepolis.com",
+      "*.kinepolis.fr",
+      "*.kinepolis.lu",
+      "*.kinepolis.nl",
+      "*.klubcinema.fr",
+      "*.landmarkcinemas.com",
+      "*.megatix.be",
+      "*.mjrtheatres.com",
+      "522089287",
+      "booking.mjrtheatres.com",
+      "business.kinepolis.be",
+      "business.kinepolis.lu",
+      "business.kinepolis.nl",
+      "com.inthepocket.kinepolis",
+      "egaming.kinepolis.es",
+      "extras-acc.landmarkcinemas.com",
+      "extras.landmarkcinemas.com",
+      "https://movieclub-int.kinepolis.com",
+      "https://movienow-int.kinepolis.be/admin",
+      "https://shop-acc.kinepolis.be/",
+      "identityserver-acc.landmarkcinemas.com",
+      "identityserver.landmarkcinemas.com",
+      "kinepolis-studio.be",
+      "kinepolis.megatix.be",
+      "kinepolis/id368204284",
+      "luxfilmfestfilms.megatix.be",
+      "luxfilmfestproducts.megatix.be",
+      "luxfilmfesttickets.megatix.be",
+      "movieapi.kinepolis.megatix.be",
+      "nz.co.vista.android.movie.mjrtheatres",
+      "stage.landmarkcinemas.com",
+      "tickets.kinepolis.be",
+      "tickets.kinepolis.ch",
+      "tickets.kinepolis.es",
+      "tickets.kinepolis.fr",
+      "tickets.kinepolis.lu",
+      "tickets.kinepolis.nl",
+      "userprofile-acc.landmarkcinemas.com",
+      "userprofile-ui.landmarkcinemas.com",
+      "www.kinepolis.be",
+      "www.kinepolis.biz",
+      "www.kinepolis.ch",
+      "www.kinepolis.com",
+      "www.kinepolis.es",
+      "www.kinepolis.fr",
+      "www.kinepolis.lu",
+      "www.kinepolis.nl",
+      "www.landmarkcinemas.com",
+      "www.mjrtheatres.com"
+    ],
+    "name": "Kinepolis Group",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/kinepolis/website/detail"
   },
   "kuleuven/huisvesting": {
     "assets": [
