@@ -4018,14 +4018,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/twilio"
   },
-  "uber": {
-    "assets": [
-      "uber.com"
-    ],
-    "name": "Uber",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/uber"
-  },
   "udemy": {
     "assets": [
       "www.udemy.com",
