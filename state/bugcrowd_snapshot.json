@@ -609,18 +609,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/bitdefenderbox2"
   },
-  "bitgo-mbb-og-public": {
-    "assets": [
-      "*.bitgo.com",
-      "https://app.bitgo-test.com",
-      "https://app.bitgo.com",
-      "https://bitgo.ae/",
-      "https://usdstandard.com/"
-    ],
-    "name": "BitGo Managed Public Bug Bounty Engagement",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/bitgo-mbb-og-public"
-  },
   "bitgo-mobileapps-mbb-og": {
     "assets": [
       "https://apps.apple.com/us/app/bitgo-verify/id1608937235",
