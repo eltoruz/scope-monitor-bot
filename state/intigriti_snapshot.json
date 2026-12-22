@@ -7,6 +7,16 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
+  "allegro/allegrobugbounty": {
+    "assets": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "name": "Allegro",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
+  },
   "arm/arm": {
     "assets": [
       "Firmware: Mali Command Stream Frontend (CSF) Firmware",
@@ -1153,6 +1163,15 @@
     "name": "Social Deal",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail"
+  },
+  "sqills/sqillscorporatewebsite": {
+    "assets": [
+      "*.sqills.com",
+      "*.sqills.team"
+    ],
+    "name": "Sqills",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail"
   },
   "tomorrowland/tomorrowland": {
     "assets": [
