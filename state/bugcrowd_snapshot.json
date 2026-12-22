@@ -3544,6 +3544,33 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/rea-mbb-og"
   },
+  "recorded-future-mbb-og": {
+    "assets": [
+      "https://api.recordedfuture.com",
+      "https://api.riskrecon.com",
+      "https://api.riskrecon.eu",
+      "https://app.recordedfuture.com",
+      "https://apps.apple.com/us/app/recorded-future/id1435597894",
+      "https://auth.riskrecon.com",
+      "https://auth.riskrecon.eu",
+      "https://geminiadvisory.io",
+      "https://hatching.io",
+      "https://id.recordedfuture.com",
+      "https://mcp.recordedfuture.com",
+      "https://play.google.com/store/apps/details?id=com.recordedfuture.mobile&hl=en_US",
+      "https://portal.riskrecon.com",
+      "https://portal.riskrecon.eu",
+      "https://securitytrails.com",
+      "https://tria.ge",
+      "https://vendor.riskrecon.com",
+      "https://vendor.riskrecon.eu",
+      "https://www.recordedfuture.com",
+      "https://www.riskrecon.com"
+    ],
+    "name": "Recorded Future Public Managed Bug Bounty Engagement",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/recorded-future-mbb-og"
+  },
   "recroom-og": {
     "assets": [],
     "name": "Rec Room Video Games",
@@ -3848,6 +3875,16 @@
     "name": "Skyscanner",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/skyscanner"
+  },
+  "smartchain-mbb-og": {
+    "assets": [
+      "https://blockexplorer.electroneum.com",
+      "https://github.com/electroneum/electroneum-sc/",
+      "https://testnet-blockexplorer.electroneum.com"
+    ],
+    "name": "Electroneum Smart Chain (ETN-SC) \u2014 EVM-Compatible Blockchain",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/smartchain-mbb-og"
   },
   "snapnames": {
     "assets": [
