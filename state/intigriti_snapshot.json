@@ -808,6 +808,20 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
   },
+  "hostinger/hostingersprintprogrampov": {
+    "assets": [
+      "ai-builder.hostinger.com",
+      "builder.hostinger.com",
+      "ecommerce.hostinger.com",
+      "hpanel.hostinger.com",
+      "mail.hostinger.com",
+      "payments.hostinger.com",
+      "reach.hostinger.com"
+    ],
+    "name": "Hostinger Sprint Program (POV)",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail"
+  },
   "innogames/innogames": {
     "assets": [
       "Backend/Non-Game",
@@ -1000,25 +1014,6 @@
     "name": "Nexuzhealth",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
-  },
-  "nvidia/nvidiapublicbugbounty": {
-    "assets": [
-      "All Other NVIDIA Container Toolkit Assets",
-      "CUDA Driver APIs",
-      "CUDA Libraries",
-      "CUDA Runtime APIs",
-      "Host GPU visibility or state from containers granted GPU access",
-      "NVCC",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "Nsight Systems",
-      "libNVVM API",
-      "new CDI-based architecture",
-      "nvJitLink APIs"
-    ],
-    "name": "NVIDIA Public Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail"
   },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
