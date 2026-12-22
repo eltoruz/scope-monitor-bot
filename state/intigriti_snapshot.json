@@ -1,4 +1,38 @@
 {
+  "Uphold/upholdcom": {
+    "assets": [
+      "*.optimuscards.com",
+      "*.topperpay.com",
+      "*.uphold.com",
+      "Uphold: Buy BTC, ETH and 300+",
+      "Uphold: Buy BTC, ETH and 360+",
+      "api-sandbox.uphold.com",
+      "api-sandbox.uphold.com/graphql",
+      "api.portal.enterprise.uphold.com",
+      "api.sandbox.topperpay.com",
+      "app.sandbox.topperpay.com",
+      "docs.optimuscards.com",
+      "docs.topperpay.com",
+      "docs.uphold.com",
+      "github.com/uphold/*",
+      "graphql.sandbox.topperpay.com/graphql",
+      "https://api.enterprise.sandbox.uphold.com/core",
+      "https://api.enterprise.sandbox.uphold.com/kyc-connector",
+      "https://api.enterprise.sandbox.uphold.com/market-pulse",
+      "https://api.enterprise.sandbox.uphold.com/topper",
+      "https://api.enterprise.sandbox.uphold.com/trading",
+      "https://api.enterprise.sandbox.uphold.com/widgets",
+      "portal.enterprise.uphold.com",
+      "uatcms.optimuscards.com",
+      "wallet-sandbox.uphold.com",
+      "www.optimuscards.com",
+      "www.topperpay.com",
+      "www.uphold.com"
+    ],
+    "name": "Uphold",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail"
+  },
   "aikido/aikido": {
     "assets": [
       "app.aikido.dev"
@@ -483,6 +517,33 @@
     "name": "Capital.com",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/capitalcom/capitalcom/detail"
+  },
+  "cmcom/cmcom": {
+    "assets": [
+      "*.appmiral.com",
+      "*.cm.com",
+      "*.cmtelecom.com",
+      "*.ticketing.cm.com",
+      "1199521324",
+      "1579530451",
+      "api.cm.com",
+      "api.cmtelecom.com",
+      "appmiral.com",
+      "building-blocks.com",
+      "cm.com/[locale]/app/*",
+      "cm.com/[locale]/register",
+      "cm.com/app/messagingtrial/",
+      "cmcom.atlassian.net",
+      "com.cm.cashregister",
+      "com.ticketflow.ticketscanner",
+      "demo.globalticket.com/*",
+      "https://github.com/cmdotcom",
+      "login.cm.com",
+      "www.cm.com"
+    ],
+    "name": "CM.com",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/cmcom/cmcom/detail"
   },
   "delenprivatebank/privatebankdelen": {
     "assets": [
@@ -1146,6 +1207,19 @@
     "name": "Rivian Bug Bounty",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
+  },
+  "saltosystems/saltohomesolutions": {
+    "assets": [
+      "Danalock Android",
+      "Danalock IOS",
+      "https://api.danalock.com/swagger/index.html",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "staging.api.danalock.com"
+    ],
+    "name": "Salto Home Solutions",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail"
   },
   "sbb/sbbglobal": {
     "assets": [
