@@ -3690,6 +3690,23 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/rv-softwares"
   },
+  "saasjet": {
+    "assets": [
+      "https://marketplace.atlassian.com/apps/1219732/time-in-status-for-jira-cloud?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1219732/time-in-status?hosting=datacenter&tab=overview",
+      "https://marketplace.atlassian.com/apps/1220385/issue-history-for-jira?hosting=datacenter&tab=overview",
+      "https://marketplace.atlassian.com/apps/1220385/issue-history?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1220741/sla-time-and-report-for-jira?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1221462/time-between-statuses?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1227085/forms-checklists-for-jira?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1228109/recurring-checklists-and-report?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1229405/cost-tracker-for-jira-cloud?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1231078/issue-creator-for-jira-cloud-capture-screen-annotate?hosting=cloud&tab=overview"
+    ],
+    "name": "SaaSJet",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/saasjet"
+  },
   "sap-private-invite": {
     "assets": [
       "Gardener",
@@ -4396,15 +4413,6 @@
     "name": "Under Armour Corporate",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/underarmour-corp"
-  },
-  "unisys-mbb-og": {
-    "assets": [
-      "http://unifysquare.com/",
-      "http://unisys.com/"
-    ],
-    "name": "Unisys Managed Bug Bounty Engagement",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/unisys-mbb-og"
   },
   "unity": {
     "assets": [
