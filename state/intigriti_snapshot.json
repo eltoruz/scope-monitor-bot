@@ -1015,6 +1015,25 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
   },
+  "nvidia/nvidiapublicbugbounty": {
+    "assets": [
+      "All Other NVIDIA Container Toolkit Assets",
+      "CUDA Driver APIs",
+      "CUDA Libraries",
+      "CUDA Runtime APIs",
+      "Host GPU visibility or state from containers granted GPU access",
+      "NVCC",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "Nsight Systems",
+      "libNVVM API",
+      "new CDI-based architecture",
+      "nvJitLink APIs"
+    ],
+    "name": "NVIDIA Public Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail"
+  },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
       "<your-own-1password-account> \u2192 Latest Browser Extension",
@@ -1296,47 +1315,6 @@
     "name": "Torfs",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/torfs/torfs/detail"
-  },
-  "truelayer/truelayer": {
-    "assets": [
-      "*.truelayer.cloud",
-      "*.truelayer.com",
-      "*.truelayer.io",
-      "C# SDK",
-      "Java SDK",
-      "PHP SDK",
-      "React Native SDK",
-      "Rust SDK",
-      "TrueLayer for Magento (Magento plugin)",
-      "Web SDK",
-      "api.mtls.truelayer[-sandbox].com",
-      "api.truelayer[-sandbox].com",
-      "app.truelayer[-sandbox].com",
-      "auth.mtls.truelayer[-sandbox].com",
-      "auth.truelayer[-sandbox].com",
-      "console-backend.truelayer[-sandbox].com",
-      "console.truelayer[-sandbox].com",
-      "iOS SDK",
-      "login-api.truelayer[-sandbox].com",
-      "login.truelayer[-sandbox].com",
-      "mcp.truelayer.com",
-      "onboarding-api.truelayer.com",
-      "pay-api.truelayer[-sandbox].com",
-      "pay.truelayer[-sandbox].com",
-      "paydirect.truelayer[-sandbox].com",
-      "payment.truelayer[-sandbox].com",
-      "payments-experience-api.truelayer[-sandbox].com",
-      "sftp.reports.truelayer.com",
-      "shop-pay-app-api.truelayer.com",
-      "shopify-admin.truelayer.com",
-      "truelayer-signing",
-      "user-authentication-api.truelayer[-sandbox].com",
-      "users-api.truelayer.com",
-      "webhooks.truelayer[-sandbox].com"
-    ],
-    "name": "TrueLayer",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail"
   },
   "uz leuven/ehealthhub&meta-hubvznkul": {
     "assets": [
