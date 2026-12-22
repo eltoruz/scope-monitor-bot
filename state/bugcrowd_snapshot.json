@@ -3827,6 +3827,18 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/simplisafe"
   },
+  "skinclub-public": {
+    "assets": [
+      "*.cs2.club",
+      "*.sc-auth.net",
+      "*.skin.club",
+      "*.usc-auth.net",
+      "SKIN.CLUB Steam Integration"
+    ],
+    "name": "Skin.Club Managed Public Bug Bounty Engagement",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/skinclub-public"
+  },
   "skroutz": {
     "assets": [
       "https://www.skroutz.gr"
