@@ -1076,19 +1076,7 @@
     "url": "https://bugcrowd.com/engagements/cloudinary"
   },
   "cms-bbpublic": {
-    "assets": [
-      "*nsa-idr.cms.gov",
-      "https://*.bluebutton.cms.gov",
-      "https://*.cms.gov",
-      "https://*.medicaid.gov",
-      "https://cmsnationaltrainingprogram.cms.gov/",
-      "https://csscoperations.com/",
-      "https://eua.cms.gov/",
-      "https://eua.cms.gov/efi",
-      "https://idm.cms.gov/",
-      "https://qpp.cms.gov",
-      "https://www.insurekidsnow.gov/"
-    ],
+    "assets": [],
     "name": "Centers for Medicare & Medicaid Services - Public Bug Bounty Program 2026",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/cms-bbpublic"
