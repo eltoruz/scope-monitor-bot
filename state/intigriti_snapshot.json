@@ -998,6 +998,25 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
   },
+  "nvidia/nvidiapublicbugbounty": {
+    "assets": [
+      "All Other NVIDIA Container Toolkit Assets",
+      "CUDA Driver APIs",
+      "CUDA Libraries",
+      "CUDA Runtime APIs",
+      "Host GPU visibility or state from containers granted GPU access",
+      "NVCC",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "Nsight Systems",
+      "libNVVM API",
+      "new CDI-based architecture",
+      "nvJitLink APIs"
+    ],
+    "name": "NVIDIA Public Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail"
+  },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
       "<your-own-1password-account> \u2192 Latest Browser Extension",
