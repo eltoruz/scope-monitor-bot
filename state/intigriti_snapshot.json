@@ -917,6 +917,17 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail"
   },
+  "lansweeper/fing": {
+    "assets": [
+      "Fing desktop",
+      "app.fing.com",
+      "service.fing.com",
+      "www.fing.com*"
+    ],
+    "name": "Fing Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail"
+  },
   "lansweeper/lansweeper1": {
     "assets": [
       "*.lansweeper.com",
@@ -1039,6 +1050,17 @@
     "name": "1Password Bug Bounty Program",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
+  },
+  "pdq/pdqcomprivate": {
+    "assets": [
+      "https://app.pdq.com/",
+      "https://auth2.pdq.com/",
+      "https://library.pdq.com/",
+      "https://portal.pdq.com/"
+    ],
+    "name": "PDQ bug bounty program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail"
   },
   "personio/personio": {
     "assets": [
@@ -1326,5 +1348,30 @@
     "name": "VRT",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
+  },
+  "wpengine/wpenginebugbounty": {
+    "assets": [
+      "*. advancedcustomfields.com",
+      "*. bettersearchreplace.com",
+      "*.deliciousbrains.com",
+      "*.localwp.com",
+      "*.nitropack.io",
+      "*.studiopress.com",
+      "*.wpengine.io",
+      "*.wpesvc.net",
+      "WP Engine-developed WordPress Plugins and Themes",
+      "https://app.getflywheel.com",
+      "https://getflywheel.com",
+      "https://makeshift.film",
+      "https://my.wpengine.com",
+      "https://payments.wpengine.com",
+      "https://studiopress.blog",
+      "https://torquemag.io",
+      "https://velocitize.com",
+      "https://wpengine.com"
+    ],
+    "name": "WP Engine Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail"
   }
 }
