@@ -41,6 +41,16 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
+  "allegro/allegrobugbounty": {
+    "assets": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "name": "Allegro",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
+  },
   "arm/arm": {
     "assets": [
       "Firmware: Mali Command Stream Frontend (CSF) Firmware",
@@ -876,6 +886,64 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/intigriti/intigriti/detail"
   },
+  "kinepolis/website": {
+    "assets": [
+      "*.kinepolis.be",
+      "*.kinepolis.ch",
+      "*.kinepolis.com",
+      "*.kinepolis.fr",
+      "*.kinepolis.lu",
+      "*.kinepolis.nl",
+      "*.klubcinema.fr",
+      "*.landmarkcinemas.com",
+      "*.megatix.be",
+      "*.mjrtheatres.com",
+      "522089287",
+      "booking.mjrtheatres.com",
+      "business.kinepolis.be",
+      "business.kinepolis.lu",
+      "business.kinepolis.nl",
+      "com.inthepocket.kinepolis",
+      "egaming.kinepolis.es",
+      "extras-acc.landmarkcinemas.com",
+      "extras.landmarkcinemas.com",
+      "https://movieclub-int.kinepolis.com",
+      "https://movienow-int.kinepolis.be/admin",
+      "https://shop-acc.kinepolis.be/",
+      "identityserver-acc.landmarkcinemas.com",
+      "identityserver.landmarkcinemas.com",
+      "kinepolis-studio.be",
+      "kinepolis.megatix.be",
+      "kinepolis/id368204284",
+      "luxfilmfestfilms.megatix.be",
+      "luxfilmfestproducts.megatix.be",
+      "luxfilmfesttickets.megatix.be",
+      "movieapi.kinepolis.megatix.be",
+      "nz.co.vista.android.movie.mjrtheatres",
+      "stage.landmarkcinemas.com",
+      "tickets.kinepolis.be",
+      "tickets.kinepolis.ch",
+      "tickets.kinepolis.es",
+      "tickets.kinepolis.fr",
+      "tickets.kinepolis.lu",
+      "tickets.kinepolis.nl",
+      "userprofile-acc.landmarkcinemas.com",
+      "userprofile-ui.landmarkcinemas.com",
+      "www.kinepolis.be",
+      "www.kinepolis.biz",
+      "www.kinepolis.ch",
+      "www.kinepolis.com",
+      "www.kinepolis.es",
+      "www.kinepolis.fr",
+      "www.kinepolis.lu",
+      "www.kinepolis.nl",
+      "www.landmarkcinemas.com",
+      "www.mjrtheatres.com"
+    ],
+    "name": "Kinepolis Group",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/kinepolis/website/detail"
+  },
   "kuleuven/huisvesting": {
     "assets": [
       "https://www.kuleuven.be/sapredir/huisvesting"
@@ -893,16 +961,23 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail"
   },
-  "lansweeper/fing": {
+  "lansweeper/lansweeper1": {
     "assets": [
-      "Fing desktop",
-      "app.fing.com",
-      "service.fing.com",
-      "www.fing.com*"
+      "*.lansweeper.com",
+      "api.lansweeper.com",
+      "app.lansweeper.com",
+      "app.lansweeper.com/trial",
+      "autoupdateapi.lansweeper.com",
+      "backoffice.lansweeper.com",
+      "docs.lansweeper.com",
+      "edge.lansweeper.com",
+      "fb.lansweeper.com",
+      "login.lansweeper.com",
+      "www.lansweeper.com"
     ],
-    "name": "Fing Bug Bounty Program",
+    "name": "Lansweeper Bug Bounty Program",
     "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail"
+    "url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail"
   },
   "lightspark/lightsparkpublicbugbounty": {
     "assets": [
@@ -931,6 +1006,19 @@
     "name": "Lightspark Public Bug Bounty",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail"
+  },
+  "monzobank/monzopublicbugbountyprogram": {
+    "assets": [
+      "*.monzo.com",
+      "*.prod-ffs.io",
+      "1052238659",
+      "co.uk.getmondo",
+      "monzo.com",
+      "www.monzo.com"
+    ],
+    "name": "Monzo Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail"
   },
   "mv/mobilevikings": {
     "assets": [
@@ -998,25 +1086,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
   },
-  "nvidia/nvidiapublicbugbounty": {
-    "assets": [
-      "All Other NVIDIA Container Toolkit Assets",
-      "CUDA Driver APIs",
-      "CUDA Libraries",
-      "CUDA Runtime APIs",
-      "Host GPU visibility or state from containers granted GPU access",
-      "NVCC",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "Nsight Systems",
-      "libNVVM API",
-      "new CDI-based architecture",
-      "nvJitLink APIs"
-    ],
-    "name": "NVIDIA Public Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail"
-  },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
       "<your-own-1password-account> \u2192 Latest Browser Extension",
@@ -1027,17 +1096,6 @@
     "name": "1Password Bug Bounty Program",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
-  },
-  "pdq/pdqcomprivate": {
-    "assets": [
-      "https://app.pdq.com/",
-      "https://auth2.pdq.com/",
-      "https://library.pdq.com/",
-      "https://portal.pdq.com/"
-    ],
-    "name": "PDQ bug bounty program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail"
   },
   "personio/personio": {
     "assets": [
@@ -1204,6 +1262,19 @@
     "name": "Rivian Bug Bounty",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
+  },
+  "saltosystems/saltohomesolutions": {
+    "assets": [
+      "Danalock Android",
+      "Danalock IOS",
+      "https://api.danalock.com/swagger/index.html",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "staging.api.danalock.com"
+    ],
+    "name": "Salto Home Solutions",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail"
   },
   "sbb/sbbglobal": {
     "assets": [
