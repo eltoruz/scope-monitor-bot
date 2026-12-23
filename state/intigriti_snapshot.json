@@ -7,6 +7,15 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
+  "arm/arm": {
+    "assets": [
+      "Firmware: Mali Command Stream Frontend (CSF) Firmware",
+      "Software: Mali GPU Kernel Driver"
+    ],
+    "name": "Arm",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/arm/arm/detail"
+  },
   "aswatson/iciparisxl": {
     "assets": [
       "*.iciparisxl.be",
