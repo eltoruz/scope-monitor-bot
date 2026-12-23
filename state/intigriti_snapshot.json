@@ -7,16 +7,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
-  "allegro/allegrobugbounty": {
-    "assets": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "name": "Allegro",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
-  },
   "arm/arm": {
     "assets": [
       "Firmware: Mali Command Stream Frontend (CSF) Firmware",
@@ -985,6 +975,27 @@
     "name": "1Password Bug Bounty Program",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
+  },
+  "personio/personio": {
+    "assets": [
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "Other assets owned by Personio",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://community.personio.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/"
+    ],
+    "name": "Personio",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/personio/personio/detail"
   },
   "portofantwerp/portofantwerp": {
     "assets": [
