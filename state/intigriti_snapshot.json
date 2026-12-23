@@ -727,17 +727,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dropbox/dropbox/detail"
   },
-  "dstny/dstnybugbounty": {
-    "assets": [
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298",
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877",
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194",
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238"
-    ],
-    "name": "Dstny",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail"
-  },
   "eurid/eurid": {
     "assets": [
       "*.das.eu",
