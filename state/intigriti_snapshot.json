@@ -7,15 +7,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
-  "arm/arm": {
-    "assets": [
-      "Firmware: Mali Command Stream Frontend (CSF) Firmware",
-      "Software: Mali GPU Kernel Driver"
-    ],
-    "name": "Arm",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/arm/arm/detail"
-  },
   "aswatson/iciparisxl": {
     "assets": [
       "*.iciparisxl.be",
@@ -752,20 +743,6 @@
     "name": "Here Technologies",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
-  },
-  "hostinger/hostingersprintprogrampov": {
-    "assets": [
-      "ai-builder.hostinger.com",
-      "builder.hostinger.com",
-      "ecommerce.hostinger.com",
-      "hpanel.hostinger.com",
-      "mail.hostinger.com",
-      "payments.hostinger.com",
-      "reach.hostinger.com"
-    ],
-    "name": "Hostinger Sprint Program (POV)",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail"
   },
   "innogames/innogames": {
     "assets": [
