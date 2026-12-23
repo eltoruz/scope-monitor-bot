@@ -3608,25 +3608,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/six-group"
   },
-  "slack": {
-    "assets": [
-      "*.quip.com",
-      "api.slack.com",
-      "app.slack.com",
-      "edgeapi.slack.com",
-      "slack-imgs.com",
-      "slack-redir.net",
-      "slack-status.com",
-      "slack.com",
-      "slackatwork.com",
-      "slackb.com",
-      "spaces.pm",
-      "www.quip.com"
-    ],
-    "name": "Slack",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/slack"
-  },
   "smtp2go": {
     "assets": [
       "api.smtp2go.com",
