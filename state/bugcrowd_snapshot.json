@@ -2337,6 +2337,18 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/mallofemirates"
   },
+  "marketplaceexpert": {
+    "assets": [
+      "https://marketplace.atlassian.com/apps/1211022/?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1211022/?hosting=datacenter&tab=overview",
+      "https://marketplace.atlassian.com/apps/1211022/links-hierarchy-jira-agile?hosting=server&tab=overview",
+      "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=datacenter&tab=overview",
+      "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=server&tab=overview"
+    ],
+    "name": "Marketplace Expert SL",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/marketplaceexpert"
+  },
   "marvelutionbv": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=cloud&tab=overview",
@@ -3642,7 +3654,7 @@
       "*.usc-auth.net",
       "SKIN.CLUB Steam Integration"
     ],
-    "name": "Skin.Club Managed Public Bug Bounty Engagement",
+    "name": "SKIN.CLUB",
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/skinclub-public"
   },
