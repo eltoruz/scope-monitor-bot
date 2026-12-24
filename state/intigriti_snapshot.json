@@ -7,6 +7,16 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
+  "allegro/allegrobugbounty": {
+    "assets": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "name": "Allegro",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
+  },
   "arm/arm": {
     "assets": [
       "Firmware: Mali Command Stream Frontend (CSF) Firmware",
@@ -873,6 +883,19 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail"
   },
+  "monzobank/monzopublicbugbountyprogram": {
+    "assets": [
+      "*.monzo.com",
+      "*.prod-ffs.io",
+      "1052238659",
+      "co.uk.getmondo",
+      "monzo.com",
+      "www.monzo.com"
+    ],
+    "name": "Monzo Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail"
+  },
   "mv/mobilevikings": {
     "assets": [
       "*.acc-pub.mobilevikings.be",
@@ -938,6 +961,25 @@
     "name": "Nexuzhealth",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
+  },
+  "nvidia/nvidiapublicbugbounty": {
+    "assets": [
+      "All Other NVIDIA Container Toolkit Assets",
+      "CUDA Driver APIs",
+      "CUDA Libraries",
+      "CUDA Runtime APIs",
+      "Host GPU visibility or state from containers granted GPU access",
+      "NVCC",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "Nsight Systems",
+      "libNVVM API",
+      "new CDI-based architecture",
+      "nvJitLink APIs"
+    ],
+    "name": "NVIDIA Public Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail"
   },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
@@ -1115,6 +1157,19 @@
     "name": "Rivian Bug Bounty",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
+  },
+  "saltosystems/saltohomesolutions": {
+    "assets": [
+      "Danalock Android",
+      "Danalock IOS",
+      "https://api.danalock.com/swagger/index.html",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "staging.api.danalock.com"
+    ],
+    "name": "Salto Home Solutions",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail"
   },
   "sbb/sbbglobal": {
     "assets": [
