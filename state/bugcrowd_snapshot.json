@@ -1132,6 +1132,15 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/coindesk-mbb-og"
   },
+  "coindesk-mobile-mbb-og": {
+    "assets": [
+      "https://apps.apple.com/us/app/coindesk-crypto-bitcoin-news/id6502816903",
+      "https://play.google.com/store/apps/details?id=com.coindesk.mobile"
+    ],
+    "name": "CoinDesk Mobile",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/coindesk-mobile-mbb-og"
+  },
   "colined": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=cloud&tab=overview",
