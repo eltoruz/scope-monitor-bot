@@ -973,27 +973,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
   },
-  "personio/personio": {
-    "assets": [
-      "*.app.personio-dev.com",
-      "*.app.personio.com",
-      "*.personio-internal.de",
-      "*.personio.tools",
-      "Other assets owned by Personio",
-      "api.personio-dev.com",
-      "api.personio.com",
-      "https://*.personio.de",
-      "https://*.personiowhistleblowing.com",
-      "https://community.personio.com",
-      "https://hug.personio.com",
-      "https://sec-test-<intigriti handle>-<nn>.personio.de",
-      "https://www.personio.com/free-trial/",
-      "https://www.personio.de/kostenlos-testen/"
-    ],
-    "name": "Personio",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/personio/personio/detail"
-  },
   "portofantwerp/portofantwerp": {
     "assets": [
       "*.portofantwerp.com",
@@ -1139,19 +1118,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
   },
-  "saltosystems/saltohomesolutions": {
-    "assets": [
-      "Danalock Android",
-      "Danalock IOS",
-      "https://api.danalock.com/swagger/index.html",
-      "https://danalock.com/",
-      "https://staging.airbnb.danalock.com/login",
-      "staging.api.danalock.com"
-    ],
-    "name": "Salto Home Solutions",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail"
-  },
   "sbb/sbbglobal": {
     "assets": [
       "*.sbb.ch",
@@ -1170,15 +1136,6 @@
     "name": "SBB - Swiss Federal Railways",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/sbb/sbbglobal/detail"
-  },
-  "skodaauto/skodaautoprivatebugbountyprogram": {
-    "assets": [
-      "cz.skodaauto.myskoda",
-      "https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810"
-    ],
-    "name": "Skoda Auto Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail"
   },
   "socialdeal/socialdeal": {
     "assets": [
