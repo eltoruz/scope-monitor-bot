@@ -3578,6 +3578,31 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/secureflag-mbb-market"
   },
+  "seek": {
+    "assets": [
+      "*.aips-internal.com",
+      "*.jobapi.net",
+      "*.outfra.xyz",
+      "*.seek.com",
+      "*.seekpass.co",
+      "*.skinfra.xyz",
+      "*.sol-data.com",
+      "https://*.employer.seek.com",
+      "https://*.jobsdb.com",
+      "https://*.jobstreet.com",
+      "https://*.myseek.xyz",
+      "https://apps.apple.com/au/app/certsy/id1617796159",
+      "https://apps.apple.com/au/app/seek-jobs-job-search/id520400855",
+      "https://auth.seek.com",
+      "https://graphql.seek.com",
+      "https://play.google.com/store/apps/details?id=au.com.seek&hl=en_AU&gl=US",
+      "https://play.google.com/store/apps/details?id=com.certsy.app",
+      "https://seekcdn.com"
+    ],
+    "name": "SEEK",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/seek"
+  },
   "seek-com": {
     "assets": [],
     "name": "Seek.com",
