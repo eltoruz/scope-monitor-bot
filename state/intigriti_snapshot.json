@@ -828,6 +828,64 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/intigriti/intigriti/detail"
   },
+  "kinepolis/website": {
+    "assets": [
+      "*.kinepolis.be",
+      "*.kinepolis.ch",
+      "*.kinepolis.com",
+      "*.kinepolis.fr",
+      "*.kinepolis.lu",
+      "*.kinepolis.nl",
+      "*.klubcinema.fr",
+      "*.landmarkcinemas.com",
+      "*.megatix.be",
+      "*.mjrtheatres.com",
+      "522089287",
+      "booking.mjrtheatres.com",
+      "business.kinepolis.be",
+      "business.kinepolis.lu",
+      "business.kinepolis.nl",
+      "com.inthepocket.kinepolis",
+      "egaming.kinepolis.es",
+      "extras-acc.landmarkcinemas.com",
+      "extras.landmarkcinemas.com",
+      "https://movieclub-int.kinepolis.com",
+      "https://movienow-int.kinepolis.be/admin",
+      "https://shop-acc.kinepolis.be/",
+      "identityserver-acc.landmarkcinemas.com",
+      "identityserver.landmarkcinemas.com",
+      "kinepolis-studio.be",
+      "kinepolis.megatix.be",
+      "kinepolis/id368204284",
+      "luxfilmfestfilms.megatix.be",
+      "luxfilmfestproducts.megatix.be",
+      "luxfilmfesttickets.megatix.be",
+      "movieapi.kinepolis.megatix.be",
+      "nz.co.vista.android.movie.mjrtheatres",
+      "stage.landmarkcinemas.com",
+      "tickets.kinepolis.be",
+      "tickets.kinepolis.ch",
+      "tickets.kinepolis.es",
+      "tickets.kinepolis.fr",
+      "tickets.kinepolis.lu",
+      "tickets.kinepolis.nl",
+      "userprofile-acc.landmarkcinemas.com",
+      "userprofile-ui.landmarkcinemas.com",
+      "www.kinepolis.be",
+      "www.kinepolis.biz",
+      "www.kinepolis.ch",
+      "www.kinepolis.com",
+      "www.kinepolis.es",
+      "www.kinepolis.fr",
+      "www.kinepolis.lu",
+      "www.kinepolis.nl",
+      "www.landmarkcinemas.com",
+      "www.mjrtheatres.com"
+    ],
+    "name": "Kinepolis Group",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/kinepolis/website/detail"
+  },
   "kuleuven/huisvesting": {
     "assets": [
       "https://www.kuleuven.be/sapredir/huisvesting"
@@ -949,6 +1007,27 @@
     "name": "1Password Bug Bounty Program",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
+  },
+  "personio/personio": {
+    "assets": [
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "Other assets owned by Personio",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://community.personio.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/"
+    ],
+    "name": "Personio",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/personio/personio/detail"
   },
   "portofantwerp/portofantwerp": {
     "assets": [
@@ -1114,6 +1193,15 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/sbb/sbbglobal/detail"
   },
+  "skodaauto/skodaautoprivatebugbountyprogram": {
+    "assets": [
+      "cz.skodaauto.myskoda",
+      "https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810"
+    ],
+    "name": "Skoda Auto Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail"
+  },
   "socialdeal/socialdeal": {
     "assets": [
       "Social Deal IOS APP",
@@ -1132,6 +1220,35 @@
     "name": "Social Deal",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail"
+  },
+  "tomorrowland/tomorrowland": {
+    "assets": [
+      "*.stag.tomorrowland.com",
+      "*.stag.weareone.world",
+      "*.tomorrowland.com",
+      "*.weareone.world",
+      "belgium.tomorrowland.com",
+      "brasil-store.tomorrowland.com",
+      "brasil.tomorrowland.com",
+      "cas.tomorrowland.com",
+      "com.tomorrowland.oneworldradio",
+      "components.stag.tomorrowland.com",
+      "components.tomorrowland.com",
+      "globaljourney.tomorrowland.com",
+      "my.tomorrowland.com",
+      "one-world-radio-tomorrowland/id1485778856",
+      "sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com",
+      "store.tomorrowland.com",
+      "tlbe.prod.tomorrowland.com",
+      "tlbr.prod.tomorrowland.com",
+      "tlfr.prod.tomorrowland.com",
+      "winter.tomorrowland.com",
+      "winterpackages.tomorrowland.com",
+      "www.tomorrowland.com"
+    ],
+    "name": "Tomorrowland",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail"
   },
   "torfs/torfs": {
     "assets": [
