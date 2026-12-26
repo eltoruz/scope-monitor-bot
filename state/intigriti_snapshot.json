@@ -904,21 +904,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexo/nexo/detail"
   },
-  "nexuzhealth/nexuzhealth": {
-    "assets": [
-      "*.nexuzhealth.*",
-      "be.nexuzhealth.mobile.cpv",
-      "be.nexuzhealth.mobile.kws",
-      "be.nexuzhealth.mobile.mynexuz",
-      "kws-companion/id1342124012",
-      "liquidfiles.nexuzhealth.com",
-      "mynexuz.be",
-      "mynexuzhealth/id1459856321"
-    ],
-    "name": "Nexuzhealth",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail"
-  },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
       "<your-own-1password-account> \u2192 Latest Browser Extension",
@@ -1149,22 +1134,5 @@
     "name": "Nexuzhealth Web PACS",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail"
-  },
-  "vrtnv/vrtnv": {
-    "assets": [
-      "API's",
-      "Brand Sites",
-      "Mobile Applications",
-      "Sockets",
-      "player.vrt.be",
-      "profiel.vrt.be",
-      "sporza.be",
-      "vrt.be/interactie/121-chat/",
-      "vrt.be/vrtmax",
-      "vrt.be/vrtnws"
-    ],
-    "name": "VRT",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail"
   }
 }
