@@ -650,38 +650,16 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail"
   },
-  "dropbox/dropbox": {
+  "dstny/dstnybugbounty": {
     "assets": [
-      "*.dash.ai",
-      "*.docsend.com",
-      "*.dropbox.com",
-      "*.dropboxer.net",
-      "*.dropboxforum.com",
-      "*.dropboxpartners.com",
-      "*.hellofax.com",
-      "*.hellosign.com",
-      "*.helloworks.com",
-      "*.reclaim.ai",
-      "1080074001",
-      "327630330",
-      "6450553960",
-      "Dropbox Desktop Application",
-      "Dropbox.com",
-      "HelloFax.com",
-      "HelloSign.com",
-      "api.dropbox.com",
-      "app.Reclaim.ai",
-      "com.dropbox.android",
-      "com.dropbox.dash",
-      "dash.ai",
-      "dash.dropbox.com",
-      "docsend.com",
-      "dropbox.com/paper",
-      "sign.dropbox.com"
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298",
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877",
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194",
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238"
     ],
-    "name": "Dropbox Bug Bounty",
+    "name": "Dstny",
     "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/dropbox/dropbox/detail"
+    "url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail"
   },
   "eurid/eurid": {
     "assets": [
