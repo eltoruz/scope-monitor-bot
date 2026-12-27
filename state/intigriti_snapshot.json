@@ -560,16 +560,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail"
   },
-  "dpgm/dpgmedia": {
-    "assets": [
-      "*.dpgmedia.be",
-      "*.dpgmedia.nl",
-      "Any related DPG media domain"
-    ],
-    "name": "DPG Media",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail"
-  },
   "dpgm/hetparool": {
     "assets": [
       "*.parool.nl",
