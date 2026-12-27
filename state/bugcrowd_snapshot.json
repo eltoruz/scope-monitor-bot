@@ -141,14 +141,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/akeles"
   },
-  "almarise-market": {
-    "assets": [
-      "https://marketplace.atlassian.com/apps/1225059/apptime-free-time-tracking-planning-team-mangement?hosting=cloud&tab=overview"
-    ],
-    "name": "Almarise Marketplace Managed Bug Bounty Engagement",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/almarise-market"
-  },
   "amoeboids": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1212849/upraise-for-employee-success-with-okrs?hosting=cloud&tab=overview",
