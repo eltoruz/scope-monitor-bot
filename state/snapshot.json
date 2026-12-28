@@ -1286,16 +1286,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/faraday_inc"
   },
-  "fetlife": {
-    "assets": [
-      "*.fetlife.com",
-      "fetlife.com",
-      "fetlifemail.com"
-    ],
-    "name": "FetLife",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/fetlife"
-  },
   "figma": {
     "assets": [
       "api.figma.com",
