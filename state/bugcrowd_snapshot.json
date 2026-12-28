@@ -3805,16 +3805,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/square"
   },
-  "stagil": {
-    "assets": [
-      "https://marketplace.atlassian.com/apps/1211243/timetracker-time-tracking-timesheet-reporting-for-jira?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1215311/stagil-assets-advanced-links-data-model-matrix-structure?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1219099/stagil-tables-todo-checklists-reports-statistics?hosting=cloud&tab=overview"
-    ],
-    "name": "STAGIL Marketplace Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/stagil"
-  },
   "statuspage": {
     "assets": [
       "*.statuspage.io",
