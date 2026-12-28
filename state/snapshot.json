@@ -2014,19 +2014,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/koho"
   },
-  "krisp": {
-    "assets": [
-      "*.krisp.ai",
-      "account.krisp.ai",
-      "analytics.krisp.ai",
-      "api.krisp.ai",
-      "app.krisp.ai",
-      "krisp.ai"
-    ],
-    "name": "Krisp",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/krisp"
-  },
   "kubernetes": {
     "assets": [
       "k8s.io",
