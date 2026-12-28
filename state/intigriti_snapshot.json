@@ -561,20 +561,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail"
   },
-  "dpgm/hetlaatstenieuws": {
-    "assets": [
-      "*.hln.be",
-      "hln.be",
-      "hln.be/inloggen",
-      "hln.be/login",
-      "hln.be/registreren",
-      "myaccount.hln.be",
-      "www.hln.be"
-    ],
-    "name": "Het Laatste Nieuws",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail"
-  },
   "dpgm/hetparool": {
     "assets": [
       "*.parool.nl",
@@ -631,6 +617,39 @@
     "name": "VTM GO",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail"
+  },
+  "dropbox/dropbox": {
+    "assets": [
+      "*.dash.ai",
+      "*.docsend.com",
+      "*.dropbox.com",
+      "*.dropboxer.net",
+      "*.dropboxforum.com",
+      "*.dropboxpartners.com",
+      "*.hellofax.com",
+      "*.hellosign.com",
+      "*.helloworks.com",
+      "*.reclaim.ai",
+      "1080074001",
+      "327630330",
+      "6450553960",
+      "Dropbox Desktop Application",
+      "Dropbox.com",
+      "HelloFax.com",
+      "HelloSign.com",
+      "api.dropbox.com",
+      "app.Reclaim.ai",
+      "com.dropbox.android",
+      "com.dropbox.dash",
+      "dash.ai",
+      "dash.dropbox.com",
+      "docsend.com",
+      "dropbox.com/paper",
+      "sign.dropbox.com"
+    ],
+    "name": "Dropbox Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/dropbox/dropbox/detail"
   },
   "dstny/dstnybugbounty": {
     "assets": [
@@ -822,19 +841,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail"
   },
-  "monzobank/monzopublicbugbountyprogram": {
-    "assets": [
-      "*.monzo.com",
-      "*.prod-ffs.io",
-      "1052238659",
-      "co.uk.getmondo",
-      "monzo.com",
-      "www.monzo.com"
-    ],
-    "name": "Monzo Public Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail"
-  },
   "mv/mobilevikings": {
     "assets": [
       "*.acc-pub.mobilevikings.be",
@@ -1025,6 +1031,22 @@
     "name": "RIPE NCC",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/ripencc/ripencc/detail"
+  },
+  "rivian/rivianbugbounty": {
+    "assets": [
+      "*.rivian.com",
+      "Rivian Android Application",
+      "Rivian iOS Application",
+      "basecamp.rivian.com",
+      "https://business.rivian.com/api",
+      "https://rivian.com/api/gql/content/graphql",
+      "https://rivian.com/api/gql/gateway/graphql",
+      "https://rivian.com/api/gql/orders/graphql",
+      "rivian.com"
+    ],
+    "name": "Rivian Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
   },
   "sbb/sbbglobal": {
     "assets": [
