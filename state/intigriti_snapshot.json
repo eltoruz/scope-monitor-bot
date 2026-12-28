@@ -599,15 +599,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/humo/detail"
   },
-  "dpgm/libelle": {
-    "assets": [
-      "*.libelle.nl",
-      "www.libelle.nl"
-    ],
-    "name": "Libelle",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/dpgm/libelle/detail"
-  },
   "dpgm/trouw": {
     "assets": [
       "*.trouw.nl",
@@ -640,6 +631,39 @@
     "name": "VTM GO",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail"
+  },
+  "dropbox/dropbox": {
+    "assets": [
+      "*.dash.ai",
+      "*.docsend.com",
+      "*.dropbox.com",
+      "*.dropboxer.net",
+      "*.dropboxforum.com",
+      "*.dropboxpartners.com",
+      "*.hellofax.com",
+      "*.hellosign.com",
+      "*.helloworks.com",
+      "*.reclaim.ai",
+      "1080074001",
+      "327630330",
+      "6450553960",
+      "Dropbox Desktop Application",
+      "Dropbox.com",
+      "HelloFax.com",
+      "HelloSign.com",
+      "api.dropbox.com",
+      "app.Reclaim.ai",
+      "com.dropbox.android",
+      "com.dropbox.dash",
+      "dash.ai",
+      "dash.dropbox.com",
+      "docsend.com",
+      "dropbox.com/paper",
+      "sign.dropbox.com"
+    ],
+    "name": "Dropbox Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/dropbox/dropbox/detail"
   },
   "dstny/dstnybugbounty": {
     "assets": [
@@ -905,27 +929,6 @@
     "name": "1Password Bug Bounty Program",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
-  },
-  "personio/personio": {
-    "assets": [
-      "*.app.personio-dev.com",
-      "*.app.personio.com",
-      "*.personio-internal.de",
-      "*.personio.tools",
-      "Other assets owned by Personio",
-      "api.personio-dev.com",
-      "api.personio.com",
-      "https://*.personio.de",
-      "https://*.personiowhistleblowing.com",
-      "https://community.personio.com",
-      "https://hug.personio.com",
-      "https://sec-test-<intigriti handle>-<nn>.personio.de",
-      "https://www.personio.com/free-trial/",
-      "https://www.personio.de/kostenlos-testen/"
-    ],
-    "name": "Personio",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/personio/personio/detail"
   },
   "portofantwerp/portofantwerp": {
     "assets": [

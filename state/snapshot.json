@@ -339,16 +339,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/bcny"
   },
-  "bitmex": {
-    "assets": [
-      "*.bitmex.com",
-      "testnet.bitmex.com",
-      "www.bitmex.com"
-    ],
-    "name": "BitMEX",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/bitmex"
-  },
   "blend-labs": {
     "assets": [
       "knox.beta.blendlabs.com"

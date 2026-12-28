@@ -3259,15 +3259,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/quintoandar"
   },
-  "quirk-consulting": {
-    "assets": [
-      "https://marketplace.atlassian.com/apps/1221796/dependency-mapper-for-jira?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1229966/scrum-master-assistant-for-jira?hosting=cloud&tab=overview"
-    ],
-    "name": "Quirk Consulting Marketplace Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/quirk-consulting"
-  },
   "quizlet": {
     "assets": [
       "3.0 API",
