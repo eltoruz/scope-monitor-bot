@@ -3421,7 +3421,6 @@
   },
   "semrush": {
     "assets": [
-      "*.prowly.com",
       "*.semrush.com",
       "*.semrush.net",
       "www.semrush.com"
