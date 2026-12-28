@@ -1,13 +1,4 @@
 {
-  "CCData-mbb-og": {
-    "assets": [
-      "http://data-api.coindesk.com/",
-      "https://tools-api.cryptocompare.com/"
-    ],
-    "name": "CoinDesk Data - Data API",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/CCData-mbb-og"
-  },
   "FindOut-infovis": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1218391/dependency-map-for-jira-link-viewer?hosting=cloud"
