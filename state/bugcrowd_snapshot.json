@@ -2650,6 +2650,15 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/navarambh"
   },
+  "nemetschek": {
+    "assets": [
+      "https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1234378/modify-my-request?hosting=cloud&tab=overview"
+    ],
+    "name": "Nemetschek Bulgaria",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/nemetschek"
+  },
   "neohrms": {
     "assets": [
       "https://analytics.neogov.com",
