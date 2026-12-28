@@ -7,6 +7,18 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
+  "altera/altera": {
+    "assets": [
+      "FPGA Solution Development Tools and Utilities",
+      "Firmware",
+      "Hardware",
+      "Non Altera Products",
+      "Software"
+    ],
+    "name": "Altera",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/altera/altera/detail"
+  },
   "aswatson/iciparisxl": {
     "assets": [
       "*.iciparisxl.be",
@@ -605,18 +617,6 @@
     "name": "Tweakers",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/tweakers/detail"
-  },
-  "dpgm/vtmgo": {
-    "assets": [
-      "*.vtm.be",
-      "*.vtmgo.be",
-      "myaccount.vtm.be",
-      "vtm.be/vtmgo",
-      "vtmgo.be"
-    ],
-    "name": "VTM GO",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail"
   },
   "dropbox/dropbox": {
     "assets": [
