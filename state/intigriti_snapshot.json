@@ -1106,5 +1106,31 @@
     "name": "Nexuzhealth Web PACS",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail"
+  },
+  "waterlink/water-link": {
+    "assets": [
+      "*.aww.be",
+      "*.mijnwater-link.be",
+      "*.water-link.be",
+      "adelta.be",
+      "aquawardsoperate.water-link.be",
+      "aquawardsspatial.water-link.be",
+      "aww.eu",
+      "desktop.water-link.be",
+      "induss.eu",
+      "indussiibis.water-link.be",
+      "pit.water-link.be",
+      "rio-link.be",
+      "water-kracht-levering.be",
+      "water-kracht-levering.eu",
+      "water-link-jaarverslag.be",
+      "waterkracht-levering.be",
+      "waterkracht-levering.eu",
+      "waterlink.be",
+      "waterstoringen.be"
+    ],
+    "name": "Water-Link",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/waterlink/water-link/detail"
   }
 }
