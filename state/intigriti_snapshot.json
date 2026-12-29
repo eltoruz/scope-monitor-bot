@@ -7,6 +7,16 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
   },
+  "allegro/allegrobugbounty": {
+    "assets": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "name": "Allegro",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail"
+  },
   "altera/altera": {
     "assets": [
       "FPGA Solution Development Tools and Utilities",
@@ -541,17 +551,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/demorgen/detail"
   },
-  "dpgm/devolkskrant": {
-    "assets": [
-      "*.volkskrant.nl",
-      "myaccount.volkskrant.nl",
-      "www.volkskrant.nl",
-      "www.volkskrant.nl/abonnementen"
-    ],
-    "name": "De Volkskrant",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail"
-  },
   "dpgm/dpgmedia": {
     "assets": [
       "*.dpgmedia.be",
@@ -561,6 +560,20 @@
     "name": "DPG Media",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail"
+  },
+  "dpgm/hetlaatstenieuws": {
+    "assets": [
+      "*.hln.be",
+      "hln.be",
+      "hln.be/inloggen",
+      "hln.be/login",
+      "hln.be/registreren",
+      "myaccount.hln.be",
+      "www.hln.be"
+    ],
+    "name": "Het Laatste Nieuws",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail"
   },
   "dpgm/hetparool": {
     "assets": [
@@ -606,6 +619,18 @@
     "name": "Tweakers",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/tweakers/detail"
+  },
+  "dpgm/vtmgo": {
+    "assets": [
+      "*.vtm.be",
+      "*.vtmgo.be",
+      "myaccount.vtm.be",
+      "vtm.be/vtmgo",
+      "vtmgo.be"
+    ],
+    "name": "VTM GO",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail"
   },
   "dropbox/dropbox": {
     "assets": [
@@ -688,6 +713,52 @@
     "name": "Fluvius",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail"
+  },
+  "heretechnologies/heretechnologies": {
+    "assets": [
+      "*.data.api.platform.here.com",
+      "*.here.com",
+      "*.hereapi.com",
+      "*.metrics.platform.here.com",
+      "*.platform.here.com",
+      "*.router.hereapi.com",
+      "*.scbe.api.here.com",
+      "*.subp-router.hereapi.com",
+      "All other related services owned by HERE",
+      "HERE WeGo Android",
+      "HERE WeGo iOS",
+      "Leaked Service Credentials",
+      "Leaked/Compromised Employee Credentials",
+      "account.api.here.com",
+      "account.here.com",
+      "api.naksha.here.com",
+      "interactive.data.api.platform.here.com",
+      "listing.here.com",
+      "mapcreator.here.com",
+      "mobilitygraph.hereapi.com",
+      "registry.service.api.platform.here.com",
+      "search.hereapi.com",
+      "transit.hereapi.com",
+      "vector.hereapi.com",
+      "xyz.api.here.com"
+    ],
+    "name": "Here Technologies",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
+  },
+  "hostinger/hostingersprintprogrampov": {
+    "assets": [
+      "ai-builder.hostinger.com",
+      "builder.hostinger.com",
+      "ecommerce.hostinger.com",
+      "hpanel.hostinger.com",
+      "mail.hostinger.com",
+      "payments.hostinger.com",
+      "reach.hostinger.com"
+    ],
+    "name": "Hostinger Sprint Program (POV)",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail"
   },
   "innogames/innogames": {
     "assets": [
@@ -889,6 +960,27 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
   },
+  "personio/personio": {
+    "assets": [
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "Other assets owned by Personio",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://community.personio.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/"
+    ],
+    "name": "Personio",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/personio/personio/detail"
+  },
   "portofantwerp/portofantwerp": {
     "assets": [
       "*.portofantwerp.com",
@@ -1034,6 +1126,19 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
   },
+  "saltosystems/saltohomesolutions": {
+    "assets": [
+      "Danalock Android",
+      "Danalock IOS",
+      "https://api.danalock.com/swagger/index.html",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "staging.api.danalock.com"
+    ],
+    "name": "Salto Home Solutions",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail"
+  },
   "sbb/sbbglobal": {
     "assets": [
       "*.sbb.ch",
@@ -1071,6 +1176,35 @@
     "name": "Social Deal",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail"
+  },
+  "tomorrowland/tomorrowland": {
+    "assets": [
+      "*.stag.tomorrowland.com",
+      "*.stag.weareone.world",
+      "*.tomorrowland.com",
+      "*.weareone.world",
+      "belgium.tomorrowland.com",
+      "brasil-store.tomorrowland.com",
+      "brasil.tomorrowland.com",
+      "cas.tomorrowland.com",
+      "com.tomorrowland.oneworldradio",
+      "components.stag.tomorrowland.com",
+      "components.tomorrowland.com",
+      "globaljourney.tomorrowland.com",
+      "my.tomorrowland.com",
+      "one-world-radio-tomorrowland/id1485778856",
+      "sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com",
+      "store.tomorrowland.com",
+      "tlbe.prod.tomorrowland.com",
+      "tlbr.prod.tomorrowland.com",
+      "tlfr.prod.tomorrowland.com",
+      "winter.tomorrowland.com",
+      "winterpackages.tomorrowland.com",
+      "www.tomorrowland.com"
+    ],
+    "name": "Tomorrowland",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail"
   },
   "torfs/torfs": {
     "assets": [
