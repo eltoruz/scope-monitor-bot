@@ -323,6 +323,7 @@
       "*.hey.com",
       "app.basecamp.com",
       "launchpad.37signals.com",
+      "mcp.basecamp.com",
       "world.hey.com"
     ],
     "name": "Basecamp",
