@@ -1488,12 +1488,9 @@
       "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=cloud&tab=overview",
       "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=datacenter",
       "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=datacenter&tab=overview",
-      "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server",
-      "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server&tab=overview",
       "https://marketplace.atlassian.com/apps/1220160/issue-analyzer-for-jira?hosting=cloud&tab=overview",
       "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=datacenter&tab=overview",
-      "https://marketplace.atlassian.com/apps/1227773/klar-issue-refinement-for-jira?hosting=cloud&tab=overview"
+      "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=datacenter&tab=overview"
     ],
     "name": "55 Degrees",
     "offers_bounties": true,
