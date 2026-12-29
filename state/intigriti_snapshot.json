@@ -727,6 +727,35 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail"
   },
+  "lansweeper/fing": {
+    "assets": [
+      "Fing desktop",
+      "app.fing.com",
+      "service.fing.com",
+      "www.fing.com*"
+    ],
+    "name": "Fing Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail"
+  },
+  "lansweeper/lansweeper1": {
+    "assets": [
+      "*.lansweeper.com",
+      "api.lansweeper.com",
+      "app.lansweeper.com",
+      "app.lansweeper.com/trial",
+      "autoupdateapi.lansweeper.com",
+      "backoffice.lansweeper.com",
+      "docs.lansweeper.com",
+      "edge.lansweeper.com",
+      "fb.lansweeper.com",
+      "login.lansweeper.com",
+      "www.lansweeper.com"
+    ],
+    "name": "Lansweeper Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail"
+  },
   "lightspark/lightsparkpublicbugbounty": {
     "assets": [
       "https://9b10d44d-1499-4a2f-86bc-fda178acdfdc.striga.com/",
