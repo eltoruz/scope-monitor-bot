@@ -540,6 +540,17 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail"
   },
+  "dpgm/algemeendagblad": {
+    "assets": [
+      "*.ad.nl",
+      "myaccount.ad.nl",
+      "www.ad.nl",
+      "www.ad.nl/abonnementen"
+    ],
+    "name": "Algemeen Dagblad",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail"
+  },
   "dpgm/demorgen": {
     "assets": [
       "*.demorgen.be",
@@ -869,6 +880,25 @@
     "name": "Nexo",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexo/nexo/detail"
+  },
+  "nvidia/nvidiapublicbugbounty": {
+    "assets": [
+      "All Other NVIDIA Container Toolkit Assets",
+      "CUDA Driver APIs",
+      "CUDA Libraries",
+      "CUDA Runtime APIs",
+      "Host GPU visibility or state from containers granted GPU access",
+      "NVCC",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "Nsight Systems",
+      "libNVVM API",
+      "new CDI-based architecture",
+      "nvJitLink APIs"
+    ],
+    "name": "NVIDIA Public Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail"
   },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
