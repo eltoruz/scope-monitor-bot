@@ -531,6 +531,17 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail"
   },
+  "dpgm/algemeendagblad": {
+    "assets": [
+      "*.ad.nl",
+      "myaccount.ad.nl",
+      "www.ad.nl",
+      "www.ad.nl/abonnementen"
+    ],
+    "name": "Algemeen Dagblad",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail"
+  },
   "dpgm/demorgen": {
     "assets": [
       "*.demorgen.be",
@@ -846,6 +857,19 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail"
   },
+  "monzobank/monzopublicbugbountyprogram": {
+    "assets": [
+      "*.monzo.com",
+      "*.prod-ffs.io",
+      "1052238659",
+      "co.uk.getmondo",
+      "monzo.com",
+      "www.monzo.com"
+    ],
+    "name": "Monzo Public Bug Bounty Program",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail"
+  },
   "mv/mobilevikings": {
     "assets": [
       "*.acc-pub.mobilevikings.be",
@@ -897,6 +921,25 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/nexo/nexo/detail"
   },
+  "nvidia/nvidiapublicbugbounty": {
+    "assets": [
+      "All Other NVIDIA Container Toolkit Assets",
+      "CUDA Driver APIs",
+      "CUDA Libraries",
+      "CUDA Runtime APIs",
+      "Host GPU visibility or state from containers granted GPU access",
+      "NVCC",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "Nsight Systems",
+      "libNVVM API",
+      "new CDI-based architecture",
+      "nvJitLink APIs"
+    ],
+    "name": "NVIDIA Public Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail"
+  },
   "onepassword/1passwordbugbountyprogram": {
     "assets": [
       "<your-own-1password-account> \u2192 Latest Browser Extension",
@@ -907,6 +950,27 @@
     "name": "1Password Bug Bounty Program",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail"
+  },
+  "personio/personio": {
+    "assets": [
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "Other assets owned by Personio",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://community.personio.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/"
+    ],
+    "name": "Personio",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/personio/personio/detail"
   },
   "portofantwerp/portofantwerp": {
     "assets": [
@@ -962,6 +1026,63 @@
     "name": "Port of Antwerp-Bruges",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail"
+  },
+  "posti/postibugbounty": {
+    "assets": [
+      "410789057",
+      "admin.postikuori.posti.fi",
+      "api.posti.fi",
+      "api.postikuori.posti.fi",
+      "auth-service.posti.fi",
+      "cdn.posti.fi",
+      "cms.postikuori.posti.fi",
+      "connect.posti.fi",
+      "console.posti.com",
+      "developer.posti.com",
+      "elma.elma.fi",
+      "etavarasto.posti.fi",
+      "fi.itella.posti.android",
+      "gateway.posti.fi",
+      "https://kontakti.posti.fi",
+      "https://my.account.posti.fi",
+      "https://my.smartposti.ee/",
+      "https://my.smartposti.lt",
+      "https://my.smartposti.lv",
+      "https://oma.posti.fi/",
+      "https://printerdriver.posti.com/",
+      "https://pro.posti.fi",
+      "https://quicksight.aws.amazon.com",
+      "https://shop.posti.fi",
+      "https://tuleasiakkaaksi.posti.fi",
+      "https://www.posti.fi",
+      "https://www.smartposti.ee",
+      "https://www.smartposti.lt",
+      "https://www.smartposti.lv",
+      "https://www.webproteus.com/lpro-web/login",
+      "https://yrityksennoutopiste.posti.fi",
+      "iam.postikuori.posti.fi",
+      "iamapp.postikuori.posti.fi",
+      "id.posti.fi",
+      "jakelu.posti.fi",
+      "logout.id.posti.fi",
+      "mfa.posti.fi",
+      "netposti.fi",
+      "nextshipping.posti.fi",
+      "orgadmin-ext.prd.account.posticloud.fi",
+      "partnerselfservice.posti.fi",
+      "picc.posti.fi",
+      "posti.com",
+      "postikuori.posti.fi",
+      "rebl-ai-webchat-postikuori.azurewebsites.net",
+      "tnt.posti.com",
+      "todentaminen.posti.fi",
+      "www.posti.se",
+      "yhteystietoni.posti.fi",
+      "yritysmuutto.posti.fi"
+    ],
+    "name": "Posti Bug Bounty",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail"
   },
   "ripencc/ripencc": {
     "assets": [
@@ -1034,6 +1155,35 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail"
   },
+  "tomorrowland/tomorrowland": {
+    "assets": [
+      "*.stag.tomorrowland.com",
+      "*.stag.weareone.world",
+      "*.tomorrowland.com",
+      "*.weareone.world",
+      "belgium.tomorrowland.com",
+      "brasil-store.tomorrowland.com",
+      "brasil.tomorrowland.com",
+      "cas.tomorrowland.com",
+      "com.tomorrowland.oneworldradio",
+      "components.stag.tomorrowland.com",
+      "components.tomorrowland.com",
+      "globaljourney.tomorrowland.com",
+      "my.tomorrowland.com",
+      "one-world-radio-tomorrowland/id1485778856",
+      "sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com",
+      "store.tomorrowland.com",
+      "tlbe.prod.tomorrowland.com",
+      "tlbr.prod.tomorrowland.com",
+      "tlfr.prod.tomorrowland.com",
+      "winter.tomorrowland.com",
+      "winterpackages.tomorrowland.com",
+      "www.tomorrowland.com"
+    ],
+    "name": "Tomorrowland",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail"
+  },
   "torfs/torfs": {
     "assets": [
       "Any related Torfs domain",
@@ -1070,5 +1220,31 @@
     "name": "Nexuzhealth Web PACS",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail"
+  },
+  "waterlink/water-link": {
+    "assets": [
+      "*.aww.be",
+      "*.mijnwater-link.be",
+      "*.water-link.be",
+      "adelta.be",
+      "aquawardsoperate.water-link.be",
+      "aquawardsspatial.water-link.be",
+      "aww.eu",
+      "desktop.water-link.be",
+      "induss.eu",
+      "indussiibis.water-link.be",
+      "pit.water-link.be",
+      "rio-link.be",
+      "water-kracht-levering.be",
+      "water-kracht-levering.eu",
+      "water-link-jaarverslag.be",
+      "waterkracht-levering.be",
+      "waterkracht-levering.eu",
+      "waterlink.be",
+      "waterstoringen.be"
+    ],
+    "name": "Water-Link",
+    "offers_bounties": true,
+    "url": "https://www.intigriti.com/programs/waterlink/water-link/detail"
   }
 }
