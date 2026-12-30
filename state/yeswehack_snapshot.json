@@ -71,6 +71,14 @@
     "offers_bounties": true,
     "url": "https://yeswehack.com/programs/cyberghost-bug-bounty-program"
   },
+  "cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity": {
+    "assets": [
+      "https://pprd.cybermalveillance.gouv.fr"
+    ],
+    "name": "Cybermalveillance.gouv.fr  - sensibilization, prevention and support in terms of cybersecurity",
+    "offers_bounties": true,
+    "url": "https://yeswehack.com/programs/cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity"
+  },
   "dana-bug-bounty-program": {
     "assets": [
       "https://apps.apple.com/id/app/dana/id1437123008",
