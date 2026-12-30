@@ -480,19 +480,6 @@
     "offers_bounties": true,
     "url": "https://yeswehack.com/programs/kiteworks-public-bug-bounty-program-1"
   },
-  "louis-vuitton-malletier-public-bug-bounty-program": {
-    "assets": [
-      "*.api.louisvuitton.com",
-      "https://[it | fr | us | sg | \u2026].louisvuitton.com",
-      "https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN&source=appshare&subsource=C102099703",
-      "https://apps.apple.com/fr/app/louis-vuitton-city-guide/id1014618396",
-      "https://apps.apple.com/fr/app/louis-vuitton/id709101942",
-      "https://play.google.com/store/apps/details?id=com.vuitton.android&hl=fr&gl=US"
-    ],
-    "name": "Louis Vuitton Malletier - Public Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program"
-  },
   "maya-public-bug-bounty-program": {
     "assets": [
       "https://api.paymaya.com/",

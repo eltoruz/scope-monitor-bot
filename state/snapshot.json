@@ -1621,22 +1621,6 @@
     "offers_bounties": true,
     "url": "https://hackerone.com/hostinger"
   },
-  "hubspot": {
-    "assets": [
-      "*.hs-sites(-eu1)?.com",
-      "*.hubspotemail.net",
-      "*.hubspotpagebuilder.com",
-      "*.hubspotpagebuilder.eu",
-      "api*.hubapi.com",
-      "api*.hubspot.com",
-      "app*.hubspot.com",
-      "chatspot.ai",
-      "hubspot.net"
-    ],
-    "name": "HubSpot",
-    "offers_bounties": true,
-    "url": "https://hackerone.com/hubspot"
-  },
   "hyatt": {
     "assets": [
       "140.95.0.0/16",
