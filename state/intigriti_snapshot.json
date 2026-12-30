@@ -1,6 +1,8 @@
 {
   "aikido/aikido": {
     "assets": [
+      "Aikido Broker",
+      "Aikido Device Protection",
       "app.aikido.dev"
     ],
     "name": "Aikido Security: Bug Bounty Program",
