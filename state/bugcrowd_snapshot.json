@@ -1779,25 +1779,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/inprowiser"
   },
-  "intercom": {
-    "assets": [
-      "*.intercomassets.com / *.intercomcdn.com",
-      "http://mcp.intercom.com",
-      "https://*.mobile-messenger.intercom.com",
-      "https://api-iam.intercom.io",
-      "https://api.intercom.com",
-      "https://app.fin.ai/",
-      "https://app.intercom.com",
-      "https://app.intercom.io/",
-      "https://developers.intercom.com/installing-intercom/docs/about-the-sdk-android",
-      "https://developers.intercom.com/installing-intercom/docs/about-the-sdk-ios",
-      "https://fin.ai/",
-      "https://www.intercom.com/"
-    ],
-    "name": "Intercom",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/intercom"
-  },
   "internetbrands-public": {
     "assets": [
       "https://accounts.webmd.com",
