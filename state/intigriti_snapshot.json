@@ -1060,22 +1060,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/ripencc/ripencc/detail"
   },
-  "rivian/rivianbugbounty": {
-    "assets": [
-      "*.rivian.com",
-      "Rivian Android Application",
-      "Rivian iOS Application",
-      "basecamp.rivian.com",
-      "https://business.rivian.com/api",
-      "https://rivian.com/api/gql/content/graphql",
-      "https://rivian.com/api/gql/gateway/graphql",
-      "https://rivian.com/api/gql/orders/graphql",
-      "rivian.com"
-    ],
-    "name": "Rivian Bug Bounty",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail"
-  },
   "sbb/sbbglobal": {
     "assets": [
       "*.sbb.ch",
