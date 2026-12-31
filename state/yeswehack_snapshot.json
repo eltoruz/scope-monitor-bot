@@ -26,19 +26,6 @@
     "offers_bounties": true,
     "url": "https://yeswehack.com/programs/bookbeat"
   },
-  "boursobank-bug-bounty-program": {
-    "assets": [
-      "api.boursobank.com",
-      "clients.boursobank.com",
-      "https://apps.apple.com/fr/app/boursobank/id425368900",
-      "https://play.google.com/store/apps/details?id=com.boursorama.android.clients",
-      "tradingboard.boursobank.com",
-      "www.boursobank.com"
-    ],
-    "name": "BoursoBank Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://yeswehack.com/programs/boursobank-bug-bounty-program"
-  },
   "bug-bounty-program-blablacar": {
     "assets": [
       "https://auth.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua)",
