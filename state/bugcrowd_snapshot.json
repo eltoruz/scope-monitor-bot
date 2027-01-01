@@ -3110,6 +3110,14 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/ost-consulting-market"
   },
+  "pantheon": {
+    "assets": [
+      "https://dashboard.pantheon.io"
+    ],
+    "name": "Pantheon",
+    "offers_bounties": true,
+    "url": "https://bugcrowd.com/engagements/pantheon"
+  },
   "personalcapital": {
     "assets": [],
     "name": "Empower Personal Wealth",
