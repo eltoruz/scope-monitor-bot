@@ -589,18 +589,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/hetparool/detail"
   },
-  "dpgm/humo": {
-    "assets": [
-      "*.humo.be",
-      "humo.be/registreren",
-      "myaccount.humo.be",
-      "www.humo.be",
-      "www.humo.be/abonnementen"
-    ],
-    "name": "Humo",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/dpgm/humo/detail"
-  },
   "dpgm/trouw": {
     "assets": [
       "*.trouw.nl",
