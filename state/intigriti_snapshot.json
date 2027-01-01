@@ -563,20 +563,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail"
   },
-  "dpgm/hetlaatstenieuws": {
-    "assets": [
-      "*.hln.be",
-      "hln.be",
-      "hln.be/inloggen",
-      "hln.be/login",
-      "hln.be/registreren",
-      "myaccount.hln.be",
-      "www.hln.be"
-    ],
-    "name": "Het Laatste Nieuws",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail"
-  },
   "dpgm/hetparool": {
     "assets": [
       "*.parool.nl",
