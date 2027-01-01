@@ -1,12 +1,4 @@
 {
-  "aikido/aikido": {
-    "assets": [
-      "app.aikido.dev"
-    ],
-    "name": "Aikido Security: Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/aikido/aikido/detail"
-  },
   "altera/altera": {
     "assets": [
       "FPGA Solution Development Tools and Utilities",
