@@ -3557,16 +3557,6 @@
     "offers_bounties": true,
     "url": "https://bugcrowd.com/engagements/sap-private-invite"
   },
-  "savignano": {
-    "assets": [
-      "https://marketplace.atlassian.com/apps/1218251/s-notify-email-encryption-for-jira?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1218509/s-notify-email-encryption-for-confluence?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1226720/s-notify-email-encryption-for-bitbucket?hosting=datacenter"
-    ],
-    "name": "Savignano Software Solutions Marketplace Bug Bounty Program",
-    "offers_bounties": true,
-    "url": "https://bugcrowd.com/engagements/savignano"
-  },
   "secureflag-mbb-market": {
     "assets": [
       "https://marketplace.atlassian.com/apps/1226453/secureflag-knowledge-base?tab=overview&hosting=cloud",
