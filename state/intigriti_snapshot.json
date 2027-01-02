@@ -386,54 +386,6 @@
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/aswatson/watsons/detail"
   },
-  "axelspringerse/nmt": {
-    "assets": [
-      "*.as-nmt.de",
-      "*.asadcdn.com",
-      "*.auth.bild.de",
-      "*.autobild.de",
-      "*.bild.de",
-      "*.bild.design",
-      "*.bild.tv",
-      "*.bz-berlin.de",
-      "*.computerbild.de",
-      "*.ein-herz-fuer-kinder.de",
-      "*.fitbook.de",
-      "*.germany.politico.eu",
-      "*.hey.bild.de",
-      "*.myhomebook.de",
-      "*.petbook-magazine.com/",
-      "*.petbook.de",
-      "*.sportbild.de",
-      "*.spring-media.de",
-      "*.springtools.de",
-      "*.stylebook.de",
-      "*.techbook.de",
-      "*.travelbook.de",
-      "*.welt.de",
-      "*.wissen-sie-mehr.de",
-      "18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39",
-      "adtechnology.axelspringer.com",
-      "bild.de",
-      "cancellation.prod.ps.welt.de",
-      "dealer.prod.ps.axelspringer.de/purchases/*",
-      "digital.welt.de",
-      "editorial.one",
-      "epaper.welt.de",
-      "go.welt.de",
-      "m.bild.de",
-      "meinkonto.bild.de",
-      "newsos.com",
-      "politico.eu",
-      "signin.auth.welt.de",
-      "technik.autobild.de",
-      "technik.beta.autobild.de",
-      "welt.de"
-    ],
-    "name": "Axel Springer National Media & Tech",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail"
-  },
   "bmw/bmwgroup": {
     "assets": [
       "Other BMW Domains",
@@ -633,38 +585,6 @@
     "name": "Fluvius",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail"
-  },
-  "heretechnologies/heretechnologies": {
-    "assets": [
-      "*.data.api.platform.here.com",
-      "*.here.com",
-      "*.hereapi.com",
-      "*.metrics.platform.here.com",
-      "*.platform.here.com",
-      "*.router.hereapi.com",
-      "*.scbe.api.here.com",
-      "*.subp-router.hereapi.com",
-      "All other related services owned by HERE",
-      "HERE WeGo Android",
-      "HERE WeGo iOS",
-      "Leaked Service Credentials",
-      "Leaked/Compromised Employee Credentials",
-      "account.api.here.com",
-      "account.here.com",
-      "api.naksha.here.com",
-      "interactive.data.api.platform.here.com",
-      "listing.here.com",
-      "mapcreator.here.com",
-      "mobilitygraph.hereapi.com",
-      "registry.service.api.platform.here.com",
-      "search.hereapi.com",
-      "transit.hereapi.com",
-      "vector.hereapi.com",
-      "xyz.api.here.com"
-    ],
-    "name": "Here Technologies",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail"
   },
   "innogames/innogames": {
     "assets": [
@@ -1007,15 +927,5 @@
     "name": "eHealth Hub VZN KUL",
     "offers_bounties": true,
     "url": "https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail"
-  },
-  "uz leuven/nexuzhealthwebpacs": {
-    "assets": [
-      "idp-contact.nexuzhealth.be",
-      "idp-url.nexuzhealth.be",
-      "media.nexuzhealth.be/patient/"
-    ],
-    "name": "Nexuzhealth Web PACS",
-    "offers_bounties": true,
-    "url": "https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail"
   }
 }
